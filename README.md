@@ -106,4 +106,4 @@ Or paste this pure-English `iLang v5.0` audit protocol into any AI assistant:
 
 ## License
 
-MIT License (Code & Protocol) · CC-BY-4.0 (Datasets & Monographs). © 2026 Long Quan Zhu, iLang Inc. (Canada).
+MIT License (Code & Protocol) · CC-BY-4.0 (Datasets & Monographs). © 2026 iLang Inc. (Canada).

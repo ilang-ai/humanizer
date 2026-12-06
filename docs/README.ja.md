@@ -11,7 +11,7 @@
 - **38 Full Monographs & Level-5 MCP**: https://humanizer.solutions/guides/ · `https://humanizer.solutions/mcp`
 - **Empirical CLI & Dataset Hub (`44` Pages)**: https://ilang-ai.github.io/humanizer/
 - **CERN Zenodo DOIs**: Report `https://doi.org/10.5281/zenodo.24882863` · Dataset `https://doi.org/10.5281/zenodo.24882865` · Software `https://doi.org/10.5281/zenodo.24882867`
-- **Author**: Long Quan Zhu (`ORCID: 0009-0004-4540-8082`), iLang Inc. (Canada)
+- **Author**: iLang Inc. (Canada)
 
 ```ilang
 ::ILANG::v5.0
