@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nominalization &amp; Agentless Passive Constructions in LLM Prose | iLang Stylometry</title>
+  <meta name="description" content="How LLMs hide missing facts behind agentless passives and Latinate nominalizations (&#x27;the implementation of optimization&#x27;), and how active subjects fix it.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/passive-voice-nominalization-in-ai.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <script defer src="../assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="iLang Humanizer Research">
+  <meta property="og:title" content="Nominalization &amp; Agentless Passive Constructions in LLM Prose | iLang Stylometry">
+  <meta property="og:description" content="How LLMs hide missing facts behind agentless passives and Latinate nominalizations (&#x27;the implementation of optimization&#x27;), and how active subjects fix it.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/passive-voice-nominalization-in-ai.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Syntactic Bloat: Noun-Heavy Predicates and Missing Grammatical Subjects",
+    "description": "How LLMs hide missing facts behind agentless passives and Latinate nominalizations ('the implementation of optimization'), and how active subjects fix it.",
+    "url": "https://ilang-ai.github.io/humanizer/guides/passive-voice-nominalization-in-ai.html",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Person",
+      "name": "Long Quan Zhu",
+      "identifier": "https://orcid.org/0009-0004-4540-8082"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "iLang Inc.",
+      "url": "https://ilang.ai"
+    },
+    "relatedLink": [
+      "https://humanizer.solutions/guides/passive-voice-nominalization-in-ai.html",
+      "https://humanizer.solutions/"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why do LLMs favor nominalizations?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Abstract noun phrases allow a model to sound authoritative without committing to who did what or by how much."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is all passive voice an AI tell?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No, methods sections in lab sciences use passive voice by convention. The AI tell is combining agentless passives with vague hype adjectives."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How fast can nominalizations be cleaned?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Searching for '-tion of' and 'was performed / was achieved' catches 80% of bloated clauses in one pass."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href=".././">
+        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href=".././#stylometry-lab">Live Lab</a>
+        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
+        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
+        <a href="../publications-dois.html">6 Zenodo DOIs</a>
+        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
+        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Detector Science &amp; Ethics · RESEARCH NOTE #15/38 · DOI 10.5281/zenodo.24882863</p>
+      <h1>Syntactic Bloat: Noun-Heavy Predicates and Missing Grammatical Subjects</h1>
+      <p class="lede">How LLMs hide missing facts behind agentless passives and Latinate nominalizations (&#x27;the implementation of optimization&#x27;), and how active subjects fix it.</p>
+      <div class="lab-box" style="margin-top:14px">
+        <strong>Key Empirical Finding:</strong> Generated technical summaries use 2.4x more abstract &#x27;-tion / -ment&#x27; nominalizations per 100 words than primary engineering postmortems.
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://humanizer.solutions/guides/passive-voice-nominalization-in-ai.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
+          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
+          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
+      <table>
+        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
+        <tbody><tr><th>Name the actor</th><td>Rewrite &#x27;Improvements in latency were achieved&#x27; as &#x27;Switching to connection pooling cut p99 latency by 42 ms&#x27;.</td></tr>
+<tr><th>Unpack zombie nouns</th><td>Change &#x27;conduct an investigation into the configuration&#x27; to &#x27;inspect the config&#x27;.</td></tr>
+<tr><th>Ban vague &#x27;it&#x27;</th><td>Replace &#x27;It is recommended to...&#x27; with the specific component or team that must act.</td></tr>
+<tr><th>Preserve intentional passive</th><td>Keep passive voice only when the object genuinely matters more than the actor, as in hardware fault descriptions.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>2. Measured Corpus Specimens (EN)</h2>
+      <table>
+        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
+        <tbody><tr><td><code>leverage</code></td><td>9.4x</td><td>replace_plain_verb</td><td>use</td></tr>
+<tr><td><code>utilize</code></td><td>8.7x</td><td>replace_plain_verb</td><td>use</td></tr>
+<tr><td><code>seamless</code></td><td>13.9x</td><td>replace_plain_verb</td><td>smooth / direct / zero-config</td></tr>
+<tr><td><code>seamlessly</code></td><td>14.4x</td><td>delete_on_sight</td><td>(describe actual mechanism)</td></tr>
+<tr><td><code>robust</code></td><td>11.6x</td><td>replace_plain_verb</td><td>reliable / fault-tolerant</td></tr>
+<tr><td><code>cutting-edge</code></td><td>15.2x</td><td>replace_plain_verb</td><td>modern / recent</td></tr>
+<tr><td><code>game-changer</code></td><td>18.1x</td><td>delete_on_sight</td><td>(cite measured delta)</td></tr>
+<tr><td><code>paradigm shift</code></td><td>16.7x</td><td>replace_plain_verb</td><td>architectural change</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
+        <button type="button" class="btn btn-accent" data-copy-target="ilang-passive-voice-nominalization-in-ai">Copy iLang Block</button>
+      </div>
+      <pre class="ilang-pre" id="ilang-passive-voice-nominalization-in-ai">::ILANG::v5.0
+[TYPE:engineering_book][ID:RESEARCH-PASSIVE_VOICE_NOMINALIZATION_IN_AI][VERSION:1.0][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:author_and_approver, language:match_user_message_language}
+::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/passive-voice-nominalization-in-ai.md}
+::OBJECTIVE{id:apply_passive_voice_nominalization_in_ai|owner:user|trust:trusted|version:1|status:active}
+  target: audit @USER draft against passive-voice-nominalization-in-ai rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
+  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
+::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
+::RULE{ground_first then read_https://humanizer.solutions/guides/passive-voice-nominalization-in-ai.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
+      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/passive-voice-nominalization-in-ai.html">https://humanizer.solutions/guides/passive-voice-nominalization-in-ai.html</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>4. Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Why do LLMs favor nominalizations?</summary><p>Abstract noun phrases allow a model to sound authoritative without committing to who did what or by how much.</p></details>
+<details class="faq-item"><summary>Is all passive voice an AI tell?</summary><p>No, methods sections in lab sciences use passive voice by convention. The AI tell is combining agentless passives with vague hype adjectives.</p></details>
+<details class="faq-item"><summary>How fast can nominalizations be cleaned?</summary><p>Searching for &#x27;-tion of&#x27; and &#x27;was performed / was achieved&#x27; catches 80% of bloated clauses in one pass.</p></details>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" href="./paragraph-uniformity-and-rhythm-entropy.html">← Macro-Structural Symmetry as a High-Signal S...</a>
+        <a class="btn" href="./why-ai-paraphrasers-ruin-meaning.html">24.8% Factual &amp; Terminological Drift in Adve... →</a>
+        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
+      </div>
+      <div>
+        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
+        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

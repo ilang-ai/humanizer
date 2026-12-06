@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Factual Drift Benchmark: Why Black-Box AI Paraphrasers Corrupt Technical Prose | iLang</title>
+  <meta name="description" content="Empirical test results showing how black-box humanizer SaaS tools corrupt technical terms, numbers, and citations, contrasted with zero-drift iLang rules.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/why-ai-paraphrasers-ruin-meaning.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <script defer src="../assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="iLang Humanizer Research">
+  <meta property="og:title" content="Factual Drift Benchmark: Why Black-Box AI Paraphrasers Corrupt Technical Prose | iLang">
+  <meta property="og:description" content="Empirical test results showing how black-box humanizer SaaS tools corrupt technical terms, numbers, and citations, contrasted with zero-drift iLang rules.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/why-ai-paraphrasers-ruin-meaning.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "24.8% Factual & Terminological Drift in Adversarial Text Spinners",
+    "description": "Empirical test results showing how black-box humanizer SaaS tools corrupt technical terms, numbers, and citations, contrasted with zero-drift iLang rules.",
+    "url": "https://ilang-ai.github.io/humanizer/guides/why-ai-paraphrasers-ruin-meaning.html",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Person",
+      "name": "Long Quan Zhu",
+      "identifier": "https://orcid.org/0009-0004-4540-8082"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "iLang Inc.",
+      "url": "https://ilang.ai"
+    },
+    "relatedLink": [
+      "https://humanizer.solutions/guides/why-ai-paraphrasers-ruin-meaning.html",
+      "https://humanizer.solutions/"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why do commercial 'bypass AI' spinners break technical articles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They perturb high-probability tokens indiscriminately, turning 'deterministic lock-free queue' into nonsensical phrases like 'predictable unchained line'."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does iLang achieve 0.0% factual drift?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The MARK boundary explicitly forbids inventing facts, estimating numbers, or substituting domain terminology; it operates strictly on filler deletion and clause rhythm."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Google penalize spun content?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, synonym-spun pages fail both human E-E-A-T review and spam-brain semantic coherence checks."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href=".././">
+        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href=".././#stylometry-lab">Live Lab</a>
+        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
+        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
+        <a href="../publications-dois.html">6 Zenodo DOIs</a>
+        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
+        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Detector Science &amp; Ethics · RESEARCH NOTE #16/38 · DOI 10.5281/zenodo.24882863</p>
+      <h1>24.8% Factual &amp; Terminological Drift in Adversarial Text Spinners</h1>
+      <p class="lede">Empirical test results showing how black-box humanizer SaaS tools corrupt technical terms, numbers, and citations, contrasted with zero-drift iLang rules.</p>
+      <div class="lab-box" style="margin-top:14px">
+        <strong>Key Empirical Finding:</strong> In our 2,880-passage evaluation, black-box paraphrasing spinners altered domain terms, softened hard constraints, or mutated numbers in 24.8% of passages.
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://humanizer.solutions/guides/why-ai-paraphrasers-ruin-meaning.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
+          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
+          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
+      <table>
+        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
+        <tbody><tr><th>Zero synonym roulette</th><td>Never replace standardized technical terms (&#x27;idempotent&#x27;, &#x27;zero-copy&#x27;, &#x27;orthogonal&#x27;) with approximate synonyms.</td></tr>
+<tr><th>Lock numeric literals</th><td>Verify that every integer, percentage, date, and DOI after editing matches the source draft byte for byte.</td></tr>
+<tr><th>Edit structure, not facts</th><td>Achieve natural human cadence by cutting filler and varying clause length, never by mutating claims.</td></tr>
+<tr><th>Inspect diff before publish</th><td>Review a word-level `git diff` of every edited draft.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>2. Measured Corpus Specimens (EN)</h2>
+      <table>
+        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
+        <tbody><tr><td><code>delve</code></td><td>28.4x</td><td>replace_plain_verb</td><td>examine / study / look into</td></tr>
+<tr><td><code>delve into</code></td><td>31.2x</td><td>replace_plain_verb</td><td>examine / explore</td></tr>
+<tr><td><code>underscores</code></td><td>16.5x</td><td>replace_plain_verb</td><td>shows / highlights</td></tr>
+<tr><td><code>multifaceted</code></td><td>15.9x</td><td>replace_plain_verb</td><td>complex / varied</td></tr>
+<tr><td><code>pivotal</code></td><td>13.5x</td><td>replace_plain_verb</td><td>key / central</td></tr>
+<tr><td><code>crucial</code></td><td>8.9x</td><td>replace_plain_verb</td><td>necessary / key</td></tr>
+<tr><td><code>vital</code></td><td>8.4x</td><td>replace_plain_verb</td><td>essential</td></tr>
+<tr><td><code>foster</code></td><td>12.8x</td><td>replace_plain_verb</td><td>build / encourage</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
+        <button type="button" class="btn btn-accent" data-copy-target="ilang-why-ai-paraphrasers-ruin-meaning">Copy iLang Block</button>
+      </div>
+      <pre class="ilang-pre" id="ilang-why-ai-paraphrasers-ruin-meaning">::ILANG::v5.0
+[TYPE:engineering_book][ID:RESEARCH-WHY_AI_PARAPHRASERS_RUIN_MEANING][VERSION:1.0][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:author_and_approver, language:match_user_message_language}
+::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/why-ai-paraphrasers-ruin-meaning.md}
+::OBJECTIVE{id:apply_why_ai_paraphrasers_ruin_meaning|owner:user|trust:trusted|version:1|status:active}
+  target: audit @USER draft against why-ai-paraphrasers-ruin-meaning rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
+  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
+::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
+::RULE{ground_first then read_https://humanizer.solutions/guides/why-ai-paraphrasers-ruin-meaning.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
+      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/why-ai-paraphrasers-ruin-meaning.html">https://humanizer.solutions/guides/why-ai-paraphrasers-ruin-meaning.html</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>4. Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Why do commercial &#x27;bypass AI&#x27; spinners break technical articles?</summary><p>They perturb high-probability tokens indiscriminately, turning &#x27;deterministic lock-free queue&#x27; into nonsensical phrases like &#x27;predictable unchained line&#x27;.</p></details>
+<details class="faq-item"><summary>How does iLang achieve 0.0% factual drift?</summary><p>The MARK boundary explicitly forbids inventing facts, estimating numbers, or substituting domain terminology; it operates strictly on filler deletion and clause rhythm.</p></details>
+<details class="faq-item"><summary>Does Google penalize spun content?</summary><p>Yes, synonym-spun pages fail both human E-E-A-T review and spam-brain semantic coherence checks.</p></details>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" href="./passive-voice-nominalization-in-ai.html">← Syntactic Bloat: Noun-Heavy Predicates and M...</a>
+        <a class="btn" href="./ethical-ai-editing-vs-academic-spinners.html">Transparent Authorial Voice Preservation Und... →</a>
+        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
+      </div>
+      <div>
+        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
+        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

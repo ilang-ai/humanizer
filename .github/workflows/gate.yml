@@ -1,0 +1,26 @@
+name: Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run stylometry unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Self-audit paper and protocol metadata
+        run: |
+          python3 src/stylometry_audit.py paper/computational-stylometry-technical-report-v1.0.md --json > /tmp/audit.json
+          test -s /tmp/audit.json
+          test -f pages_site/index.html
+          test -f pages_site/sitemap.xml

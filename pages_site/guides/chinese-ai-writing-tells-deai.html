@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chinese LLM Writing Fingerprints (48 Measured Tells &amp; Pseudo-Slang) | iLang Research</title>
+  <meta name="description" content="Complete breakdown of 48 Chinese AI tells, including translationese transitions (&#x27;值得注意的是&#x27;), pseudo-slang (&#x27;讲真&#x27;, &#x27;说白了&#x27;), corporate jargon (&#x27;赋能&#x27;, &#x27;闭环&#x27;), and flip-flop frames.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/chinese-ai-writing-tells-deai.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <script defer src="../assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="iLang Humanizer Research">
+  <meta property="og:title" content="Chinese LLM Writing Fingerprints (48 Measured Tells &amp; Pseudo-Slang) | iLang Research">
+  <meta property="og:description" content="Complete breakdown of 48 Chinese AI tells, including translationese transitions (&#x27;值得注意的是&#x27;), pseudo-slang (&#x27;讲真&#x27;, &#x27;说白了&#x27;), corporate jargon (&#x27;赋能&#x27;, &#x27;闭环&#x27;), and flip-flop frames.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/chinese-ai-writing-tells-deai.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Empirical Taxonomy of Simplified Chinese AI Prose Artifacts (DeAI)",
+    "description": "Complete breakdown of 48 Chinese AI tells, including translationese transitions ('值得注意的是'), pseudo-slang ('讲真', '说白了'), corporate jargon ('赋能', '闭环'), and flip-flop frames.",
+    "url": "https://ilang-ai.github.io/humanizer/guides/chinese-ai-writing-tells-deai.html",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Person",
+      "name": "Long Quan Zhu",
+      "identifier": "https://orcid.org/0009-0004-4540-8082"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "iLang Inc.",
+      "url": "https://ilang.ai"
+    },
+    "relatedLink": [
+      "https://humanizer.solutions/guides/chinese-ai-writing-tells-deai.html",
+      "https://humanizer.solutions/"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why did '讲真' and '说白了' become AI tells in Chinese?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Because instruction-tuned models reach for those exact three tokens whenever asked for a 'grounded, conversational' Chinese tone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why ban em-dashes completely in Chinese web copy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Native Chinese writers rarely chain parenthetical em-dashes; LLMs imported the habit from English magazine corpora."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many rhetorical questions work in Chinese articles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Two to three genuine rhetorical questions placed at reasoning pivots break declarative monotony effectively."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href=".././">
+        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href=".././#stylometry-lab">Live Lab</a>
+        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
+        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
+        <a href="../publications-dois.html">6 Zenodo DOIs</a>
+        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
+        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Multilingual Stylometry · RESEARCH NOTE #31/38 · DOI 10.5281/zenodo.24882863</p>
+      <h1>Empirical Taxonomy of Simplified Chinese AI Prose Artifacts (DeAI)</h1>
+      <p class="lede">Complete breakdown of 48 Chinese AI tells, including translationese transitions (&#x27;值得注意的是&#x27;), pseudo-slang (&#x27;讲真&#x27;, &#x27;说白了&#x27;), corporate jargon (&#x27;赋能&#x27;, &#x27;闭环&#x27;), and flip-flop frames.</p>
+      <div class="lab-box" style="margin-top:14px">
+        <strong>Key Empirical Finding:</strong> Modern Chinese LLMs not only overuse formal connectors (&#x27;综上所述&#x27;, &#x27;与此同时&#x27;) but also leak synthetic pseudo-slang (&#x27;讲真&#x27;, &#x27;说白了&#x27;) at 20x organic rates when prompted to sound casual.
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://humanizer.solutions/guides/chinese-ai-writing-tells-deai.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
+          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
+          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
+      <table>
+        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
+        <tbody><tr><th>Zero long dashes</th><td>Eliminate all U+2014, U+2013, and Chinese double-dash characters; connect clauses naturally with commas and periods.</td></tr>
+<tr><th>Purge pseudo-slang</th><td>Never let AI insert &#x27;讲真&#x27;, &#x27;说白了&#x27;, or &#x27;不扯别的&#x27;; mark `[💬]` for the human author instead.</td></tr>
+<tr><th>Kill flip-flop frames</th><td>Rewrite &#x27;不是X，而是Y&#x27; and &#x27;与其说X，不如说Y&#x27; into direct, first-sentence judgments.</td></tr>
+<tr><th>Cut corporate buzzwords</th><td>Delete &#x27;赋能&#x27;, &#x27;抓手&#x27;, &#x27;底层逻辑&#x27;, &#x27;颗粒度&#x27;, and &#x27;认知跃迁&#x27;; state concrete facts and money/time numbers.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>2. Measured Corpus Specimens (ZH)</h2>
+      <table>
+        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
+        <tbody><tr><td><code>值得注意的是</code></td><td>18.4x</td><td>delete_on_sight</td><td>(直接陈述事实)</td></tr>
+<tr><td><code>需要强调的是</code></td><td>16.2x</td><td>delete_on_sight</td><td>(直接写重点)</td></tr>
+<tr><td><code>需要特别强调</code></td><td>15.8x</td><td>delete_on_sight</td><td>(直接写结论)</td></tr>
+<tr><td><code>不可否认</code></td><td>13.9x</td><td>delete_on_sight</td><td>(直接摆事实)</td></tr>
+<tr><td><code>无可厚非</code></td><td>11.8x</td><td>delete_on_sight</td><td>(明确表态)</td></tr>
+<tr><td><code>不仅如此</code></td><td>13.5x</td><td>delete_on_sight</td><td>(换行直写下一条)</td></tr>
+<tr><td><code>与此同时</code></td><td>12.9x</td><td>delete_on_sight</td><td>(逗号直连)</td></tr>
+<tr><td><code>换句话说</code></td><td>10.6x</td><td>delete_on_sight</td><td>(一次把话说清)</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
+        <button type="button" class="btn btn-accent" data-copy-target="ilang-chinese-ai-writing-tells-deai">Copy iLang Block</button>
+      </div>
+      <pre class="ilang-pre" id="ilang-chinese-ai-writing-tells-deai">::ILANG::v5.0
+[TYPE:engineering_book][ID:RESEARCH-CHINESE_AI_WRITING_TELLS_DEAI][VERSION:1.0][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:author_and_approver, language:match_user_message_language}
+::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/chinese-ai-writing-tells-deai.md}
+::OBJECTIVE{id:apply_chinese_ai_writing_tells_deai|owner:user|trust:trusted|version:1|status:active}
+  target: audit @USER draft against chinese-ai-writing-tells-deai rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
+  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
+::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
+::RULE{ground_first then read_https://humanizer.solutions/guides/chinese-ai-writing-tells-deai.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
+      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/chinese-ai-writing-tells-deai.html">https://humanizer.solutions/guides/chinese-ai-writing-tells-deai.html</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>4. Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Why did &#x27;讲真&#x27; and &#x27;说白了&#x27; become AI tells in Chinese?</summary><p>Because instruction-tuned models reach for those exact three tokens whenever asked for a &#x27;grounded, conversational&#x27; Chinese tone.</p></details>
+<details class="faq-item"><summary>Why ban em-dashes completely in Chinese web copy?</summary><p>Native Chinese writers rarely chain parenthetical em-dashes; LLMs imported the habit from English magazine corpora.</p></details>
+<details class="faq-item"><summary>How many rhetorical questions work in Chinese articles?</summary><p>Two to three genuine rhetorical questions placed at reasoning pivots break declarative monotony effectively.</p></details>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" href="./humanize-resume-and-cover-letters.html">← Lexical Convergence Across LLM-Generated Job...</a>
+        <a class="btn" href="./japanese-ai-writing-tells.html">Identifying Synthetic Katakana Jargon and He... →</a>
+        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
+      </div>
+      <div>
+        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
+        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

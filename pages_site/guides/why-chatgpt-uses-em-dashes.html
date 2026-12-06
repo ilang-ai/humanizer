@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why LLMs Overuse Em-Dashes (U+2014): Cross-Lingual Punctuation Transfer | iLang Research</title>
+  <meta name="description" content="Why GPT and Claude insert parenthetical long dashes at 8.4 per 1,000 words versus 0.6 in human technical writing, and how to split clauses cleanly.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/why-chatgpt-uses-em-dashes.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <script defer src="../assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="iLang Humanizer Research">
+  <meta property="og:title" content="Why LLMs Overuse Em-Dashes (U+2014): Cross-Lingual Punctuation Transfer | iLang Research">
+  <meta property="og:description" content="Why GPT and Claude insert parenthetical long dashes at 8.4 per 1,000 words versus 0.6 in human technical writing, and how to split clauses cleanly.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/why-chatgpt-uses-em-dashes.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Parenthetical Dash Inflation Across Modern Language Models",
+    "description": "Why GPT and Claude insert parenthetical long dashes at 8.4 per 1,000 words versus 0.6 in human technical writing, and how to split clauses cleanly.",
+    "url": "https://ilang-ai.github.io/humanizer/guides/why-chatgpt-uses-em-dashes.html",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Person",
+      "name": "Long Quan Zhu",
+      "identifier": "https://orcid.org/0009-0004-4540-8082"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "iLang Inc.",
+      "url": "https://ilang.ai"
+    },
+    "relatedLink": [
+      "https://humanizer.solutions/guides/why-chatgpt-uses-em-dashes.html",
+      "https://humanizer.solutions/"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are long dashes proof that a text was written by AI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No single punctuation mark proves AI authorship, because magazine editors use them too. Still, stacking two or three per paragraph is a strong statistical tell."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should replace a removed long dash?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Use a comma for light modifiers, a period for independent claims, or parentheses for exact technical citations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do Chinese and Japanese AI outputs contain English dashes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Multilingual tokenizers and shared transformer weights transfer high-reward English magazine punctuation into CJK decoding."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href=".././">
+        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href=".././#stylometry-lab">Live Lab</a>
+        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
+        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
+        <a href="../publications-dois.html">6 Zenodo DOIs</a>
+        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
+        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">LLM Lexical Tells · RESEARCH NOTE #02/38 · DOI 10.5281/zenodo.24882863</p>
+      <h1>Parenthetical Dash Inflation Across Modern Language Models</h1>
+      <p class="lede">Why GPT and Claude insert parenthetical long dashes at 8.4 per 1,000 words versus 0.6 in human technical writing, and how to split clauses cleanly.</p>
+      <div class="lab-box" style="margin-top:14px">
+        <strong>Key Empirical Finding:</strong> Raw LLM outputs average 8.4 long dashes per 1,000 words (14x technical human baselines) and transfer that habit into Chinese, Japanese, and Korean prose.
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://humanizer.solutions/guides/why-chatgpt-uses-em-dashes.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
+          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
+          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
+      <table>
+        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
+        <tbody><tr><th>Mid-sentence appositives</th><td>Split parenthetical dash asides into standalone short sentences or simple comma pairs.</td></tr>
+<tr><th>End-of-sentence punchlines</th><td>Replace trailing dash summaries with a period followed by a direct 4-word judgment.</td></tr>
+<tr><th>Cross-lingual transfer</th><td>In CJK drafts, enforce zero U+2014 and U+2013 characters; join clauses with commas and periods.</td></tr>
+<tr><th>Colon discipline</th><td>Do not mechanically swap every long dash for a colon; restructure the clause order instead.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>2. Measured Corpus Specimens (EN)</h2>
+      <table>
+        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
+        <tbody><tr><td><code>em-dash clause stacking (U+2014)</code></td><td>11.7x</td><td>split_clause</td><td>use commas or periods</td></tr>
+<tr><td><code>uniform 18-22 word sentence runs</code></td><td>14.0x</td><td>mark_human_slot</td><td>mix 4-word and 32-word sentences</td></tr>
+<tr><td><code>delve</code></td><td>28.4x</td><td>replace_plain_verb</td><td>examine / study / look into</td></tr>
+<tr><td><code>delve into</code></td><td>31.2x</td><td>replace_plain_verb</td><td>examine / explore</td></tr>
+<tr><td><code>tapestry</code></td><td>19.6x</td><td>delete_on_sight</td><td>mix / network / collection</td></tr>
+<tr><td><code>testament to</code></td><td>14.8x</td><td>replace_plain_verb</td><td>proof of / shows</td></tr>
+<tr><td><code>underscores</code></td><td>16.5x</td><td>replace_plain_verb</td><td>shows / highlights</td></tr>
+<tr><td><code>furthermore</code></td><td>11.4x</td><td>delete_on_sight</td><td>(start sentence directly)</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
+        <button type="button" class="btn btn-accent" data-copy-target="ilang-why-chatgpt-uses-em-dashes">Copy iLang Block</button>
+      </div>
+      <pre class="ilang-pre" id="ilang-why-chatgpt-uses-em-dashes">::ILANG::v5.0
+[TYPE:engineering_book][ID:RESEARCH-WHY_CHATGPT_USES_EM_DASHES][VERSION:1.0][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:author_and_approver, language:match_user_message_language}
+::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/why-chatgpt-uses-em-dashes.md}
+::OBJECTIVE{id:apply_why_chatgpt_uses_em_dashes|owner:user|trust:trusted|version:1|status:active}
+  target: audit @USER draft against why-chatgpt-uses-em-dashes rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
+  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
+::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
+::RULE{ground_first then read_https://humanizer.solutions/guides/why-chatgpt-uses-em-dashes.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
+      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/why-chatgpt-uses-em-dashes.html">https://humanizer.solutions/guides/why-chatgpt-uses-em-dashes.html</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>4. Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Are long dashes proof that a text was written by AI?</summary><p>No single punctuation mark proves AI authorship, because magazine editors use them too. Still, stacking two or three per paragraph is a strong statistical tell.</p></details>
+<details class="faq-item"><summary>What should replace a removed long dash?</summary><p>Use a comma for light modifiers, a period for independent claims, or parentheses for exact technical citations.</p></details>
+<details class="faq-item"><summary>Why do Chinese and Japanese AI outputs contain English dashes?</summary><p>Multilingual tokenizers and shared transformer weights transfer high-reward English magazine punctuation into CJK decoding.</p></details>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" href="./chatgpt-overused-words-list.html">← Empirical Frequency Study of 64 Overused Cha...</a>
+        <a class="btn" href="./claude-writing-style-tells.html">Stylometric Signatures of Constitutional &amp; H... →</a>
+        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
+      </div>
+      <div>
+        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
+        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

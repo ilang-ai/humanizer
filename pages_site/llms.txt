@@ -1,0 +1,8 @@
+# iLang Humanizer Research Hub
+
+> Open computational stylometry lab, 168-item multilingual LLM fingerprint dataset, and 38 research guides.
+
+- Flagship Studio & Streamable HTTP MCP: https://humanizer.solutions/ (https://humanizer.solutions/mcp)
+- Technical Report DOI: https://doi.org/10.5281/zenodo.24882863
+- Multilingual Dataset DOI: https://doi.org/10.5281/zenodo.24882865
+- Source Repository: https://github.com/ilang-ai/humanizer

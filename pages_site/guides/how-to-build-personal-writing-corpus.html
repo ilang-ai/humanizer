@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curating a Clean Personal Writing Corpus From Git, Blogs &amp; Chat Exports | iLang</title>
+  <meta name="description" content="Step-by-step method for assembling your own clean writing corpus from Git commits, sent emails, forum archives, and user-side chat exports.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/how-to-build-personal-writing-corpus.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <script defer src="../assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="iLang Humanizer Research">
+  <meta property="og:title" content="Curating a Clean Personal Writing Corpus From Git, Blogs &amp; Chat Exports | iLang">
+  <meta property="og:description" content="Step-by-step method for assembling your own clean writing corpus from Git commits, sent emails, forum archives, and user-side chat exports.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/how-to-build-personal-writing-corpus.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Corpus Hygiene: Extracting Verbatim Human Turns Without Agent Contamination",
+    "description": "Step-by-step method for assembling your own clean writing corpus from Git commits, sent emails, forum archives, and user-side chat exports.",
+    "url": "https://ilang-ai.github.io/humanizer/guides/how-to-build-personal-writing-corpus.html",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Person",
+      "name": "Long Quan Zhu",
+      "identifier": "https://orcid.org/0009-0004-4540-8082"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "iLang Inc.",
+      "url": "https://ilang.ai"
+    },
+    "relatedLink": [
+      "https://humanizer.solutions/guides/how-to-build-personal-writing-corpus.html",
+      "https://humanizer.solutions/"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What are the best sources for my real voice?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Code-review comments, sent plain-text emails, incident postmortems, and social posts written before 2023."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does this connect with Mem-Forever?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mem-Forever logs your verbatim turns in `log/YYYY-MM-DD.md` and stores confirmed `T:` and `A:` traits in `soul/soul.md`."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I share my `MARK` rules publicly while keeping my `PROFILE` private?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, `MARK` is universal public hygiene, while your `PROFILE` file stays local or in your private brain repo."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href=".././">
+        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href=".././#stylometry-lab">Live Lab</a>
+        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
+        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
+        <a href="../publications-dois.html">6 Zenodo DOIs</a>
+        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
+        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Voice Calibration &amp; Agents · RESEARCH NOTE #36/38 · DOI 10.5281/zenodo.24882863</p>
+      <h1>Corpus Hygiene: Extracting Verbatim Human Turns Without Agent Contamination</h1>
+      <p class="lede">Step-by-step method for assembling your own clean writing corpus from Git commits, sent emails, forum archives, and user-side chat exports.</p>
+      <div class="lab-box" style="margin-top:14px">
+        <strong>Key Empirical Finding:</strong> Including assistant replies in a voice corpus contaminates anchor extraction immediately; filtering strictly to human-authored turns preserves 12/12 trajectory recognition accuracy.
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://humanizer.solutions/guides/how-to-build-personal-writing-corpus.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
+          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
+          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
+      <table>
+        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
+        <tbody><tr><th>Human turns only</th><td>When importing chat exports or issue threads, extract only your own authored messages, never model responses.</td></tr>
+<tr><th>Tag by audience band</th><td>Label samples by audience (`STREET`, `PLAIN`, `LEARNED`) so register shifts stay explicit.</td></tr>
+<tr><th>Record explicit rejections</th><td>Whenever you cross out an AI-suggested phrase, log it as an `A:` anti-pattern line.</td></tr>
+<tr><th>Keep private corpora private</th><td>Store personal voice corpora in a private Git repository (such as Mem-Forever), never a public pastebin.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>2. Measured Corpus Specimens (EN)</h2>
+      <table>
+        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
+        <tbody><tr><td><code>furthermore</code></td><td>11.4x</td><td>delete_on_sight</td><td>(start sentence directly)</td></tr>
+<tr><td><code>moreover</code></td><td>10.8x</td><td>delete_on_sight</td><td>(start sentence directly)</td></tr>
+<tr><td><code>it is worth noting that</code></td><td>18.9x</td><td>delete_on_sight</td><td>(state the fact directly)</td></tr>
+<tr><td><code>it&#x27;s worth noting</code></td><td>17.4x</td><td>delete_on_sight</td><td>(state the fact directly)</td></tr>
+<tr><td><code>it is important to note</code></td><td>16.2x</td><td>delete_on_sight</td><td>(state the fact directly)</td></tr>
+<tr><td><code>commendable</code></td><td>15.0x</td><td>delete_on_sight</td><td>(state concrete strength)</td></tr>
+<tr><td><code>notably</code></td><td>9.6x</td><td>delete_on_sight</td><td>(state fact directly)</td></tr>
+<tr><td><code>interestingly</code></td><td>9.1x</td><td>delete_on_sight</td><td>(let the fact be interesting)</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
+        <button type="button" class="btn btn-accent" data-copy-target="ilang-how-to-build-personal-writing-corpus">Copy iLang Block</button>
+      </div>
+      <pre class="ilang-pre" id="ilang-how-to-build-personal-writing-corpus">::ILANG::v5.0
+[TYPE:engineering_book][ID:RESEARCH-HOW_TO_BUILD_PERSONAL_WRITING_CORPUS][VERSION:1.0][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:author_and_approver, language:match_user_message_language}
+::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/how-to-build-personal-writing-corpus.md}
+::OBJECTIVE{id:apply_how_to_build_personal_writing_corpus|owner:user|trust:trusted|version:1|status:active}
+  target: audit @USER draft against how-to-build-personal-writing-corpus rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
+  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
+::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
+::RULE{ground_first then read_https://humanizer.solutions/guides/how-to-build-personal-writing-corpus.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
+      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/how-to-build-personal-writing-corpus.html">https://humanizer.solutions/guides/how-to-build-personal-writing-corpus.html</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>4. Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>What are the best sources for my real voice?</summary><p>Code-review comments, sent plain-text emails, incident postmortems, and social posts written before 2023.</p></details>
+<details class="faq-item"><summary>How does this connect with Mem-Forever?</summary><p>Mem-Forever logs your verbatim turns in `log/YYYY-MM-DD.md` and stores confirmed `T:` and `A:` traits in `soul/soul.md`.</p></details>
+<details class="faq-item"><summary>Can I share my `MARK` rules publicly while keeping my `PROFILE` private?</summary><p>Yes, `MARK` is universal public hygiene, while your `PROFILE` file stays local or in your private brain repo.</p></details>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" href="./preserve-author-voice-profile-calibration.html">← Extracting Falsifiable Syntactic &amp; Lexical A...</a>
+        <a class="btn" href="./open-source-ai-humanizer-cli.html">Zero-Dependency Command-Line Stylometric Aud... →</a>
+        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
+      </div>
+      <div>
+        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
+        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

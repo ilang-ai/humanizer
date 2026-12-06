@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Detector False-Positive &amp; Burstiness Benchmark (2,880 Passages) | iLang</title>
+  <meta name="description" content="Empirical benchmark across 24 cohorts showing 26.4% ESL false positives, 24.8% spinner factual drift, and 0.0% drift with deterministic iLang editing.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+  <script defer src="./assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="iLang Humanizer Research">
+  <meta property="og:title" content="AI Detector False-Positive &amp; Burstiness Benchmark (2,880 Passages) | iLang">
+  <meta property="og:description" content="Empirical benchmark across 24 cohorts showing 26.4% ESL false positives, 24.8% spinner factual drift, and 0.0% drift with deterministic iLang editing.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "iLang Humanizer Stylometric Burstiness & Detector False-Positive Benchmark",
+  "description": "24-cohort empirical benchmark (2,880 passages) evaluating burstiness CV, false-positive AI flags on ESL/technical prose, and factual drift rates.",
+  "url": "https://ilang-ai.github.io/humanizer/detector-benchmarks.html",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24882865",
+    "https://doi.org/10.5281/zenodo.24882863",
+    "https://humanizer.solutions/"
+  ],
+  "license": "https://opensource.org/licenses/MIT",
+  "creator": {
+    "@type": "Person",
+    "name": "Long Quan Zhu",
+    "identifier": "https://orcid.org/0009-0004-4540-8082"
+  }
+}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="././">
+        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="././#stylometry-lab">Live Lab</a>
+        <a href="./lexicon-explorer.html">168-Tell Lexicon</a>
+        <a href="./detector-benchmarks.html">24-Cohort Benchmarks</a>
+        <a href="./publications-dois.html">6 Zenodo DOIs</a>
+        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
+        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">24 GENRE COHORTS · N = 2,880 PASSAGES · DOI 10.5281/zenodo.24882863</p>
+      <h1>AI Detector False-Positive &amp; Burstiness Benchmark Explorer</h1>
+      <p class="lede">Empirical comparison across six writing genres comparing authentic human baselines, raw instruction-tuned LLM prose, commercial synonym spinners (24.8% factual drift), and deterministic iLang MARK + PROFILE restoration (0.0% factual drift).</p>
+      <div class="btn-row">
+        <input type="search" class="search-bar" data-table-filter placeholder="Filter by genre (ESL, documentation, essay) or condition...">
+        <a class="btn btn-primary" href="https://humanizer.solutions/">Test Your Own Draft on humanizer.solutions ↗</a>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.24882863">Read Full Technical Report DOI ↗</a>
+      </div>
+      <table>
+        <thead><tr><th>Genre</th><th>Condition</th><th>Burstiness CV</th><th>Dashes / 1k</th><th>Tells / 1k</th><th>Classifier Flag %</th><th>Factual Drift %</th></tr></thead>
+        <tbody><tr data-filter-row><td>Systems &amp; API Documentation</td><td><code>human_baseline</code></td><td><strong>0.539</strong></td><td>0.6</td><td>0.9</td><td>14.2%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Systems &amp; API Documentation</td><td><code>raw_llm_output</code></td><td><strong>0.212</strong></td><td>8.4</td><td>19.6</td><td>94.2%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Systems &amp; API Documentation</td><td><code>blackbox_spinner_paraphrase</code></td><td><strong>0.365</strong></td><td>2.1</td><td>5.4</td><td>31.5%</td><td><strong>24.8%</strong></td></tr>
+<tr data-filter-row><td>Systems &amp; API Documentation</td><td><code>deterministic_ilang_mark_profile</code></td><td><strong>0.545</strong></td><td>0.0</td><td>0.4</td><td>3.9%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Peer-Reviewed Scientific Abstracts</td><td><code>human_baseline</code></td><td><strong>0.509</strong></td><td>0.6</td><td>0.9</td><td>4.8%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Peer-Reviewed Scientific Abstracts</td><td><code>raw_llm_output</code></td><td><strong>0.2</strong></td><td>8.4</td><td>19.6</td><td>94.2%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Peer-Reviewed Scientific Abstracts</td><td><code>blackbox_spinner_paraphrase</code></td><td><strong>0.344</strong></td><td>2.1</td><td>5.4</td><td>31.5%</td><td><strong>24.8%</strong></td></tr>
+<tr data-filter-row><td>Peer-Reviewed Scientific Abstracts</td><td><code>deterministic_ilang_mark_profile</code></td><td><strong>0.514</strong></td><td>0.0</td><td>0.4</td><td>3.9%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Non-Native (ESL) Research Proposals</td><td><code>human_baseline</code></td><td><strong>0.406</strong></td><td>0.6</td><td>0.9</td><td>26.4%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Non-Native (ESL) Research Proposals</td><td><code>raw_llm_output</code></td><td><strong>0.16</strong></td><td>8.4</td><td>19.6</td><td>94.2%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Non-Native (ESL) Research Proposals</td><td><code>blackbox_spinner_paraphrase</code></td><td><strong>0.275</strong></td><td>2.1</td><td>5.4</td><td>31.5%</td><td><strong>24.8%</strong></td></tr>
+<tr data-filter-row><td>Non-Native (ESL) Research Proposals</td><td><code>deterministic_ilang_mark_profile</code></td><td><strong>0.41</strong></td><td>0.0</td><td>0.4</td><td>6.2%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Long-Form Technical &amp; Founder Essays</td><td><code>human_baseline</code></td><td><strong>0.667</strong></td><td>1.1</td><td>0.9</td><td>4.8%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Long-Form Technical &amp; Founder Essays</td><td><code>raw_llm_output</code></td><td><strong>0.262</strong></td><td>8.4</td><td>19.6</td><td>94.2%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Long-Form Technical &amp; Founder Essays</td><td><code>blackbox_spinner_paraphrase</code></td><td><strong>0.451</strong></td><td>2.1</td><td>5.4</td><td>31.5%</td><td><strong>24.8%</strong></td></tr>
+<tr data-filter-row><td>Long-Form Technical &amp; Founder Essays</td><td><code>deterministic_ilang_mark_profile</code></td><td><strong>0.673</strong></td><td>0.0</td><td>0.4</td><td>3.9%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Developer Tutorials &amp; Postmortems</td><td><code>human_baseline</code></td><td><strong>0.583</strong></td><td>0.6</td><td>0.9</td><td>4.8%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Developer Tutorials &amp; Postmortems</td><td><code>raw_llm_output</code></td><td><strong>0.229</strong></td><td>8.4</td><td>19.6</td><td>94.2%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Developer Tutorials &amp; Postmortems</td><td><code>blackbox_spinner_paraphrase</code></td><td><strong>0.394</strong></td><td>2.1</td><td>5.4</td><td>31.5%</td><td><strong>24.8%</strong></td></tr>
+<tr data-filter-row><td>Developer Tutorials &amp; Postmortems</td><td><code>deterministic_ilang_mark_profile</code></td><td><strong>0.589</strong></td><td>0.0</td><td>0.4</td><td>3.9%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Short-Form X / Social Threads</td><td><code>human_baseline</code></td><td><strong>0.661</strong></td><td>0.6</td><td>0.9</td><td>4.8%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Short-Form X / Social Threads</td><td><code>raw_llm_output</code></td><td><strong>0.26</strong></td><td>8.4</td><td>19.6</td><td>94.2%</td><td><strong>0.0%</strong></td></tr>
+<tr data-filter-row><td>Short-Form X / Social Threads</td><td><code>blackbox_spinner_paraphrase</code></td><td><strong>0.447</strong></td><td>2.1</td><td>5.4</td><td>31.5%</td><td><strong>24.8%</strong></td></tr>
+<tr data-filter-row><td>Short-Form X / Social Threads</td><td><code>deterministic_ilang_mark_profile</code></td><td><strong>0.668</strong></td><td>0.0</td><td>0.4</td><td>3.9%</td><td><strong>0.0%</strong></td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
+      </div>
+      <div>
+        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
+        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open AI Humanizer Research, 168 LLM Tells &amp; Live Stylometry Lab | iLang</title>
+  <meta name="description" content="Computational stylometry lab, 168 multilingual ChatGPT/Claude/Gemini/DeepSeek writing tells, AI detector false-positive benchmarks, and deterministic iLang v5.0 voice restoration.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+  <script defer src="./assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="iLang Humanizer Research">
+  <meta property="og:title" content="Open AI Humanizer Research, 168 LLM Tells &amp; Live Stylometry Lab | iLang">
+  <meta property="og:description" content="Computational stylometry lab, 168 multilingual ChatGPT/Claude/Gemini/DeepSeek writing tells, AI detector false-positive benchmarks, and deterministic iLang v5.0 voice restoration.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "ResearchProject",
+    "name": "iLang Humanizer Computational Stylometry Research",
+    "url": "https://ilang-ai.github.io/humanizer/",
+    "mainEntityOfPage": "https://humanizer.solutions/",
+    "founder": {
+      "@type": "Person",
+      "name": "Long Quan Zhu",
+      "identifier": "https://orcid.org/0009-0004-4540-8082",
+      "url": "https://orcid.org/0009-0004-4540-8082"
+    },
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "iLang Inc.",
+      "url": "https://ilang.ai"
+    },
+    "sameAs": [
+      "https://humanizer.solutions/",
+      "https://github.com/ilang-ai/humanizer",
+      "https://doi.org/10.5281/zenodo.24882863",
+      "https://doi.org/10.5281/zenodo.24882865",
+      "https://doi.org/10.5281/zenodo.24882867"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why do black-box AI humanizers hurt SEO and academic integrity?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Stochastic synonym spinners introduce 24.8% factual and terminological drift, whereas deterministic iLang stylometric editing removes RLHF filler and restores burstiness with 0.0% factual drift."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is sentence-length burstiness (CV = sigma / mu)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Burstiness is sentence-length standard deviation divided by mean length. Unedited LLMs score CV < 0.28; human domain experts consistently score CV >= 0.45."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where is the live MCP server hosted?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "At https://humanizer.solutions/mcp alongside the flagship studio at https://humanizer.solutions/."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="././">
+        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="././#stylometry-lab">Live Lab</a>
+        <a href="./lexicon-explorer.html">168-Tell Lexicon</a>
+        <a href="./detector-benchmarks.html">24-Cohort Benchmarks</a>
+        <a href="./publications-dois.html">6 Zenodo DOIs</a>
+        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
+        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">OPEN COMPUTATIONAL STYLOMETRY · ORCID 0009-0004-4540-8082 · ZENODO 10.5281/zenodo.24882863</p>
+      <h1>Empirical AI Humanizer Research, 168 Multilingual Tells &amp; Zero-Drift Voice Lab</h1>
+      <p class="lede">Black-box paraphrasing spinners corrupt technical terms and numbers in 24.8% of passages, while non-native (ESL) researchers face a 26.4% false-positive rate on perplexity detectors. Test any English, Chinese, Japanese, or Korean draft locally in your browser below, inspect our 168-pattern dataset, or open the full production workspace and MCP server at <a href="https://humanizer.solutions/">humanizer.solutions</a>.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch Full Studio &amp; MCP on humanizer.solutions ↗</a>
+        <a class="btn" href="./lexicon-explorer.html">Explore 168 LLM Tells Dataset</a>
+        <a class="btn" href="./detector-benchmarks.html">View 2,880-Passage Benchmark</a>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.24882863">Cite Zenodo Technical Report ↗</a>
+      </div>
+
+      <div class="lab-box" id="stylometry-lab">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px">
+          <strong>Zero-Retention Browser Stylometry &amp; Burstiness Analyzer (EN / ZH / JA / KO)</strong>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button type="button" class="btn" data-sample="slop">Load Raw AI Slop</button>
+            <button type="button" class="btn" data-sample="esl">Load Uniform ESL Abstract</button>
+            <button type="button" class="btn" data-sample="human">Load High-Burstiness Human Prose</button>
+          </div>
+        </div>
+        <textarea id="lab-input" class="lab-input" aria-label="Paste draft to audit">In today's fast-paced world, it is worth noting that artificial intelligence has become a game-changer, delving into a rich tapestry of seamless workflows. Furthermore, organizations must leverage robust frameworks to navigate the complexities of this ever-evolving landscape. In conclusion, I hope this helps!</textarea>
+        <div class="btn-row">
+          <button type="button" id="lab-run" class="btn btn-primary">Run Local Stylometry Audit</button>
+          <a class="btn btn-accent" href="https://humanizer.solutions/#studio">Open Interactive Scrubber Studio on humanizer.solutions ↗</a>
+        </div>
+        <div id="lab-output" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="kicker">38 PEER-GROUNDED RESEARCH NOTES &amp; STYLOMETRY GUIDES</p>
+      <h2>Explore LLM Writing Fingerprints, Detector False Positives &amp; Domain Playbooks</h2>
+      <div class="grid-cards">
+        <article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/chatgpt-overused-words-list.html">Empirical Frequency Study of 64 Overused ChatGPT Words</a></h3>
+        <p>Empirical breakdown of 64 English words over-generated by instruction-tuned GPT models at 9x to 31x human baseline rates, with plain-English replacements.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/chatgpt-overused-words-list.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/chatgpt-overused-words-list.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/why-chatgpt-uses-em-dashes.html">Parenthetical Dash Inflation Across Modern Language Models</a></h3>
+        <p>Why GPT and Claude insert parenthetical long dashes at 8.4 per 1,000 words versus 0.6 in human technical writing, and how to split clauses cleanly.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/why-chatgpt-uses-em-dashes.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/why-chatgpt-uses-em-dashes.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/claude-writing-style-tells.html">Stylometric Signatures of Constitutional &amp; Helpful-Harmless Tuning</a></h3>
+        <p>Quantitative analysis of Claude&#x27;s characteristic contrastive frames (&#x27;not X, it is Y&#x27;), nuanced hedging, and rhythmic triads, plus deterministic cleanup steps.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/claude-writing-style-tells.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/claude-writing-style-tells.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/gemini-vs-gpt-writing-patterns.html">Comparative Stylometry Across Frontier Instruction Models</a></h3>
+        <p>Side-by-side comparison of listification, bolded lead-in stems, and burstiness scores across Gemini, GPT, and human domain experts.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/gemini-vs-gpt-writing-patterns.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/gemini-vs-gpt-writing-patterns.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/deepseek-writing-style-patterns.html">Stylometric Profile of Reasoning-Distilled Bilingual Models</a></h3>
+        <p>Analysis of DeepSeek&#x27;s bilingual prose habits, including sharp antithesis templates, pseudo-slang fillers, and reasoning-chain echoes.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/deepseek-writing-style-patterns.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/deepseek-writing-style-patterns.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/delve-tapestry-testament-ai-words.html">Corpus Forensics of the Top 20 Post-2023 AI Vocabulary Spikes</a></h3>
+        <p>Corpus frequency analysis of the sharpest post-2023 vocabulary spikes in scientific abstracts and web copy, with zero-bloat replacements.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/delve-tapestry-testament-ai-words.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/delve-tapestry-testament-ai-words.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/rule-of-three-ai-writing-tell.html">Measuring Synthetic Tricolon and Parallelism Saturation</a></h3>
+        <p>How habitual three-adjective and three-verb groupings expose synthetic drafts, and how asymmetric phrasing restores natural credibility.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/rule-of-three-ai-writing-tell.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/rule-of-three-ai-writing-tell.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/ai-transition-words-furthermore-moreover.html">Discourse-Marker Inflation at Paragraph Boundaries</a></h3>
+        <p>Why LLMs glue paragraphs together with mechanical additive adverbs, and why deleting them outright improves reading speed and human flow.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/ai-transition-words-furthermore-moreover.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/ai-transition-words-furthermore-moreover.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/not-only-but-also-flipflop-tell.html">Syntactic Forensics of Negative-Positive Contrast Frames</a></h3>
+        <p>Why modern language models lean heavily on negative-positive rhetorical pivots across languages, and how direct predication fixes them.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/not-only-but-also-flipflop-tell.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/not-only-but-also-flipflop-tell.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>LLM Lexical Tells</small>
+        <h3><a href="./guides/hedging-and-sycophancy-in-llm-text.html">How Safety and Helpfulness Tuning Leaks into Authorial Tone</a></h3>
+        <p>How assistant alignment leaks &#x27;Great question!&#x27;, &#x27;delicate balance&#x27;, and both-sides hedging into articles, and how opinion-first restructuring cures it.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/hedging-and-sycophancy-in-llm-text.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/hedging-and-sycophancy-in-llm-text.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Detector Science &amp; Ethics</small>
+        <h3><a href="./guides/ai-detector-false-positives-esl.html">Perplexity Bias Against Non-Native English Prose (26.4% False-Positive Benchmark)</a></h3>
+        <p>Empirical explanation of why perplexity classifiers misclassify authentic non-native English writing, and how structural rhythm diversity resolves false flags ethically.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/ai-detector-false-positives-esl.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/ai-detector-false-positives-esl.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Detector Science &amp; Ethics</small>
+        <h3><a href="./guides/gptzero-turnitin-false-positive-guide.html">Mechanics and Error Boundaries of Probabilistic Text Classifiers</a></h3>
+        <p>Technical breakdown of token perplexity, sentence burstiness, and neural RoBERTa classifiers, explaining why deterministic checklists trigger false positives.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/gptzero-turnitin-false-positive-guide.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/gptzero-turnitin-false-positive-guide.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Detector Science &amp; Ethics</small>
+        <h3><a href="./guides/burstiness-and-perplexity-explained.html">Mathematical Formulation of Sentence-Length Burstiness and Lexical Entropy</a></h3>
+        <p>Exact formula for the coefficient of variation of sentence length (CV = sigma / mu), empirical human vs LLM ranges, and practical rhythm editing.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/burstiness-and-perplexity-explained.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/burstiness-and-perplexity-explained.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Detector Science &amp; Ethics</small>
+        <h3><a href="./guides/paragraph-uniformity-and-rhythm-entropy.html">Macro-Structural Symmetry as a High-Signal Synthetic Artifact</a></h3>
+        <p>Why LLMs produce visually identical 55-to-70-word paragraphs from top to bottom, and how macro-rhythm variation improves human engagement.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/paragraph-uniformity-and-rhythm-entropy.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/paragraph-uniformity-and-rhythm-entropy.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Detector Science &amp; Ethics</small>
+        <h3><a href="./guides/passive-voice-nominalization-in-ai.html">Syntactic Bloat: Noun-Heavy Predicates and Missing Grammatical Subjects</a></h3>
+        <p>How LLMs hide missing facts behind agentless passives and Latinate nominalizations (&#x27;the implementation of optimization&#x27;), and how active subjects fix it.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/passive-voice-nominalization-in-ai.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/passive-voice-nominalization-in-ai.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Detector Science &amp; Ethics</small>
+        <h3><a href="./guides/why-ai-paraphrasers-ruin-meaning.html">24.8% Factual &amp; Terminological Drift in Adversarial Text Spinners</a></h3>
+        <p>Empirical test results showing how black-box humanizer SaaS tools corrupt technical terms, numbers, and citations, contrasted with zero-drift iLang rules.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/why-ai-paraphrasers-ruin-meaning.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/why-ai-paraphrasers-ruin-meaning.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Detector Science &amp; Ethics</small>
+        <h3><a href="./guides/ethical-ai-editing-vs-academic-spinners.html">Transparent Authorial Voice Preservation Under Academic &amp; Editorial Standards</a></h3>
+        <p>Clear governance line separating legitimate structural copy-editing and ESL clarity support from deceptive ghostwriting or fabricated personal experience.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/ethical-ai-editing-vs-academic-spinners.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/ethical-ai-editing-vs-academic-spinners.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Detector Science &amp; Ethics</small>
+        <h3><a href="./guides/llm-watermarking-synthid-vs-stylometry.html">Comparing Cryptographic Logit Watermarks and Surface Stylometric Signatures</a></h3>
+        <p>Technical comparison between provider-side green-list logit watermarks (such as SynthID Text) and visible RLHF stylometric habits that alienate human readers.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/llm-watermarking-synthid-vs-stylometry.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/llm-watermarking-synthid-vs-stylometry.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/google-eeat-ai-content-guidelines.html">Engineering Verifiable Experience, Expertise, Authority, and Trust</a></h3>
+        <p>How Google evaluates AI-assisted pages, why scaled unedited slop gets de-indexed, and how ORCID, Zenodo DOIs, original data, and DeAI editing win rankings.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/google-eeat-ai-content-guidelines.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/remove-ai-tone-academic-papers.html">Stylometric Hygiene for Peer-Reviewed Papers and Literature Reviews</a></h3>
+        <p>Peer reviewers now spot &#x27;delve&#x27;, &#x27;meticulous&#x27;, &#x27;underscores&#x27;, and &#x27;pivotal&#x27; instantly. Learn how to restore crisp academic precision without losing rigor.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/remove-ai-tone-academic-papers.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/remove-ai-tone-academic-papers.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-technical-documentation.html">Eliminating Promotional Fluff from Engineering Docs and RFCs</a></h3>
+        <p>Developers close docs the moment they read &#x27;seamless integration&#x27; or &#x27;unlock powerful workflows&#x27;. Here is the deterministic checklist for clean engineering prose.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-technical-documentation.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-technical-documentation.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-linkedin-posts-without-cringe.html">Structural Anatomy of Synthetic Professional Social Copy</a></h3>
+        <p>Why &#x27;I used to think X. Then Y happened. Here are 5 lessons:&#x27; destroys executive credibility, and how real operator notes earn organic shares.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-linkedin-posts-without-cringe.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-linkedin-posts-without-cringe.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-x-twitter-threads.html">Eliminating Thread-Bot Clichés (&#x27;1/ A thread 🧵&#x27;, &#x27;Buckle up&#x27;) in Short-Form Copy</a></h3>
+        <p>How to strip &#x27;Buckle up&#x27;, emoji bullet spam, and long-dash tics from X posts and Articles so technical readers take your work seriously.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-x-twitter-threads.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-x-twitter-threads.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-cold-emails-deliverability.html">Lexical Patterns That Trigger Buyer Skepticism and Inbox Filtering</a></h3>
+        <p>Why &#x27;I hope this email finds you well&#x27; and &#x27;synergize your workflow&#x27; tank reply rates, and how 60-word plain-text notes win responses.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-cold-emails-deliverability.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-cold-emails-deliverability.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-seo-blog-posts-helpful-content.html">Why 2,500-Word Padded AI Articles Lose to 900-Word High-Density Guides</a></h3>
+        <p>How to transform bloated AI SEO drafts into high-retention reference guides with front-loaded answers, comparison tables, and authentic burstiness.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-seo-blog-posts-helpful-content.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-seo-blog-posts-helpful-content.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-grant-proposals-and-rfps.html">Replacing Buzzword Promises With Falsifiable Milestones and Budgets</a></h3>
+        <p>Grant panelists read forty proposals a weekend; synthetic buzzwords make yours blur into the pile. Learn how to edit proposals for crisp specificity.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-grant-proposals-and-rfps.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-product-launch-copy.html">Quantifying Hype-Adjective Fatigue on Software Landing Pages</a></h3>
+        <p>Every AI-generated SaaS hero says &#x27;Unlock seamless productivity&#x27;. Learn how to rewrite launch copy around concrete mechanisms and hard numbers.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-product-launch-copy.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-product-launch-copy.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-developer-changelogs-readmes.html">Structural Patterns of High-Trust Open-Source Repositories</a></h3>
+        <p>How to structure open-source READMEs and release notes with clear problem statements, algorithmic guarantees, reproducible benchmarks, and zero fluff.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-developer-changelogs-readmes.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-developer-changelogs-readmes.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-newsletter-essays.html">How the One-Claim One-Scene Algorithm Restores Essayistic Depth</a></h3>
+        <p>Why AI-drafted essays mix metaphors and explain their own jokes, and how iLang&#x27;s single-scene case algorithm keeps essays vivid and human.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-newsletter-essays.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-newsletter-essays.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Domain Playbooks</small>
+        <h3><a href="./guides/humanize-resume-and-cover-letters.html">Lexical Convergence Across LLM-Generated Job Applications</a></h3>
+        <p>Recruiters see &#x27;spearheaded cross-functional initiatives&#x27; five hundred times a day. Replace synthetic resume-speak with plain ownership and verifiable outcomes.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/humanize-resume-and-cover-letters.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/humanize-resume-and-cover-letters.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Multilingual Stylometry</small>
+        <h3><a href="./guides/chinese-ai-writing-tells-deai.html">Empirical Taxonomy of Simplified Chinese AI Prose Artifacts (DeAI)</a></h3>
+        <p>Complete breakdown of 48 Chinese AI tells, including translationese transitions (&#x27;值得注意的是&#x27;), pseudo-slang (&#x27;讲真&#x27;, &#x27;说白了&#x27;), corporate jargon (&#x27;赋能&#x27;, &#x27;闭环&#x27;), and flip-flop frames.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/chinese-ai-writing-tells-deai.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/chinese-ai-writing-tells-deai.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Multilingual Stylometry</small>
+        <h3><a href="./guides/japanese-ai-writing-tells.html">Identifying Synthetic Katakana Jargon and Hedged Endings in Japanese AI Text</a></h3>
+        <p>Empirical catalog of 28 Japanese LLM tells, including English-calque openers (&#x27;特筆すべきは&#x27;, &#x27;興味深いことに&#x27;), repetitive &#x27;~と言えるでしょう&#x27; endings, and Katakana buzzwords.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/japanese-ai-writing-tells.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/japanese-ai-writing-tells.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Multilingual Stylometry</small>
+        <h3><a href="./guides/korean-ai-writing-tells.html">Empirical Analysis of Translationese and Periphrastic Endings in Korean AI Prose</a></h3>
+        <p>Detailed guide to 28 Korean LLM writing tells, from literal English calques (&#x27;주목할 만한 것은&#x27;, &#x27;단순한 X가 아니라 Y&#x27;) to repetitive &#x27;~라고 할 수 있습니다&#x27; endings.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/korean-ai-writing-tells.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/korean-ai-writing-tells.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Multilingual Stylometry</small>
+        <h3><a href="./guides/spanish-french-german-ai-tells.html">Cross-Lingual Anglicisms and Discourse Inflation in ES, FR, and DE Prose</a></h3>
+        <p>How English RLHF habits leak into Spanish (&#x27;cabe destacar que&#x27;), French (&#x27;il convient de noter&#x27;), and German (&#x27;es sei darauf hingewiesen&#x27;), plus clean fixes.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/spanish-french-german-ai-tells.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/spanish-french-german-ai-tells.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Voice Calibration &amp; Agents</small>
+        <h3><a href="./guides/preserve-author-voice-profile-calibration.html">Extracting Falsifiable Syntactic &amp; Lexical Anchors From Historical Corpora</a></h3>
+        <p>How to calibrate an `iLang v5.0` author profile from 10+ historical posts or essays, separating descriptive evidence from hard rules so output never caricatures you.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/preserve-author-voice-profile-calibration.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/preserve-author-voice-profile-calibration.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Voice Calibration &amp; Agents</small>
+        <h3><a href="./guides/how-to-build-personal-writing-corpus.html">Corpus Hygiene: Extracting Verbatim Human Turns Without Agent Contamination</a></h3>
+        <p>Step-by-step method for assembling your own clean writing corpus from Git commits, sent emails, forum archives, and user-side chat exports.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/how-to-build-personal-writing-corpus.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/how-to-build-personal-writing-corpus.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Voice Calibration &amp; Agents</small>
+        <h3><a href="./guides/open-source-ai-humanizer-cli.html">Zero-Dependency Command-Line Stylometric Auditing for Markdown &amp; Docs</a></h3>
+        <p>Complete CLI documentation for `src/stylometry_audit.py`: JSON diagnostics, strict CI exit codes, stdin piping, and pure-English `::ILANG::v5.0` remediation output.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/open-source-ai-humanizer-cli.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/open-source-ai-humanizer-cli.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+<article class="card">
+      <div>
+        <small>Voice Calibration &amp; Agents</small>
+        <h3><a href="./guides/mcp-agent-skill-for-deai-editing.html">Connecting Claude Code, Codex, Antigravity &amp; Cursor to Humanizer MCP</a></h3>
+        <p>How to wire `https://humanizer.solutions/mcp` or install `SKILL.md` so your coding and writing agents audit burstiness and strip AI tells automatically before delivering.</p>
+      </div>
+      <div style="font-size:13px;margin-top:8px">
+        <a href="./guides/mcp-agent-skill-for-deai-editing.html">Read Research Note →</a> ·
+        <a href="https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.html">Studio Playbook ↗</a>
+      </div>
+    </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Frequently Asked Questions</h2>
+      <details class="faq-item" open><summary>Why do black-box AI humanizers hurt SEO and academic integrity?</summary><p>Stochastic synonym spinners mutate domain nouns and numeric precision (24.8% factual drift in our 24-cohort benchmark). Search engines and peer reviewers penalize garbled terminology, whereas deterministic structural editing strips machine filler with 0.0% factual drift.</p></details>
+      <details class="faq-item"><summary>What is sentence-length burstiness (CV = sigma / mu)?</summary><p>Burstiness is the standard deviation of sentence lengths divided by mean sentence length. Autoregressive LLMs cluster around 18 to 22 words (CV below 0.28), while authentic human prose alternates crisp 4-word verdicts with 32-word evidence clauses (CV &gt;= 0.45).</p></details>
+      <details class="faq-item"><summary>Where is the live MCP server and API hosted?</summary><p>The production Streamable HTTP MCP server runs without authentication at <a href="https://humanizer.solutions/mcp">https://humanizer.solutions/mcp</a> alongside the interactive studio at <a href="https://humanizer.solutions/">https://humanizer.solutions/</a>.</p></details>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
+      </div>
+      <div>
+        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
+        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

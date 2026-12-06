@@ -1,0 +1,51 @@
+{
+  "title": "iLang Humanizer: Open Multilingual LLM Stylometry Dataset, False-Positive Benchmark, and Deterministic Voice Restoration Engine",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Zhu, Long Quan",
+      "orcid": "0009-0004-4540-8082",
+      "affiliation": "iLang Inc."
+    }
+  ],
+  "description": "<p>Open-source computational stylometry research repository, 168-item multilingual LLM fingerprint dataset (EN, ZH, JA, KO), 24-cohort detector false-positive benchmark, and deterministic iLang v5.0 voice-restoration engine. Canonical web studio and Streamable HTTP MCP server at <a href=\"https://humanizer.solutions/\">https://humanizer.solutions/</a> and interactive research hub at <a href=\"https://ilang-ai.github.io/humanizer/\">https://ilang-ai.github.io/humanizer/</a>.</p>",
+  "keywords": [
+    "computational stylometry",
+    "AI humanizer",
+    "LLM fingerprints",
+    "burstiness",
+    "AI detector false positives",
+    "iLang",
+    "MCP"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://humanizer.solutions/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://ilang-ai.github.io/humanizer/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "10.5281/zenodo.24882863",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "10.5281/zenodo.24882865",
+      "relation": "compiles",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.24028757",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    }
+  ]
+}

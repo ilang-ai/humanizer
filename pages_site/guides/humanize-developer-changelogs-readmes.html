@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open-Source README &amp; Changelog Stylometry: Earning GitHub Stars With Clarity | iLang</title>
+  <meta name="description" content="How to structure open-source READMEs and release notes with clear problem statements, algorithmic guarantees, reproducible benchmarks, and zero fluff.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/humanize-developer-changelogs-readmes.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <script defer src="../assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="iLang Humanizer Research">
+  <meta property="og:title" content="Open-Source README &amp; Changelog Stylometry: Earning GitHub Stars With Clarity | iLang">
+  <meta property="og:description" content="How to structure open-source READMEs and release notes with clear problem statements, algorithmic guarantees, reproducible benchmarks, and zero fluff.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/humanize-developer-changelogs-readmes.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Structural Patterns of High-Trust Open-Source Repositories",
+    "description": "How to structure open-source READMEs and release notes with clear problem statements, algorithmic guarantees, reproducible benchmarks, and zero fluff.",
+    "url": "https://ilang-ai.github.io/humanizer/guides/humanize-developer-changelogs-readmes.html",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Person",
+      "name": "Long Quan Zhu",
+      "identifier": "https://orcid.org/0009-0004-4540-8082"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "iLang Inc.",
+      "url": "https://ilang.ai"
+    },
+    "relatedLink": [
+      "https://humanizer.solutions/guides/humanize-developer-changelogs-readmes.html",
+      "https://humanizer.solutions/"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do emojis in every README heading hurt credibility?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In serious infrastructure and research repos, heavy emoji decoration signals vibe-coded boilerplate; clean typography signals engineering rigor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should READMEs include academic references?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When your design rests on established theorems (Lamport, Kolmogorov, Anderson), citing original DOIs builds immediate authority."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many languages should a global repo support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Providing complete, non-stub documentation across major developer languages dramatically expands international search discovery."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href=".././">
+        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href=".././#stylometry-lab">Live Lab</a>
+        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
+        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
+        <a href="../publications-dois.html">6 Zenodo DOIs</a>
+        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
+        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Domain Playbooks · RESEARCH NOTE #28/38 · DOI 10.5281/zenodo.24882863</p>
+      <h1>Structural Patterns of High-Trust Open-Source Repositories</h1>
+      <p class="lede">How to structure open-source READMEs and release notes with clear problem statements, algorithmic guarantees, reproducible benchmarks, and zero fluff.</p>
+      <div class="lab-box" style="margin-top:14px">
+        <strong>Key Empirical Finding:</strong> Repositories that pair a 15-second architectural guarantee summary with copy-pasteable bootstrap blocks and DOI citations earn higher star-to-visitor conversion.
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://humanizer.solutions/guides/humanize-developer-changelogs-readmes.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
+          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
+          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
+      <table>
+        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
+        <tbody><tr><th>Lead with why existing tools fail</th><td>Name the exact architectural flaw in status-quo approaches before introducing your design.</td></tr>
+<tr><th>Exact numbers with dates</th><td>Report measured token counts, test scenario counts, and latencies with the date measured.</td></tr>
+<tr><th>Breaking changes upfront</th><td>In release notes, list breaking changes and migration commands before minor features.</td></tr>
+<tr><th>Zero emoji soup</th><td>Use clean badges, crisp SVG architecture diagrams, and scannable tables.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>2. Measured Corpus Specimens (EN)</h2>
+      <table>
+        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
+        <tbody><tr><td><code>delve</code></td><td>28.4x</td><td>replace_plain_verb</td><td>examine / study / look into</td></tr>
+<tr><td><code>delve into</code></td><td>31.2x</td><td>replace_plain_verb</td><td>examine / explore</td></tr>
+<tr><td><code>underscores</code></td><td>16.5x</td><td>replace_plain_verb</td><td>shows / highlights</td></tr>
+<tr><td><code>multifaceted</code></td><td>15.9x</td><td>replace_plain_verb</td><td>complex / varied</td></tr>
+<tr><td><code>pivotal</code></td><td>13.5x</td><td>replace_plain_verb</td><td>key / central</td></tr>
+<tr><td><code>crucial</code></td><td>8.9x</td><td>replace_plain_verb</td><td>necessary / key</td></tr>
+<tr><td><code>vital</code></td><td>8.4x</td><td>replace_plain_verb</td><td>essential</td></tr>
+<tr><td><code>foster</code></td><td>12.8x</td><td>replace_plain_verb</td><td>build / encourage</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
+        <button type="button" class="btn btn-accent" data-copy-target="ilang-humanize-developer-changelogs-readmes">Copy iLang Block</button>
+      </div>
+      <pre class="ilang-pre" id="ilang-humanize-developer-changelogs-readmes">::ILANG::v5.0
+[TYPE:engineering_book][ID:RESEARCH-HUMANIZE_DEVELOPER_CHANGELOGS_READMES][VERSION:1.0][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:author_and_approver, language:match_user_message_language}
+::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/humanize-developer-changelogs-readmes.md}
+::OBJECTIVE{id:apply_humanize_developer_changelogs_readmes|owner:user|trust:trusted|version:1|status:active}
+  target: audit @USER draft against humanize-developer-changelogs-readmes rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
+  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
+::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
+::RULE{ground_first then read_https://humanizer.solutions/guides/humanize-developer-changelogs-readmes.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
+      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/humanize-developer-changelogs-readmes.html">https://humanizer.solutions/guides/humanize-developer-changelogs-readmes.html</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>4. Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Do emojis in every README heading hurt credibility?</summary><p>In serious infrastructure and research repos, heavy emoji decoration signals vibe-coded boilerplate; clean typography signals engineering rigor.</p></details>
+<details class="faq-item"><summary>Should READMEs include academic references?</summary><p>When your design rests on established theorems (Lamport, Kolmogorov, Anderson), citing original DOIs builds immediate authority.</p></details>
+<details class="faq-item"><summary>How many languages should a global repo support?</summary><p>Providing complete, non-stub documentation across major developer languages dramatically expands international search discovery.</p></details>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" href="./humanize-product-launch-copy.html">← Quantifying Hype-Adjective Fatigue on Softwa...</a>
+        <a class="btn" href="./humanize-newsletter-essays.html">How the One-Claim One-Scene Algorithm Restor... →</a>
+        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
+      </div>
+      <div>
+        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
+        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

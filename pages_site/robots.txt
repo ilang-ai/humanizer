@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ilang-ai.github.io/humanizer/sitemap.xml

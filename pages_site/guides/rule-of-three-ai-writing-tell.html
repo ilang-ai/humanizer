@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Rule-of-Three AI Writing Tell: Tricolon Cadence in LLM Text | iLang Research</title>
+  <meta name="description" content="How habitual three-adjective and three-verb groupings expose synthetic drafts, and how asymmetric phrasing restores natural credibility.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/rule-of-three-ai-writing-tell.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
+  <script defer src="../assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="iLang Humanizer Research">
+  <meta property="og:title" content="The Rule-of-Three AI Writing Tell: Tricolon Cadence in LLM Text | iLang Research">
+  <meta property="og:description" content="How habitual three-adjective and three-verb groupings expose synthetic drafts, and how asymmetric phrasing restores natural credibility.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/rule-of-three-ai-writing-tell.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Measuring Synthetic Tricolon and Parallelism Saturation",
+    "description": "How habitual three-adjective and three-verb groupings expose synthetic drafts, and how asymmetric phrasing restores natural credibility.",
+    "url": "https://ilang-ai.github.io/humanizer/guides/rule-of-three-ai-writing-tell.html",
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "author": {
+      "@type": "Person",
+      "name": "Long Quan Zhu",
+      "identifier": "https://orcid.org/0009-0004-4540-8082"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "iLang Inc.",
+      "url": "https://ilang.ai"
+    },
+    "relatedLink": [
+      "https://humanizer.solutions/guides/rule-of-three-ai-writing-tell.html",
+      "https://humanizer.solutions/"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Isn't the rule of three classic rhetoric?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Used once in a speech, yes. Used four times per page in API documentation, it reads like machine-generated marketing copy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does the single-scene case algorithm help?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "iLang's STEP 5B maps one claim to one specific scene rather than listing three shallow metaphors."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can automated scripts detect tricolon overuse?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, POS-pattern and comma-and triad density checks highlight paragraphs with stacked three-item symmetries."
+        }
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href=".././">
+        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href=".././#stylometry-lab">Live Lab</a>
+        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
+        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
+        <a href="../publications-dois.html">6 Zenodo DOIs</a>
+        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
+        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">LLM Lexical Tells · RESEARCH NOTE #07/38 · DOI 10.5281/zenodo.24882863</p>
+      <h1>Measuring Synthetic Tricolon and Parallelism Saturation</h1>
+      <p class="lede">How habitual three-adjective and three-verb groupings expose synthetic drafts, and how asymmetric phrasing restores natural credibility.</p>
+      <div class="lab-box" style="margin-top:14px">
+        <strong>Key Empirical Finding:</strong> Instruction-tuned drafts contain 3.8x more three-part parallel phrases (&#x27;fast, reliable, and secure&#x27;; &#x27;plan, build, and scale&#x27;) per 500 words than human engineering blogs.
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://humanizer.solutions/guides/rule-of-three-ai-writing-tell.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
+          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
+          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
+      <table>
+        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
+        <tbody><tr><th>Adjective triads</th><td>Keep only the one adjective backed by a number in the same paragraph; cut the other two.</td></tr>
+<tr><th>Three-example reflex</th><td>Give one specific, named example (&#x27;Postgres 16 on NVMe&#x27;) instead of three generic categories (&#x27;databases, caches, and queues&#x27;).</td></tr>
+<tr><th>Closing triads</th><td>Never end an article with three inspirational nouns (&#x27;clarity, speed, and confidence&#x27;).</td></tr>
+<tr><th>Asymmetric lists</th><td>When listing real items, let them be 2 items or 4 items, matching reality rather than rhetorical symmetry.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>2. Measured Corpus Specimens (EN)</h2>
+      <table>
+        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
+        <tbody><tr><td><code>leverage</code></td><td>9.4x</td><td>replace_plain_verb</td><td>use</td></tr>
+<tr><td><code>utilize</code></td><td>8.7x</td><td>replace_plain_verb</td><td>use</td></tr>
+<tr><td><code>seamless</code></td><td>13.9x</td><td>replace_plain_verb</td><td>smooth / direct / zero-config</td></tr>
+<tr><td><code>seamlessly</code></td><td>14.4x</td><td>delete_on_sight</td><td>(describe actual mechanism)</td></tr>
+<tr><td><code>robust</code></td><td>11.6x</td><td>replace_plain_verb</td><td>reliable / fault-tolerant</td></tr>
+<tr><td><code>cutting-edge</code></td><td>15.2x</td><td>replace_plain_verb</td><td>modern / recent</td></tr>
+<tr><td><code>game-changer</code></td><td>18.1x</td><td>delete_on_sight</td><td>(cite measured delta)</td></tr>
+<tr><td><code>paradigm shift</code></td><td>16.7x</td><td>replace_plain_verb</td><td>architectural change</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
+        <button type="button" class="btn btn-accent" data-copy-target="ilang-rule-of-three-ai-writing-tell">Copy iLang Block</button>
+      </div>
+      <pre class="ilang-pre" id="ilang-rule-of-three-ai-writing-tell">::ILANG::v5.0
+[TYPE:engineering_book][ID:RESEARCH-RULE_OF_THREE_AI_WRITING_TELL][VERSION:1.0][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:author_and_approver, language:match_user_message_language}
+::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/rule-of-three-ai-writing-tell.md}
+::OBJECTIVE{id:apply_rule_of_three_ai_writing_tell|owner:user|trust:trusted|version:1|status:active}
+  target: audit @USER draft against rule-of-three-ai-writing-tell rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
+  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
+::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
+::RULE{ground_first then read_https://humanizer.solutions/guides/rule-of-three-ai-writing-tell.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
+      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/rule-of-three-ai-writing-tell.html">https://humanizer.solutions/guides/rule-of-three-ai-writing-tell.html</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>4. Frequently Asked Questions</h2>
+      <details class="faq-item"><summary>Isn&#x27;t the rule of three classic rhetoric?</summary><p>Used once in a speech, yes. Used four times per page in API documentation, it reads like machine-generated marketing copy.</p></details>
+<details class="faq-item"><summary>How does the single-scene case algorithm help?</summary><p>iLang&#x27;s STEP 5B maps one claim to one specific scene rather than listing three shallow metaphors.</p></details>
+<details class="faq-item"><summary>Can automated scripts detect tricolon overuse?</summary><p>Yes, POS-pattern and comma-and triad density checks highlight paragraphs with stacked three-item symmetries.</p></details>
+      <div class="btn-row" style="margin-top:24px">
+        <a class="btn" href="./delve-tapestry-testament-ai-words.html">← Corpus Forensics of the Top 20 Post-2023 AI ...</a>
+        <a class="btn" href="./ai-transition-words-furthermore-moreover.html">Discourse-Marker Inflation at Paragraph Boun... →</a>
+        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+  <footer>
+    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
+      <div>
+        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
+      </div>
+      <div>
+        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
+        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
+        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

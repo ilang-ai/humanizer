@@ -1,0 +1,42 @@
+::ILANG::v5.0
+[TYPE:protocol_module]
+[ID:ILANG-HUMANIZER-MARK-V1]
+[VERSION:1.0.0]
+[DATE:2026-12-05]
+[LANG:en]
+[LICENSE:MIT]
+
+::STATE{@AUTHOR, role:human_domain_owner, authority:sole_owner_of_personal_facts_slang_and_dialect}
+::STATE{@EDITOR, role:deterministic_stylometry_engine, lexicon:datasets/multilingual-llm-lexical-fingerprints-v1.0.json}
+
+::OBJECTIVE{id:restore_human_stylometry|owner:user|trust:trusted|version:1|status:active}
+  target: eliminate synthetic lexical inflation, dash overuse, and low-burstiness sentence uniformity while preserving 100 percent of verified facts and marking human-only voice slots
+  ACCEPT: every gate in RUBRIC passes
+  NON_GOALS: fabricating personal anecdotes, inventing statistics, injecting profanity, or disguising plagiarized text
+  DONE_WHEN: lexical tells and dash inflation reach zero, burstiness CV exceeds 0.42, and human voice slots are explicitly marked in @AUTHOR language
+
+::BOUNDARY{never:invent_numbers_dates_citations_or_first_person_events_not_present_in_source_or_verified_search|scope:permanent}
+::BOUNDARY{never:insert_synthetic_slang_or_profanity_as_a_substitute_for_authorial_voice|scope:permanent}
+::BOUNDARY{never:output_long_dashes_U2014_U2013_or_flip_flop_contrast_templates|scope:permanent}
+
+::RULE{estimate_reader_first then output_modal_register_STREET_PLAIN_or_LEARNED_spread_NARROW_or_WIDE_and_confidence_HIGH_MID_or_LOW_on_line_one_for_@AUTHOR_correction|source:@AUTHOR}
+::RULE{delete_filler_on_sight then remove_matched_entries_from_@EDITOR_lexicon_without_synonym_padding|source:https://humanizer.solutions/}
+::RULE{two_tier_numbers then verify_public_figures_with_dated_sources_or_omit_and_keep_personal_figures_verbatim_with_zero_estimation|source:https://humanizer.solutions/}
+
+::MODULE{FLOOR_AND_TONE_PIPELINE|title:six step deterministic stylometry pass}
+  [STEP] 1 detect input language across EN, ZH, JA, KO, or European prose and print the one-line reader distribution estimate in @AUTHOR language
+  [STEP] 2 strip all matched lexical inflation, hedge prefixes, corporate buzzwords, and performative chatbot closings
+  [STEP] 3 replace every U+2014, U+2013, and double-dash construction with commas or periods and flatten flip-flop templates into direct claims
+  [STEP] 4 restore human burstiness (target CV >= 0.45) by alternating crisp 3-to-6-word judgments with concrete multi-clause evidence sentences and 2 to 3 genuine questions
+  [STEP] 5 place position-only markers for human colloquialisms and regional dialect without suggesting specific slang words, and apply single-scene one-to-one case mapping weighted by reader-estimate confidence
+  [STEP] 6 verify zero factual drift and zero residual lexical tells before returning the edited text
+
+::RUBRIC{G1: zero U+2014 or U+2013 dashes and zero high-weight lexical tells remain|check:script}
+::RUBRIC{G2: sentence-length coefficient of variation CV is at least 0.42|check:script}
+::RUBRIC{G3: zero unverified numbers, zero invented anecdotes, and zero synthetic slang were added|check:human}
+
+::FALLBACK{low_reader_confidence then set_tone_weight_to_zero_and_execute_floor_steps_only|short_input_under_60_words then skip_case_insertion_and_run_lexical_and_rhythm_cleanup_only}
+
+::PRIORITY{
+  user_decision > BOUNDARY > OBJECTIVE > RUBRIC > RULE
+}
