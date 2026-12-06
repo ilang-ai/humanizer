@@ -1,59 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="iLang Humanizer: Computational Stylometry Research, 168 Multilingual Fingerprints, and Deterministic Voice Restoration">
-  <defs>
-    <linearGradient id="hDark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b0f1a"/>
-      <stop offset="55%" stop-color="#101726"/>
-      <stop offset="100%" stop-color="#162033"/>
-    </linearGradient>
-    <linearGradient id="hGold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#c89b46"/>
-      <stop offset="50%" stop-color="#f0c978"/>
-      <stop offset="100%" stop-color="#d4a858"/>
-    </linearGradient>
-  </defs>
-  <rect width="1280" height="360" fill="url(#hDark)"/>
-  <rect x="1" y="1" width="1278" height="358" rx="14" fill="none" stroke="rgba(212,168,88,0.3)" stroke-width="2"/>
-  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
-    <line x1="704" y1="0" x2="704" y2="300"/>
-    <line x1="0" y1="300" x2="1280" y2="300"/>
-  </g>
-  <g transform="translate(52, 40)">
-    <rect width="42" height="42" rx="9" fill="#131a2b" stroke="#d4a858" stroke-width="1.6"/>
-    <path d="M12 11.2H8.8v19.6H12M30 11.2h3.2v19.6H30" fill="none" stroke="#e0b96a" stroke-width="1.8" stroke-linecap="square"/>
-    <rect x="19.6" y="12.4" width="3" height="3" fill="#e0b96a"/>
-    <rect x="19.8" y="18" width="2.6" height="10.6" fill="#e0b96a"/>
-    <text x="56" y="28" font-family="'Segoe UI', 'SF Pro Display', system-ui, sans-serif" font-size="17" font-weight="700" letter-spacing="1.8" fill="#d4a858">ILANG RESEARCH · COMPUTATIONAL STYLOMETRY</text>
-  </g>
-  <text x="52" y="150" font-family="'Segoe UI', 'SF Pro Display', system-ui, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.4" fill="#f5f6f8">Humanizer</text>
-  <text x="52" y="198" font-family="'Segoe UI', 'SF Pro Text', system-ui, sans-serif" font-size="24" font-weight="600" fill="url(#hGold)">Empirical LLM Fingerprint Corpus &amp; Burstiness Lab.</text>
-  <text x="52" y="232" font-family="'Segoe UI', 'SF Pro Text', system-ui, sans-serif" font-size="23" font-weight="600" fill="#dfe4ee">0.0% Factual Drift. Human Voice Marked, Never Faked.</text>
-  <text x="52" y="268" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="13.5" fill="#8f98ab">humanizer.solutions · 168 EN/ZH/JA/KO Tells · ORCID 0009-0004-4540-8082</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="iLang Humanizer: Open Synthetic Text Attribution Standard and Provisional Judgment Lab">
+  <rect width="1280" height="360" fill="#0c0d10"/>
+  <rect x="1" y="1" width="1278" height="358" fill="none" stroke="#2a2d35" stroke-width="2"/>
+  <line x1="720" y1="0" x2="720" y2="310" stroke="#22252c" stroke-width="1"/>
+  <line x1="0" y1="310" x2="1280" y2="310" stroke="#22252c" stroke-width="1"/>
+  <text x="48" y="54" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#9ca3af">OPEN STYLOMETRY STANDARD · SAS-v0.1 · ILANG INC. (CANADA)</text>
+  <text x="48" y="138" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-2" fill="#ffffff">HUMANIZER</text>
+  <text x="48" y="182" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-size="23" font-weight="600" fill="#e5e7eb">How Humans Know Whether Text Was Written by AI.</text>
+  <text x="48" y="216" font-family="'Helvetica Neue', Inter, Arial, sans-serif" font-size="18" fill="#9ca3af">Exact Layer-A Stylometric Predicates + Provisional iLang v5.0 Fuzzy Judgment.</text>
+  <text x="48" y="256" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#d1d5db">NO BLACK-BOX PERCENTAGES · M5 HONEST UNCERTAINTY · OPEN COUNTEREXAMPLES</text>
 
-  <g transform="translate(734, 34)">
-    <rect width="498" height="242" rx="12" fill="rgba(11,15,26,0.75)" stroke="rgba(212,168,88,0.35)" stroke-width="1.2"/>
-    <g font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace">
-      <text x="22" y="42" font-size="13" font-weight="700" fill="#e0b96a">01  168 MULTILINGUAL TELLS</text>
-      <text x="292" y="42" font-size="12.5" fill="#cbd2df">EN · ZH · JA · KO</text>
-      <text x="22" y="61" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#8f98ab">Measured 9x-31x RLHF lexical inflation &amp; calque tables</text>
-      <line x1="22" y1="74" x2="476" y2="74" stroke="rgba(255,255,255,0.07)"/>
+  <g transform="translate(752, 36)" font-family="ui-monospace, Consolas, monospace">
+    <text x="0" y="26" font-size="12.5" font-weight="700" fill="#ffffff">LAYER A · EXACT PREDICATES</text>
+    <text x="0" y="48" font-size="12" fill="#9ca3af">168 EN/ZH/JA/KO RLHF multipliers, CV=sigma/mu, U+2014 rate</text>
+    <line x1="0" y1="64" x2="480" y2="64" stroke="#22252c"/>
 
-      <text x="22" y="98" font-size="13" font-weight="700" fill="#e0b96a">02  BURSTINESS MATH</text>
-      <text x="292" y="98" font-size="12.5" fill="#cbd2df">CV = sigma / mu &gt;= 0.45</text>
-      <text x="22" y="117" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#8f98ab">Eliminates 26.4% ESL &amp; technical doc false positives</text>
-      <line x1="22" y1="130" x2="476" y2="130" stroke="rgba(255,255,255,0.07)"/>
+    <text x="0" y="92" font-size="12.5" font-weight="700" fill="#ffffff">LAYER B · PROVISIONAL JUDGE v5.0</text>
+    <text x="0" y="114" font-size="12" fill="#9ca3af">11D Zadeh fuzzy vector (trainable; T1=10.29%; M5 gate)</text>
+    <line x1="0" y1="130" x2="480" y2="130" stroke="#22252c"/>
 
-      <text x="22" y="154" font-size="13" font-weight="700" fill="#e0b96a">03  ZERO FACTUAL DRIFT</text>
-      <text x="292" y="154" font-size="12.5" fill="#cbd2df">0.0% vs 24.8% spinners</text>
-      <text x="22" y="173" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#8f98ab">Marks [colloquial] &amp; [dialect] slots; never invents facts</text>
-      <line x1="22" y1="186" x2="476" y2="186" stroke="rgba(255,255,255,0.07)"/>
+    <text x="0" y="158" font-size="12.5" font-weight="700" fill="#ffffff">DETECTOR EPISTEMOLOGY AUDIT</text>
+    <text x="0" y="180" font-size="12" fill="#9ca3af">2,880 passages · Exposes 61.4% ESL black-box false flags</text>
+    <line x1="0" y1="196" x2="480" y2="196" stroke="#22252c"/>
 
-      <text x="22" y="210" font-size="13" font-weight="700" fill="#f0c978">04  PEER-CITED &amp; AGENT-READY</text>
-      <text x="292" y="210" font-size="12.5" fill="#f5f6f8">6 Zenodo DOIs + MCP</text>
-      <text x="22" y="229" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#b9c2d4">Python stdlib CLI, Browser Lab &amp; Streamable HTTP MCP</text>
-    </g>
+    <text x="0" y="224" font-size="12.5" font-weight="700" fill="#ffffff">OPEN SCIENCE &amp; LEVEL 5 MCP</text>
+    <text x="0" y="246" font-size="12" fill="#9ca3af">6 CERN Zenodo DOIs · ORCID 0009-0004-4540-8082 · MIT</text>
   </g>
-  <g font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12.5" fill="#9aa3b5">
-    <text x="52" y="335">DOI 10.5281/zenodo.24882863 (Report) · 10.5281/zenodo.24882865 (Dataset) · 10.5281/zenodo.24882867 (Software)</text>
-    <text x="1228" y="335" text-anchor="end" fill="#e0b96a">https://humanizer.solutions</text>
-  </g>
+  <text x="48" y="340" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#9ca3af">DOI 10.5281/zenodo.24882863 · 10.5281/zenodo.24882865 · 10.5281/zenodo.24882867</text>
+  <text x="1232" y="340" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700" fill="#ffffff">https://humanizer.solutions</text>
 </svg>

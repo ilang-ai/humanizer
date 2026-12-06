@@ -3,190 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Streamable HTTP MCP Server &amp; Agent Skill for Deterministic DeAI Editing | iLang</title>
-  <meta name="description" content="How to wire `https://humanizer.solutions/mcp` or install `SKILL.md` so your coding and writing agents audit burstiness and strip AI tells automatically before delivering.">
+  <title>Streamable HTTP MCP for Synthetic Text Attribution &amp; Provisional Judgment | iLang Stylometry Standard</title>
+  <meta name="description" content="Specification for connecting Claude Code, Google Antigravity, Cursor, and custom editorial agents to https://humanizer.solutions/mcp for transparent Layer-A + JUDGE v5.0 auditing.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/mcp-agent-skill-for-deai-editing.html">
-  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
-  <script defer src="../assets/lab.js"></script>
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="iLang Humanizer Research">
-  <meta property="og:title" content="Streamable HTTP MCP Server &amp; Agent Skill for Deterministic DeAI Editing | iLang">
-  <meta property="og:description" content="How to wire `https://humanizer.solutions/mcp` or install `SKILL.md` so your coding and writing agents audit burstiness and strip AI tells automatically before delivering.">
+  <meta property="og:title" content="Streamable HTTP MCP for Synthetic Text Attribution &amp; Provisional Judgment | iLang Stylometry Standard">
+  <meta property="og:description" content="Specification for connecting Claude Code, Google Antigravity, Cursor, and custom editorial agents to https://humanizer.solutions/mcp for transparent Layer-A + JUDGE v5.0 auditing.">
   <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/mcp-agent-skill-for-deai-editing.html">
-  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ilanginc">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Connecting Claude Code, Codex, Antigravity & Cursor to Humanizer MCP",
-    "description": "How to wire `https://humanizer.solutions/mcp` or install `SKILL.md` so your coding and writing agents audit burstiness and strip AI tells automatically before delivering.",
-    "url": "https://ilang-ai.github.io/humanizer/guides/mcp-agent-skill-for-deai-editing.html",
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
-    "author": {
-      "@type": "Person",
-      "name": "Long Quan Zhu",
-      "identifier": "https://orcid.org/0009-0004-4540-8082"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "iLang Inc.",
-      "url": "https://ilang.ai"
-    },
-    "relatedLink": [
-      "https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.html",
-      "https://humanizer.solutions/"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Does `https://humanizer.solutions/mcp` require an API key?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "No. Read-only lexicon lookups, guide retrieval, and stateless stylometric scoring require zero authentication and retain zero text."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Which agents support this MCP server and skill?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Claude Code, Google Antigravity, OpenAI Codex, Cursor, Windsurf, Gemini CLI, GitHub Copilot, and Hermes Agent."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Where are the machine-readable discovery cards hosted?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "At `/.well-known/mcp/server-card.json`, `/.well-known/agent-skills/index.json`, `/.well-known/ai-catalog.json`, and `/openapi.json`."
-        }
-      }
-    ]
-  }
-]
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Agent-Native Verification Protocol: Streamable HTTP MCP at humanizer.solutions/mcp", "description": "Specification for connecting Claude Code, Google Antigravity, Cursor, and custom editorial agents to https://humanizer.solutions/mcp for transparent Layer-A + JUDGE v5.0 auditing.", "url": "https://ilang-ai.github.io/humanizer/guides/mcp-agent-skill-for-deai-editing.html", "author": {"@type": "Person", "name": "Long Quan Zhu", "identifier": "https://orcid.org/0009-0004-4540-8082"}, "citation": "https://doi.org/10.5281/zenodo.24882863", "isBasedOn": "https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.html"}</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href=".././">
-        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Standard
+        <small>SAS-v0.1 · Open Attribution &amp; Provisional Judgment Lab</small>
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href=".././#stylometry-lab">Live Lab</a>
-        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
-        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
-        <a href="../publications-dois.html">6 Zenodo DOIs</a>
-        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
-        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Forensic Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">Benchmarks &amp; SX</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">6 DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute (humanizer.solutions) ↗</a>
       </nav>
     </div>
   </header>
   <main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="kicker">Voice Calibration &amp; Agents · RESEARCH NOTE #38/38 · DOI 10.5281/zenodo.24882863</p>
-      <h1>Connecting Claude Code, Codex, Antigravity &amp; Cursor to Humanizer MCP</h1>
-      <p class="lede">How to wire `https://humanizer.solutions/mcp` or install `SKILL.md` so your coding and writing agents audit burstiness and strip AI tells automatically before delivering.</p>
-      <div class="lab-box" style="margin-top:14px">
-        <strong>Key Empirical Finding:</strong> Agents equipped with a deterministic `audit_stylometry` MCP tool eliminate 98% of residual filler words and long dashes on their first self-check pass.
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Provisional Judgment &amp; Protocols · MONOGRAPH #38/38 · SAS-v0.1</p>
+        <h1>Agent-Native Verification Protocol: Streamable HTTP MCP at humanizer.solutions/mcp</h1>
+        <p class="sub">Specification for connecting Claude Code, Google Antigravity, Cursor, and custom editorial agents to https://humanizer.solutions/mcp for transparent Layer-A + JUDGE v5.0 auditing.</p>
+        <div class="card" style="margin-bottom:20px">
+          <strong>Empirical Corpus Finding (DOI 10.5281/zenodo.24882863):</strong> Zero-auth Streamable HTTP MCP at https://humanizer.solutions/mcp serves deterministic Layer-A counts and provisional JUDGE v5.0 vectors in &lt;35ms on Cloudflare Edge.
+        </div>
         <div class="btn-row">
-          <a class="btn btn-primary" href="https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
-          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
-          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+          <a class="btn btn-ink" href="https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.html">Open Full Standard &amp; Live Lab on humanizer.solutions ↗</a>
+          <a class="btn" href="https://ilang-ai.github.io/humanizer/#lab">Test Passage in Browser Lab</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
-      <table>
-        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
-        <tbody><tr><th>Zero-auth Streamable HTTP MCP</th><td>Point any MCP client directly at `https://humanizer.solutions/mcp` (`protocolVersion: 2025-11-25`).</td></tr>
-<tr><th>Four built-in MCP tools</th><td>Call `audit_stylometry`, `lookup_fingerprints`, `generate_ilang_book`, and `list_guides`.</td></tr>
-<tr><th>WebMCP &amp; Agent-Ready GEO</th><td>Browsers with `navigator.modelContext` discover tools automatically on page load.</td></tr>
-<tr><th>Drop-in `SKILL.md`</th><td>Copy `SKILL.md` into `.claude/skills/`, `.agents/skills/`, or Antigravity skills for offline agent enforcement.</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>2. Measured Corpus Specimens (EN)</h2>
-      <table>
-        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
-        <tbody><tr><td><code>in conclusion</code></td><td>12.1x</td><td>delete_on_sight</td><td>(end on concrete claim)</td></tr>
-<tr><td><code>to summarize</code></td><td>9.8x</td><td>delete_on_sight</td><td>(omit summary header)</td></tr>
-<tr><td><code>i hope this helps</code></td><td>26.0x</td><td>delete_on_sight</td><td>(remove assistant sign-off)</td></tr>
-<tr><td><code>let&#x27;s explore</code></td><td>16.8x</td><td>delete_on_sight</td><td>(begin analysis directly)</td></tr>
-<tr><td><code>let&#x27;s dive in</code></td><td>18.2x</td><td>delete_on_sight</td><td>(begin section directly)</td></tr>
-<tr><td><code>food for thought</code></td><td>14.5x</td><td>delete_on_sight</td><td>(end on concrete question)</td></tr>
-<tr><td><code>only time will tell</code></td><td>16.3x</td><td>delete_on_sight</td><td>(state measurable indicator)</td></tr>
-<tr><td><code>delve</code></td><td>28.4x</td><td>replace_plain_verb</td><td>examine / study / look into</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
-        <button type="button" class="btn btn-accent" data-copy-target="ilang-mcp-agent-skill-for-deai-editing">Copy iLang Block</button>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Layer-A Observable Indicators &amp; Epistemic Boundaries</h2>
+        <table>
+          <thead><tr><th style="width:28%">Forensic Dimension</th><th>Observable Criterion &amp; Human Baseline Contrast</th></tr></thead>
+          <tbody><tr><th>audit_stylometry / audit_attribution</th><td>Returns exact lexical hits, burstiness CV, dash rate, and provisional 11D ::JUDGE{v5.0} vector.</td></tr>
+<tr><th>lookup_fingerprints</th><td>Queries the 168-item EN/ZH/JA/KO lexicon by language, category, or keyword.</td></tr>
+<tr><th>get_open_counterexamples</th><td>Retrieves SX-001 through SX-008 boundary cases and SPEC-v5.0 calibration metrics.</td></tr>
+<tr><th>Level 5 Agent-Native compliance</th><td>Verified support for llms.txt, Accept: text/markdown, /.well-known/search, api-catalog, ARD, A2A, and WebMCP.</td></tr></tbody>
+        </table>
       </div>
-      <pre class="ilang-pre" id="ilang-mcp-agent-skill-for-deai-editing">::ILANG::v5.0
-[TYPE:engineering_book][ID:RESEARCH-MCP_AGENT_SKILL_FOR_DEAI_EDITING][VERSION:1.0][DATE:2026-12-05][LANG:en]
-::STATE{@USER, role:author_and_approver, language:match_user_message_language}
-::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.md}
-::OBJECTIVE{id:apply_mcp_agent_skill_for_deai_editing|owner:user|trust:trusted|version:1|status:active}
-  target: audit @USER draft against mcp-agent-skill-for-deai-editing rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
-  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
-::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
-::RULE{ground_first then read_https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
-      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.html">https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.html</a>.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>4. Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>Does `https://humanizer.solutions/mcp` require an API key?</summary><p>No. Read-only lexicon lookups, guide retrieval, and stateless stylometric scoring require zero authentication and retain zero text.</p></details>
-<details class="faq-item"><summary>Which agents support this MCP server and skill?</summary><p>Claude Code, Google Antigravity, OpenAI Codex, Cursor, Windsurf, Gemini CLI, GitHub Copilot, and Hermes Agent.</p></details>
-<details class="faq-item"><summary>Where are the machine-readable discovery cards hosted?</summary><p>At `/.well-known/mcp/server-card.json`, `/.well-known/agent-skills/index.json`, `/.well-known/ai-catalog.json`, and `/openapi.json`.</p></details>
-      <div class="btn-row" style="margin-top:24px">
-        <a class="btn" href="./open-source-ai-humanizer-cli.html">← Zero-Dependency Command-Line Stylometric Aud...</a>
-        <a class="btn" href="./chatgpt-overused-words-list.html">Empirical Frequency Study of 64 Overused Cha... →</a>
-        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <h2>Pure-English iLang v5.0 Forensic Audit Protocol</h2>
+          <button type="button" class="btn" data-copy-target="il-mcp-agent-skill-for-deai-editing">Copy Audit Protocol</button>
+        </div>
+        <pre class="ilang-pre" id="il-mcp-agent-skill-for-deai-editing">::ILANG::v5.0
+[TYPE:engineering_book][ID:FORENSIC-MCP_AGENT_SKILL_FOR_DEAI_EDITING][VERSION:0.1][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:human_reviewer, reply_language:match_user_input}
+::STATE{@AGENT, role:forensic_auditor, mcp:https://humanizer.solutions/mcp, monograph:https://humanizer.solutions/guides/mcp-agent-skill-for-deai-editing.md}
+::OBJECTIVE{id:inspect_mcp_agent_skill_for_deai_editing|owner:user|trust:trusted|version:1|status:active}
+  target: evaluate @USER text for mcp-agent-skill-for-deai-editing Layer-A predicates via https://humanizer.solutions/mcp and output provisional JUDGE v5.0 mode without fabricating binary AI percentages
+  DONE_WHEN: human reviewer inspects exact matched phrases, burstiness CV, and open counterexample boundaries (SX-001 to SX-008)
+::BOUNDARY{never:fabricate_opaque_ai_scores_or_rewrite_text_to_conceal_ai_origin|scope:permanent}
+::RULE{dna2_epistemic_gate then route_cer_below_0.30_or_evd_below_0.25_to_M5|source:https://humanizer.solutions/}</pre>
       </div>
-    </div>
-  </section>
-
-  </main>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Methodological Questions</h2>
+        <div class='card' style='margin-bottom:12px'><strong>Does https://humanizer.solutions/mcp require an API key or OAuth token?</strong><p style='margin:6px 0 0;color:var(--muted)'>No. All read and forensic audit tools are publicly accessible over HTTPS with zero authentication.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>Does the MCP server rewrite or disguise text?</strong><p style='margin:6px 0 0;color:var(--muted)'>No. It is strictly a read-only forensic measurement and provisional judgment server.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>How do I add it in Claude Code?</strong><p style='margin:6px 0 0;color:var(--muted)'>Run: claude mcp add --transport http humanizer https://humanizer.solutions/mcp</p></div>
+      </div>
+    </section>
+    </main>
   <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
-      <div>
-        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
-      </div>
-      <div>
-        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
-        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
-      </div>
+    <div class="wrap">
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level 5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
     </div>
   </footer>
 </body>

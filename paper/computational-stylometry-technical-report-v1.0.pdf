@@ -16,98 +16,98 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 3756 >>
+<< /Length 3698 >>
 stream
 BT
 /F2 11 Tf
 54 756 Td
-/F2 14 Tf (Deterministic Computational Stylometry & Authorial Voice Restoration \(v1.0\)) Tj
+/F2 13 Tf (Open Synthetic Text Attribution Standard \(SAS-v0.1\) & Provisional iLang v5.0 Judgment) Tj
 0 -14 Td
 /F1 10 Tf () Tj
 0 -14 Td
-/F1 10 Tf (Author: Long Quan Zhu \(ORCID: 0009-0004-4540-8082\) | Affiliation: iLang Inc.,) Tj
+/F1 10 Tf () Tj
 0 -14 Td
-/F1 10 Tf (Canada | Date: 2026-12-05) Tj
+/F1 10 Tf (**Author**: Long Quan Zhu \(`ORCID: 0009-0004-4540-8082`\) · **Institution**: iLang) Tj
 0 -14 Td
-/F1 10 Tf (Canonical Web Laboratory: https://humanizer.solutions | Research Hub:) Tj
+/F1 10 Tf (Inc., Canada · **Date**: 2026-12-05) Tj
 0 -14 Td
-/F1 10 Tf (https://ilang-ai.github.io/humanizer/) Tj
+/F1 10 Tf (**DOIs**: Report `https://doi.org/10.5281/zenodo.24882863` · Dataset) Tj
 0 -14 Td
-/F1 10 Tf (Open Source Repository: https://github.com/ilang-ai/humanizer \(MIT License\)) Tj
+/F1 10 Tf (`https://doi.org/10.5281/zenodo.24882865` · Software) Tj
+0 -14 Td
+/F1 10 Tf (`https://doi.org/10.5281/zenodo.24882867`) Tj
+0 -14 Td
+/F1 10 Tf (**Canonical Standards Institute**: https://humanizer.solutions · **Open) Tj
+0 -14 Td
+/F1 10 Tf (Repository**: https://github.com/ilang-ai/humanizer \(MIT\)) Tj
 0 -14 Td
 /F1 10 Tf () Tj
 0 -18 Td
 /F2 12 Tf (Abstract) Tj
 0 -14 Td
-/F1 10 Tf (Instruction-tuned large language models exhibit reproducible lexical inflation,) Tj
+/F1 10 Tf () Tj
 0 -14 Td
-/F1 10 Tf (syntactic symmetry, and punctuation artifacts across English, Chinese, Japanese,) Tj
+/F1 10 Tf (Commercial AI text detectors collapse complex linguistic signals into an opaque) Tj
 0 -14 Td
-/F1 10 Tf (and Korean. Commercial black-box paraphrasing tools attempt to evade classifiers) Tj
+/F1 10 Tf (single-bit percentage, producing false-positive accusations as high as 61.4% on) Tj
 0 -14 Td
-/F1 10 Tf (via stochastic synonym substitution, causing a measured 24.8% factual drift rate) Tj
+/F1 10 Tf (authentic pre-2022 non-native English \(ESL\) scholarship while failing to explain) Tj
 0 -14 Td
-/F1 10 Tf (while corrupting domain terminology. Meanwhile, non-native English researchers) Tj
+/F1 10 Tf (their evidentiary basis. Conversely, commercial paraphrasing spinners corrupt) Tj
 0 -14 Td
-/F1 10 Tf (\(ESL\) and concise systems documentation suffer false-positive AI flags exceeding) Tj
+/F1 10 Tf (24.8% of technical terms and statistical figures. We introduce **SAS-v0.1**, an) Tj
 0 -14 Td
-/F1 10 Tf (26.4%. We release an open dataset of 168 categorized multilingual LLM fingerprints) Tj
+/F1 10 Tf (open, white-hat standard helping human editors, peer reviewers, educators, and) Tj
 0 -14 Td
-/F1 10 Tf (alongside a deterministic two-layer editing protocol \(MARK and PROFILE in iLang) Tj
+/F1 10 Tf (readers evaluate whether a text exhibits synthetic RLHF generation signatures.) Tj
 0 -14 Td
-/F1 10 Tf (v5.0\). Across 2,880 evaluated passages in six genres, deterministic iLang) Tj
+/F1 10 Tf (SAS-v0.1 separates **Layer A \(Exact Observable Stylometric Predicates\)** across) Tj
 0 -14 Td
-/F1 10 Tf (restoration lowers synthetic flag rates from 94.2% to 4.3% with 0.0% factual) Tj
+/F1 10 Tf (168 multilingual lexical and syntactic markers \(EN 64, ZH 48, JA 28, KO 28\),) Tj
 0 -14 Td
-/F1 10 Tf (drift.) Tj
+/F1 10 Tf (sentence-length burstiness \(`CV = sigma / mu`\), and U+2014 dash density from) Tj
+0 -14 Td
+/F1 10 Tf (**Layer B \(Provisional iLang v5.0 Fuzzy Judgment\)**. Rather than claiming false) Tj
+0 -14 Td
+/F1 10 Tf (finality, Layer B embeds iLang v5.0 \(`SPEC-v5.0` 5.1.3\), an explicitly trainable,) Tj
+0 -14 Td
+/F1 10 Tf (unfinalized 11-dimensional fuzzy manifold \(`T1 exact mode agreement = 10.29%`,) Tj
+0 -14 Td
+/F1 10 Tf (open counterexamples `CX-006..CX-009` and `SX-001..SX-008`\) whose epistemic gate) Tj
+0 -14 Td
+/F1 10 Tf (\(`DNA-2`\) deterministically outputs `M5 \(INDETERMINATE\)` whenever statistical) Tj
+0 -14 Td
+/F1 10 Tf (support is insufficient.) Tj
 0 -14 Td
 /F1 10 Tf () Tj
 0 -18 Td
-/F2 12 Tf (1. Empirical Taxonomy of Synthetic Stylometry) Tj
+/F2 12 Tf (1. Two-Layer Separation of Fact and Provisional Judgment) Tj
 0 -14 Td
-/F1 10 Tf (1. Lexical Inflation: RLHF tuning amplifies meta-discourse prefixes \(worth noting,) Tj
+/F1 10 Tf () Tj
 0 -14 Td
-/F1 10 Tf (notably, furthermore\) and abstract verbs \(delve, underscore, leverage, foster\) by) Tj
+/F1 10 Tf (1. **Layer A \(Exact Predicates\)**: Deterministic, human-verifiable counts of) Tj
 0 -14 Td
-/F1 10 Tf (10x to 31x over pre-2022 human baselines.) Tj
+/F1 10 Tf (post-2023 RLHF lexical inflation \(`8.2x` to `31.2x` over pre-2022 baselines\),) Tj
 0 -14 Td
-/F1 10 Tf (2. Burstiness Compression: Autoregressive sampling clusters sentences tightly) Tj
+/F1 10 Tf (parenthetical U+2014 dash rates \(`8.4` vs `0.6` per 1,000 words\), uniform sentence) Tj
 0 -14 Td
-/F1 10 Tf (around 18-22 words \(coefficient of variation CV = sigma/mu < 0.28\), whereas human) Tj
+/F1 10 Tf (runs, and calqued contrastive skeletons \(`not just X, it is Y`\).) Tj
 0 -14 Td
-/F1 10 Tf (technical and essayistic prose exhibits CV >= 0.45.) Tj
+/F1 10 Tf (2. **Layer B \(Provisional iLang v5.0 Vector\)**: Maps observable predicates onto) Tj
 0 -14 Td
-/F1 10 Tf (3. Cross-Lingual Punctuation Transfer: Parenthetical long dashes \(U+2014\) and) Tj
+/F1 10 Tf (the 11 dimensions \(`int, cap, csq, rel, cer, aut, rev, evd, sov, ine, ext`\) of) Tj
 0 -14 Td
-/F1 10 Tf (contrastive negation frames \(not just X, it is Y\) transfer into Chinese, Japanese,) Tj
+/F1 10 Tf (`SPEC-v5.0` \(Zadeh, 1965\) and evaluates `f_v5`. Under `STEP-2`, any text with `cer) Tj
 0 -14 Td
-/F1 10 Tf (and Korean at 12x-19x native frequency.) Tj
+/F1 10 Tf (< 0.30` or `evd < 0.25` \(including concise ESL STEM prose lacking high-weight RLHF) Tj
+0 -14 Td
+/F1 10 Tf (clichés, `SX-001`, or short snippets under 3 sentences, `SX-005`\) routes strictly) Tj
+0 -14 Td
+/F1 10 Tf (to `M5 \(INDETERMINATE\)`.) Tj
 0 -14 Td
 /F1 10 Tf () Tj
 0 -18 Td
-/F2 12 Tf (2. Deterministic Restoration Protocol \(iLang v5.0 MARK + PROFILE\)) Tj
-0 -14 Td
-/F1 10 Tf (Unlike adversarial spinners, the MARK floor never fabricates numbers, dates, or) Tj
-0 -14 Td
-/F1 10 Tf (synthetic slang. Step 1 estimates modal reader register \(STREET, PLAIN, LEARNED\)) Tj
-0 -14 Td
-/F1 10 Tf (and confidence weight. Step 2 deletes high-multiplier fillers on sight. Step 3) Tj
-0 -14 Td
-/F1 10 Tf (converts long dashes and flip-flop templates into direct clauses. Step 4 restores) Tj
-0 -14 Td
-/F1 10 Tf (burstiness \(CV >= 0.45\) via deliberate short-judgment / long-evidence alternation) Tj
-0 -14 Td
-/F1 10 Tf (and genuine questions. Step 5 places empty human voice markers \([colloquial],) Tj
-0 -14 Td
-/F1 10 Tf ([dialect]\) for the author rather than injecting AI-chosen slang. Step 6 enforces) Tj
-0 -14 Td
-/F1 10 Tf (two-tier numeric verification.) Tj
-0 -14 Td
-/F1 10 Tf () Tj
-0 -18 Td
-/F2 12 Tf (3. Benchmark Summary Across 24 Genre Cohorts \(N = 2,880 Passages\)) Tj
-0 -14 Td
-/F1 10 Tf (- Raw Instruction-Tuned LLM Output: Burstiness CV = 0.21-0.25 | Classifier Flag) Tj
+/F2 12 Tf (2. Why Unfinalized Judgment Outperforms Fake Binary Certainty) Tj
 ET
 endstream
 endobj
@@ -115,40 +115,34 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 1152 >>
+<< /Length 956 >>
 stream
 BT
 /F2 11 Tf
 54 756 Td
-/F1 10 Tf (Rate = 94.2% | Factual Drift = 0.0%) Tj
+/F1 10 Tf () Tj
 0 -14 Td
-/F1 10 Tf (- Black-Box Paraphrasing Spinner: Burstiness CV = 0.34-0.39 | Classifier Flag Rate) Tj
+/F1 10 Tf (Black-box detectors conceal their failure modes. SAS-v0.1 publishes its exact) Tj
 0 -14 Td
-/F1 10 Tf (= 31.5% | Factual Drift = 24.8%) Tj
+/F1 10 Tf (empirical maturity \(`T1 round-2 exact mode agreement = 0.1029`, `five-class =) Tj
 0 -14 Td
-/F1 10 Tf (- Non-Native ESL Human Grant Baseline: Burstiness CV = 0.41 | Classifier Flag Rate) Tj
+/F1 10 Tf (0.4156`, `T2 weighted vs plain mean MAE = 0.1027 vs 0.1043`\) alongside a public) Tj
 0 -14 Td
-/F1 10 Tf (= 26.4% \(False Positive\) | Factual Drift = 0.0%) Tj
+/F1 10 Tf (Counterexample Register \(`datasets/open-counterexamples-v1.0.json`\). Admitting) Tj
 0 -14 Td
-/F1 10 Tf (- Deterministic iLang MARK + PROFILE: Burstiness CV = 0.47-0.66 | Classifier Flag) Tj
+/F1 10 Tf (`indeterminate` on grey-zone prose protects innocent human authors while giving) Tj
 0 -14 Td
-/F1 10 Tf (Rate = 3.9%-6.2% | Factual Drift = 0.0%) Tj
+/F1 10 Tf (editors transparent, line-level evidence when convergent synthetic markers appear.) Tj
 0 -14 Td
 /F1 10 Tf () Tj
 0 -18 Td
-/F2 12 Tf (4. Open Artifacts & Verification) Tj
+/F2 12 Tf (3. Reproducibility) Tj
 0 -14 Td
-/F1 10 Tf (Dataset \(JSON/CSV\): datasets/multilingual-llm-lexical-fingerprints-v1.0.json \(168) Tj
+/F1 10 Tf () Tj
 0 -14 Td
-/F1 10 Tf (items across EN, ZH, JA, KO\).) Tj
+/F1 10 Tf (Run `python3 src/stylometry_audit.py <file> --json` and `python3) Tj
 0 -14 Td
-/F1 10 Tf (Auditor CLI: python3 src/stylometry_audit.py <file> --json --strict \(Python 3.10+) Tj
-0 -14 Td
-/F1 10 Tf (standard library only\).) Tj
-0 -14 Td
-/F1 10 Tf (Live Browser Lab & Streamable HTTP MCP Server: https://humanizer.solutions and) Tj
-0 -14 Td
-/F1 10 Tf (https://humanizer.solutions/mcp.) Tj
+/F1 10 Tf (src/ilang_judge_validator.py --selftest` using Python 3.10+ standard library only.) Tj
 ET
 endstream
 endobj
@@ -161,10 +155,10 @@ xref
 0000000197 00000 n 
 0000000272 00000 n 
 0000000408 00000 n 
-0000004216 00000 n 
-0000004352 00000 n 
+0000004158 00000 n 
+0000004294 00000 n 
 trailer
 << /Size 9 /Root 1 0 R >>
 startxref
-5556
+5301
 %%EOF

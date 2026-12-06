@@ -16,11 +16,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run stylometry unit tests
+      - name: Run stylometry & JUDGE v5.0 unit tests
         run: python3 -m unittest discover -s tests -v
-      - name: Self-audit paper and protocol metadata
+      - name: Run official iLang JUDGE v5.0 reference selftest
+        run: python3 src/ilang_judge_validator.py --selftest
+      - name: Verify CLI forensic output & Research Hub build
         run: |
           python3 src/stylometry_audit.py paper/computational-stylometry-technical-report-v1.0.md --json > /tmp/audit.json
-          test -s /tmp/audit.json
+          python3 src/stylometry_audit.py paper/computational-stylometry-technical-report-v1.0.md --judge > /tmp/judge.txt
+          python3 src/ilang_judge_validator.py --check /tmp/judge.txt
           test -f pages_site/index.html
           test -f pages_site/sitemap.xml

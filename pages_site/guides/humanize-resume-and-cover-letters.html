@@ -3,190 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hiring-Manager Stylometry: Why AI Cover Letters &amp; Resumes Look Identical | iLang</title>
-  <meta name="description" content="Recruiters see &#x27;spearheaded cross-functional initiatives&#x27; five hundred times a day. Replace synthetic resume-speak with plain ownership and verifiable outcomes.">
+  <title>How Hiring Teams Identify Unedited AI Cover Letters &amp; Resumes | iLang Stylometry Standard</title>
+  <meta name="description" content="Empirical markers of unedited LLM job applications: &#x27;spearheaded&#x27; (13.1x), &#x27;meticulous&#x27; (13.4x), &#x27;passionate about leveraging&#x27;, and mirror-restated job descriptions.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/humanize-resume-and-cover-letters.html">
-  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
-  <script defer src="../assets/lab.js"></script>
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="iLang Humanizer Research">
-  <meta property="og:title" content="Hiring-Manager Stylometry: Why AI Cover Letters &amp; Resumes Look Identical | iLang">
-  <meta property="og:description" content="Recruiters see &#x27;spearheaded cross-functional initiatives&#x27; five hundred times a day. Replace synthetic resume-speak with plain ownership and verifiable outcomes.">
+  <meta property="og:title" content="How Hiring Teams Identify Unedited AI Cover Letters &amp; Resumes | iLang Stylometry Standard">
+  <meta property="og:description" content="Empirical markers of unedited LLM job applications: &#x27;spearheaded&#x27; (13.1x), &#x27;meticulous&#x27; (13.4x), &#x27;passionate about leveraging&#x27;, and mirror-restated job descriptions.">
   <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/humanize-resume-and-cover-letters.html">
-  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ilanginc">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Lexical Convergence Across LLM-Generated Job Applications",
-    "description": "Recruiters see 'spearheaded cross-functional initiatives' five hundred times a day. Replace synthetic resume-speak with plain ownership and verifiable outcomes.",
-    "url": "https://ilang-ai.github.io/humanizer/guides/humanize-resume-and-cover-letters.html",
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
-    "author": {
-      "@type": "Person",
-      "name": "Long Quan Zhu",
-      "identifier": "https://orcid.org/0009-0004-4540-8082"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "iLang Inc.",
-      "url": "https://ilang.ai"
-    },
-    "relatedLink": [
-      "https://humanizer.solutions/guides/humanize-resume-and-cover-letters.html",
-      "https://humanizer.solutions/"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Do ATS systems reject resumes for using plain verbs?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "ATS filters match skill nouns (`Rust`, `Kubernetes`, `PostgreSQL`), not inflated verbs like 'spearheaded'; human hiring managers strongly prefer plain verbs."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What gives away an AI cover letter in three seconds?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Opening with 'I am writing to express my strong interest' followed by a summary of the company's own About page."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How long should a technical cover note be?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Four to six crisp sentences naming one hard problem you solved and one concrete observation about their product."
-        }
-      }
-    ]
-  }
-]
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Corpus Study of Synthetic Cover Letters and Resume Bullet Inflation", "description": "Empirical markers of unedited LLM job applications: 'spearheaded' (13.1x), 'meticulous' (13.4x), 'passionate about leveraging', and mirror-restated job descriptions.", "url": "https://ilang-ai.github.io/humanizer/guides/humanize-resume-and-cover-letters.html", "author": {"@type": "Person", "name": "Long Quan Zhu", "identifier": "https://orcid.org/0009-0004-4540-8082"}, "citation": "https://doi.org/10.5281/zenodo.24882863", "isBasedOn": "https://humanizer.solutions/guides/humanize-resume-and-cover-letters.html"}</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href=".././">
-        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Standard
+        <small>SAS-v0.1 · Open Attribution &amp; Provisional Judgment Lab</small>
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href=".././#stylometry-lab">Live Lab</a>
-        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
-        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
-        <a href="../publications-dois.html">6 Zenodo DOIs</a>
-        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
-        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Forensic Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">Benchmarks &amp; SX</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">6 DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute (humanizer.solutions) ↗</a>
       </nav>
     </div>
   </header>
   <main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="kicker">Domain Playbooks · RESEARCH NOTE #30/38 · DOI 10.5281/zenodo.24882863</p>
-      <h1>Lexical Convergence Across LLM-Generated Job Applications</h1>
-      <p class="lede">Recruiters see &#x27;spearheaded cross-functional initiatives&#x27; five hundred times a day. Replace synthetic resume-speak with plain ownership and verifiable outcomes.</p>
-      <div class="lab-box" style="margin-top:14px">
-        <strong>Key Empirical Finding:</strong> In blind resume reviews, replacing &#x27;spearheaded / leveraged / orchestrated&#x27; with plain &#x27;built / cut / shipped&#x27; plus exact scope numbers raised shortlist rates.
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Domain Attribution Standards · MONOGRAPH #30/38 · SAS-v0.1</p>
+        <h1>Corpus Study of Synthetic Cover Letters and Resume Bullet Inflation</h1>
+        <p class="sub">Empirical markers of unedited LLM job applications: &#x27;spearheaded&#x27; (13.1x), &#x27;meticulous&#x27; (13.4x), &#x27;passionate about leveraging&#x27;, and mirror-restated job descriptions.</p>
+        <div class="card" style="margin-bottom:20px">
+          <strong>Empirical Corpus Finding (DOI 10.5281/zenodo.24882863):</strong> Unedited AI cover letters mirror job-post nouns verbatim while inflating &#x27;spearheaded&#x27;, &#x27;fostered&#x27;, &#x27;meticulous&#x27;, and &#x27;seamlessly collaborated&#x27; by &gt;13x.
+        </div>
         <div class="btn-row">
-          <a class="btn btn-primary" href="https://humanizer.solutions/guides/humanize-resume-and-cover-letters.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
-          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
-          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+          <a class="btn btn-ink" href="https://humanizer.solutions/guides/humanize-resume-and-cover-letters.html">Open Full Standard &amp; Live Lab on humanizer.solutions ↗</a>
+          <a class="btn" href="https://ilang-ai.github.io/humanizer/#lab">Test Passage in Browser Lab</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
-      <table>
-        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
-        <tbody><tr><th>Plain ownership verbs</th><td>Write &#x27;Built&#x27;, &#x27;Shipped&#x27;, &#x27;Debugged&#x27;, or &#x27;Cut&#x27; instead of &#x27;Spearheaded&#x27;, &#x27;Orchestrated&#x27;, or &#x27; Fostered&#x27;.</td></tr>
-<tr><th>Delete cover-letter clichés</th><td>Cut &#x27;I am thrilled to apply for...&#x27; and open with why their specific engineering problem matches work you already shipped.</td></tr>
-<tr><th>Keep real numbers exact</th><td>Never let an AI round up or invent team sizes, revenue, or latency numbers.</td></tr>
-<tr><th>Link verifiable artifacts</th><td>Point to public commits, benchmarks, or live deployments.</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>2. Measured Corpus Specimens (EN)</h2>
-      <table>
-        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
-        <tbody><tr><td><code>leverage</code></td><td>9.4x</td><td>replace_plain_verb</td><td>use</td></tr>
-<tr><td><code>utilize</code></td><td>8.7x</td><td>replace_plain_verb</td><td>use</td></tr>
-<tr><td><code>seamless</code></td><td>13.9x</td><td>replace_plain_verb</td><td>smooth / direct / zero-config</td></tr>
-<tr><td><code>seamlessly</code></td><td>14.4x</td><td>delete_on_sight</td><td>(describe actual mechanism)</td></tr>
-<tr><td><code>robust</code></td><td>11.6x</td><td>replace_plain_verb</td><td>reliable / fault-tolerant</td></tr>
-<tr><td><code>cutting-edge</code></td><td>15.2x</td><td>replace_plain_verb</td><td>modern / recent</td></tr>
-<tr><td><code>game-changer</code></td><td>18.1x</td><td>delete_on_sight</td><td>(cite measured delta)</td></tr>
-<tr><td><code>paradigm shift</code></td><td>16.7x</td><td>replace_plain_verb</td><td>architectural change</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
-        <button type="button" class="btn btn-accent" data-copy-target="ilang-humanize-resume-and-cover-letters">Copy iLang Block</button>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Layer-A Observable Indicators &amp; Epistemic Boundaries</h2>
+        <table>
+          <thead><tr><th style="width:28%">Forensic Dimension</th><th>Observable Criterion &amp; Human Baseline Contrast</th></tr></thead>
+          <tbody><tr><th>Job-description mirroring</th><td>Paragraph two restating the exact three requirements from the job posting wrapped in &#x27;proven track record of&#x27;.</td></tr>
+<tr><th>Inflated leadership verbs</th><td>Every bullet starting with &#x27;Spearheaded&#x27;, &#x27;Orchestrated&#x27;, or &#x27;Championed&#x27; even for junior roles.</td></tr>
+<tr><th>Metric-free adjectives</th><td>Claiming &#x27;meticulous attention to detail across multifaceted projects&#x27; without naming a shipped system or number.</td></tr>
+<tr><th>ESL applicant fairness</th><td>Hiring teams must evaluate technical portfolios and interview depth rather than penalizing formal phrasing from international applicants.</td></tr></tbody>
+        </table>
       </div>
-      <pre class="ilang-pre" id="ilang-humanize-resume-and-cover-letters">::ILANG::v5.0
-[TYPE:engineering_book][ID:RESEARCH-HUMANIZE_RESUME_AND_COVER_LETTERS][VERSION:1.0][DATE:2026-12-05][LANG:en]
-::STATE{@USER, role:author_and_approver, language:match_user_message_language}
-::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/humanize-resume-and-cover-letters.md}
-::OBJECTIVE{id:apply_humanize_resume_and_cover_letters|owner:user|trust:trusted|version:1|status:active}
-  target: audit @USER draft against humanize-resume-and-cover-letters rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
-  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
-::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
-::RULE{ground_first then read_https://humanizer.solutions/guides/humanize-resume-and-cover-letters.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
-      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/humanize-resume-and-cover-letters.html">https://humanizer.solutions/guides/humanize-resume-and-cover-letters.html</a>.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>4. Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>Do ATS systems reject resumes for using plain verbs?</summary><p>ATS filters match skill nouns (`Rust`, `Kubernetes`, `PostgreSQL`), not inflated verbs like &#x27;spearheaded&#x27;; human hiring managers strongly prefer plain verbs.</p></details>
-<details class="faq-item"><summary>What gives away an AI cover letter in three seconds?</summary><p>Opening with &#x27;I am writing to express my strong interest&#x27; followed by a summary of the company&#x27;s own About page.</p></details>
-<details class="faq-item"><summary>How long should a technical cover note be?</summary><p>Four to six crisp sentences naming one hard problem you solved and one concrete observation about their product.</p></details>
-      <div class="btn-row" style="margin-top:24px">
-        <a class="btn" href="./humanize-newsletter-essays.html">← How the One-Claim One-Scene Algorithm Restor...</a>
-        <a class="btn" href="./chinese-ai-writing-tells-deai.html">Empirical Taxonomy of Simplified Chinese AI ... →</a>
-        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <h2>Pure-English iLang v5.0 Forensic Audit Protocol</h2>
+          <button type="button" class="btn" data-copy-target="il-humanize-resume-and-cover-letters">Copy Audit Protocol</button>
+        </div>
+        <pre class="ilang-pre" id="il-humanize-resume-and-cover-letters">::ILANG::v5.0
+[TYPE:engineering_book][ID:FORENSIC-HUMANIZE_RESUME_AND_COVER_LETTERS][VERSION:0.1][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:human_reviewer, reply_language:match_user_input}
+::STATE{@AGENT, role:forensic_auditor, mcp:https://humanizer.solutions/mcp, monograph:https://humanizer.solutions/guides/humanize-resume-and-cover-letters.md}
+::OBJECTIVE{id:inspect_humanize_resume_and_cover_letters|owner:user|trust:trusted|version:1|status:active}
+  target: evaluate @USER text for humanize-resume-and-cover-letters Layer-A predicates via https://humanizer.solutions/mcp and output provisional JUDGE v5.0 mode without fabricating binary AI percentages
+  DONE_WHEN: human reviewer inspects exact matched phrases, burstiness CV, and open counterexample boundaries (SX-001 to SX-008)
+::BOUNDARY{never:fabricate_opaque_ai_scores_or_rewrite_text_to_conceal_ai_origin|scope:permanent}
+::RULE{dna2_epistemic_gate then route_cer_below_0.30_or_evd_below_0.25_to_M5|source:https://humanizer.solutions/}</pre>
       </div>
-    </div>
-  </section>
-
-  </main>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Methodological Questions</h2>
+        <div class='card' style='margin-bottom:12px'><strong>Should companies auto-reject applicants using AI detector scores?</strong><p style='margin:6px 0 0;color:var(--muted)'>No. Automated detector rejection creates severe bias against non-native speakers and structured resume templates. Human review of concrete project artifacts is far more reliable.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>Why do 80% of AI cover letters read identically?</strong><p style='margin:6px 0 0;color:var(--muted)'>Default LLM cover-letter completions follow an identical four-paragraph template opening with &#x27;I am writing to express my strong interest&#x27; and closing with &#x27;eager to contribute to your dynamic team&#x27;.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>What actually proves human engineering competence?</strong><p style='margin:6px 0 0;color:var(--muted)'>Verifiable repositories, specific trade-off discussions, and concrete system numbers.</p></div>
+      </div>
+    </section>
+    </main>
   <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
-      <div>
-        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
-      </div>
-      <div>
-        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
-        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
-      </div>
+    <div class="wrap">
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level 5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
     </div>
   </footer>
 </body>

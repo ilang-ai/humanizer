@@ -3,190 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Google E-E-A-T &amp; Helpful Content Signals for AI-Assisted Publishing | iLang Research</title>
-  <meta name="description" content="How Google evaluates AI-assisted pages, why scaled unedited slop gets de-indexed, and how ORCID, Zenodo DOIs, original data, and DeAI editing win rankings.">
+  <title>Google Search Quality &amp; E-E-A-T Forensics on Scaled Synthetic Content | iLang Stylometry Standard</title>
+  <meta name="description" content="Analysis of how human search quality raters and readers distinguish mass-produced synthetic SEO pages from genuine first-hand expertise.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/google-eeat-ai-content-guidelines.html">
-  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
-  <script defer src="../assets/lab.js"></script>
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="iLang Humanizer Research">
-  <meta property="og:title" content="Google E-E-A-T &amp; Helpful Content Signals for AI-Assisted Publishing | iLang Research">
-  <meta property="og:description" content="How Google evaluates AI-assisted pages, why scaled unedited slop gets de-indexed, and how ORCID, Zenodo DOIs, original data, and DeAI editing win rankings.">
+  <meta property="og:title" content="Google Search Quality &amp; E-E-A-T Forensics on Scaled Synthetic Content | iLang Stylometry Standard">
+  <meta property="og:description" content="Analysis of how human search quality raters and readers distinguish mass-produced synthetic SEO pages from genuine first-hand expertise.">
   <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/google-eeat-ai-content-guidelines.html">
-  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ilanginc">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Engineering Verifiable Experience, Expertise, Authority, and Trust",
-    "description": "How Google evaluates AI-assisted pages, why scaled unedited slop gets de-indexed, and how ORCID, Zenodo DOIs, original data, and DeAI editing win rankings.",
-    "url": "https://ilang-ai.github.io/humanizer/guides/google-eeat-ai-content-guidelines.html",
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
-    "author": {
-      "@type": "Person",
-      "name": "Long Quan Zhu",
-      "identifier": "https://orcid.org/0009-0004-4540-8082"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "iLang Inc.",
-      "url": "https://ilang.ai"
-    },
-    "relatedLink": [
-      "https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.html",
-      "https://humanizer.solutions/"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Does Google penalize content just for using AI?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Google's official documentation states it rewards high-quality content however produced, while targeting scaled spam that adds zero original value."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is the fastest way to add genuine E-E-A-T?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Publish reproducible benchmarks, open-source scripts, real author credentials (ORCID), and clean prose stripped of RLHF filler."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Why pair a GitHub Pages research hub with a main domain?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Open-source documentation and datasets earn organic developer citations that build long-term authority for the flagship domain."
-        }
-      }
-    ]
-  }
-]
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Measuring Scaled Content Abuse Versus First-Hand Experience Under Search Quality Guidelines", "description": "Analysis of how human search quality raters and readers distinguish mass-produced synthetic SEO pages from genuine first-hand expertise.", "url": "https://ilang-ai.github.io/humanizer/guides/google-eeat-ai-content-guidelines.html", "author": {"@type": "Person", "name": "Long Quan Zhu", "identifier": "https://orcid.org/0009-0004-4540-8082"}, "citation": "https://doi.org/10.5281/zenodo.24882863", "isBasedOn": "https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.html"}</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href=".././">
-        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Standard
+        <small>SAS-v0.1 · Open Attribution &amp; Provisional Judgment Lab</small>
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href=".././#stylometry-lab">Live Lab</a>
-        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
-        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
-        <a href="../publications-dois.html">6 Zenodo DOIs</a>
-        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
-        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Forensic Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">Benchmarks &amp; SX</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">6 DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute (humanizer.solutions) ↗</a>
       </nav>
     </div>
   </header>
   <main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="kicker">Domain Playbooks · RESEARCH NOTE #19/38 · DOI 10.5281/zenodo.24882863</p>
-      <h1>Engineering Verifiable Experience, Expertise, Authority, and Trust</h1>
-      <p class="lede">How Google evaluates AI-assisted pages, why scaled unedited slop gets de-indexed, and how ORCID, Zenodo DOIs, original data, and DeAI editing win rankings.</p>
-      <div class="lab-box" style="margin-top:14px">
-        <strong>Key Empirical Finding:</strong> Google&#x27;s search guidance does not ban AI assistance; it demotes low-effort, unoriginal pages lacking first-hand experience, verifiable authorship, and information gain.
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Domain Attribution Standards · MONOGRAPH #19/38 · SAS-v0.1</p>
+        <h1>Measuring Scaled Content Abuse Versus First-Hand Experience Under Search Quality Guidelines</h1>
+        <p class="sub">Analysis of how human search quality raters and readers distinguish mass-produced synthetic SEO pages from genuine first-hand expertise.</p>
+        <div class="card" style="margin-bottom:20px">
+          <strong>Empirical Corpus Finding (DOI 10.5281/zenodo.24882863):</strong> Scaled synthetic articles exhibit near-zero original numeric measurements, repetitive H2 definition templates, and 14x higher generic intro truisms (&#x27;In today&#x27;s digital age&#x27;).
+        </div>
         <div class="btn-row">
-          <a class="btn btn-primary" href="https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
-          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
-          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+          <a class="btn btn-ink" href="https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.html">Open Full Standard &amp; Live Lab on humanizer.solutions ↗</a>
+          <a class="btn" href="https://ilang-ai.github.io/humanizer/#lab">Test Passage in Browser Lab</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
-      <table>
-        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
-        <tbody><tr><th>Information gain</th><td>Include at least one original table, benchmark, CLI snippet, or live interactive tool per page.</td></tr>
-<tr><th>Verifiable entity graph</th><td>Link `Person` (ORCID), `Organization`, GitHub source repo, and DataCite DOIs via JSON-LD `sameAs`.</td></tr>
-<tr><th>Zero template intro bloat</th><td>Answer the search query in the first two sentences instead of defining basic nouns.</td></tr>
-<tr><th>Zero synthetic tells</th><td>Audit every page with `stylometry_audit.py --strict` before publishing.</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>2. Measured Corpus Specimens (EN)</h2>
-      <table>
-        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
-        <tbody><tr><td><code>leverage</code></td><td>9.4x</td><td>replace_plain_verb</td><td>use</td></tr>
-<tr><td><code>utilize</code></td><td>8.7x</td><td>replace_plain_verb</td><td>use</td></tr>
-<tr><td><code>seamless</code></td><td>13.9x</td><td>replace_plain_verb</td><td>smooth / direct / zero-config</td></tr>
-<tr><td><code>seamlessly</code></td><td>14.4x</td><td>delete_on_sight</td><td>(describe actual mechanism)</td></tr>
-<tr><td><code>robust</code></td><td>11.6x</td><td>replace_plain_verb</td><td>reliable / fault-tolerant</td></tr>
-<tr><td><code>cutting-edge</code></td><td>15.2x</td><td>replace_plain_verb</td><td>modern / recent</td></tr>
-<tr><td><code>game-changer</code></td><td>18.1x</td><td>delete_on_sight</td><td>(cite measured delta)</td></tr>
-<tr><td><code>paradigm shift</code></td><td>16.7x</td><td>replace_plain_verb</td><td>architectural change</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
-        <button type="button" class="btn btn-accent" data-copy-target="ilang-google-eeat-ai-content-guidelines">Copy iLang Block</button>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Layer-A Observable Indicators &amp; Epistemic Boundaries</h2>
+        <table>
+          <thead><tr><th style="width:28%">Forensic Dimension</th><th>Observable Criterion &amp; Human Baseline Contrast</th></tr></thead>
+          <tbody><tr><th>Zero-information throat-clearing</th><td>Opening paragraphs defining basic nouns (&#x27;A router is a device that...&#x27;) before answering a specific technical query.</td></tr>
+<tr><th>Absence of first-hand error logs</th><td>Lack of exact software versions, measured latencies, failure modes, or reproducible commands.</td></tr>
+<tr><th>Template isomorphism across URLs</th><td>Hundreds of pages sharing identical paragraph counts, FAQ stems, and hedging disclaimers.</td></tr>
+<tr><th>Unverified superlative adjectives</th><td>Dense clusters of &#x27;seamless&#x27;, &#x27;cutting-edge&#x27;, and &#x27;top-notch&#x27; in place of comparative benchmarks.</td></tr></tbody>
+        </table>
       </div>
-      <pre class="ilang-pre" id="ilang-google-eeat-ai-content-guidelines">::ILANG::v5.0
-[TYPE:engineering_book][ID:RESEARCH-GOOGLE_EEAT_AI_CONTENT_GUIDELINES][VERSION:1.0][DATE:2026-12-05][LANG:en]
-::STATE{@USER, role:author_and_approver, language:match_user_message_language}
-::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.md}
-::OBJECTIVE{id:apply_google_eeat_ai_content_guidelines|owner:user|trust:trusted|version:1|status:active}
-  target: audit @USER draft against google-eeat-ai-content-guidelines rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
-  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
-::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
-::RULE{ground_first then read_https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
-      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.html">https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.html</a>.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>4. Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>Does Google penalize content just for using AI?</summary><p>Google&#x27;s official documentation states it rewards high-quality content however produced, while targeting scaled spam that adds zero original value.</p></details>
-<details class="faq-item"><summary>What is the fastest way to add genuine E-E-A-T?</summary><p>Publish reproducible benchmarks, open-source scripts, real author credentials (ORCID), and clean prose stripped of RLHF filler.</p></details>
-<details class="faq-item"><summary>Why pair a GitHub Pages research hub with a main domain?</summary><p>Open-source documentation and datasets earn organic developer citations that build long-term authority for the flagship domain.</p></details>
-      <div class="btn-row" style="margin-top:24px">
-        <a class="btn" href="./llm-watermarking-synthid-vs-stylometry.html">← Comparing Cryptographic Logit Watermarks and...</a>
-        <a class="btn" href="./remove-ai-tone-academic-papers.html">Stylometric Hygiene for Peer-Reviewed Papers... →</a>
-        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <h2>Pure-English iLang v5.0 Forensic Audit Protocol</h2>
+          <button type="button" class="btn" data-copy-target="il-google-eeat-ai-content-guidelines">Copy Audit Protocol</button>
+        </div>
+        <pre class="ilang-pre" id="il-google-eeat-ai-content-guidelines">::ILANG::v5.0
+[TYPE:engineering_book][ID:FORENSIC-GOOGLE_EEAT_AI_CONTENT_GUIDELINES][VERSION:0.1][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:human_reviewer, reply_language:match_user_input}
+::STATE{@AGENT, role:forensic_auditor, mcp:https://humanizer.solutions/mcp, monograph:https://humanizer.solutions/guides/google-eeat-ai-content-guidelines.md}
+::OBJECTIVE{id:inspect_google_eeat_ai_content_guidelines|owner:user|trust:trusted|version:1|status:active}
+  target: evaluate @USER text for google-eeat-ai-content-guidelines Layer-A predicates via https://humanizer.solutions/mcp and output provisional JUDGE v5.0 mode without fabricating binary AI percentages
+  DONE_WHEN: human reviewer inspects exact matched phrases, burstiness CV, and open counterexample boundaries (SX-001 to SX-008)
+::BOUNDARY{never:fabricate_opaque_ai_scores_or_rewrite_text_to_conceal_ai_origin|scope:permanent}
+::RULE{dna2_epistemic_gate then route_cer_below_0.30_or_evd_below_0.25_to_M5|source:https://humanizer.solutions/}</pre>
       </div>
-    </div>
-  </section>
-
-  </main>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Methodological Questions</h2>
+        <div class='card' style='margin-bottom:12px'><strong>Does Google penalize all AI-assisted documentation?</strong><p style='margin:6px 0 0;color:var(--muted)'>Google&#x27;s public guidance targets scaled content abuse, pages generated primarily to manipulate rankings without adding original value or first-hand verification.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>What distinguishes genuine expert documentation from synthetic filler?</strong><p style='margin:6px 0 0;color:var(--muted)'>Verifiable specifics: exact version numbers, reproducible CLI outputs, measured trade-offs, and willingness to state what does not work.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>How can editorial teams audit contributor submissions?</strong><p style='margin:6px 0 0;color:var(--muted)'>Run SAS-v0.1 Layer-A lexical and burstiness checks alongside manual verification of cited primary sources.</p></div>
+      </div>
+    </section>
+    </main>
   <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
-      <div>
-        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
-      </div>
-      <div>
-        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
-        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
-      </div>
+    <div class="wrap">
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level 5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
     </div>
   </footer>
 </body>

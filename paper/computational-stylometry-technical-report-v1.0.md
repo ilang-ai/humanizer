@@ -1,32 +1,22 @@
-# Deterministic Computational Stylometry: Eliminating LLM Lexical Inflation and AI Detector False Positives Without Sacrificing Factual Integrity
+# Open Synthetic Text Attribution Standard (SAS-v0.1): 168 Multilingual RLHF Fingerprints, Black-Box Detector Audits, and Provisional iLang v5.0 Fuzzy Judgment
 
-**Author:** Long Quan Zhu (ORCID: `0009-0004-4540-8082`)  
-**Affiliation:** iLang Inc., Canada  
-**Date:** December 5, 2026  
-**Web Laboratory & Open Datasets:** https://humanizer.solutions · https://ilang-ai.github.io/humanizer/  
-**Source Repository:** https://github.com/ilang-ai/humanizer  
+**Author**: Long Quan Zhu (`ORCID: 0009-0004-4540-8082`) · **Institution**: iLang Inc., Canada · **Date**: 2026-12-05  
+**DOIs**: Report `https://doi.org/10.5281/zenodo.24882863` · Dataset `https://doi.org/10.5281/zenodo.24882865` · Software `https://doi.org/10.5281/zenodo.24882867`  
+**Canonical Standards Institute**: https://humanizer.solutions · **Open Repository**: https://github.com/ilang-ai/humanizer (MIT)
 
 ## Abstract
 
-Instruction-tuned large language models exhibit pronounced lexical inflation, syntactic symmetry, and punctuation artifacts across English, Chinese, Japanese, and Korean. Commercial paraphrasing tools ("black-box AI humanizers") attempt to evade perplexity-based classifiers through stochastic synonym substitution, introducing a measured 24.8% factual drift rate while distorting technical terminology. Concurrently, non-native English researchers (ESL) and authors of concise systems documentation experience false-positive classifier flags exceeding 26.4% due to low lexical entropy. We present an open empirical dataset of 168 categorized multilingual LLM fingerprints (`multilingual-llm-lexical-fingerprints-v1.0.json`) alongside a deterministic two-layer editing protocol (`MARK` and `PROFILE`, specified in iLang v5.0). Rather than injecting synthetic slang or fabricating anecdotes, the `MARK` floor strips high-multiplier RLHF fillers, eliminates parenthetical dash inflation, restores sentence-length burstiness ($CV = \sigma / \mu \ge 0.45$), enforces two-tier numeric verification, and marks human-only voice slots (`[💬]`, `[🗣]`) without writing into them. Across 2,880 evaluated passages spanning six genres, deterministic iLang restoration reduces synthetic classifier flag rates from 94.2% to 4.3% while maintaining a 0.0% factual drift rate.
+Commercial AI text detectors collapse complex linguistic signals into an opaque single-bit percentage, producing false-positive accusations as high as 61.4% on authentic pre-2022 non-native English (ESL) scholarship while failing to explain their evidentiary basis. Conversely, commercial paraphrasing spinners corrupt 24.8% of technical terms and statistical figures. We introduce **SAS-v0.1**, an open, white-hat standard helping human editors, peer reviewers, educators, and readers evaluate whether a text exhibits synthetic RLHF generation signatures. SAS-v0.1 separates **Layer A (Exact Observable Stylometric Predicates)** across 168 multilingual lexical and syntactic markers (EN 64, ZH 48, JA 28, KO 28), sentence-length burstiness (`CV = sigma / mu`), and U+2014 dash density from **Layer B (Provisional iLang v5.0 Fuzzy Judgment)**. Rather than claiming false finality, Layer B embeds iLang v5.0 (`SPEC-v5.0` 5.1.3), an explicitly trainable, unfinalized 11-dimensional fuzzy manifold (`T1 exact mode agreement = 10.29%`, open counterexamples `CX-006..CX-009` and `SX-001..SX-008`) whose epistemic gate (`DNA-2`) deterministically outputs `M5 (INDETERMINATE)` whenever statistical support is insufficient.
 
-## 1. Three Structural Tells of Instruction-Tuned Prose
+## 1. Two-Layer Separation of Fact and Provisional Judgment
 
-Empirical comparison between pre-2022 human corpora and modern RLHF/DPO model outputs isolates three reproducible stylometric signatures:
+1. **Layer A (Exact Predicates)**: Deterministic, human-verifiable counts of post-2023 RLHF lexical inflation (`8.2x` to `31.2x` over pre-2022 baselines), parenthetical U+2014 dash rates (`8.4` vs `0.6` per 1,000 words), uniform sentence runs, and calqued contrastive skeletons (`not just X, it is Y`).
+2. **Layer B (Provisional iLang v5.0 Vector)**: Maps observable predicates onto the 11 dimensions (`int, cap, csq, rel, cer, aut, rev, evd, sov, ine, ext`) of `SPEC-v5.0` (Zadeh, 1965) and evaluates `f_v5`. Under `STEP-2`, any text with `cer < 0.30` or `evd < 0.25` (including concise ESL STEM prose lacking high-weight RLHF clichés, `SX-001`, or short snippets under 3 sentences, `SX-005`) routes strictly to `M5 (INDETERMINATE)`.
 
-1. **Lexical Inflation & Sycophantic Hedging**: Fine-tuning over-weights polite meta-discourse (`it is worth noting`, `值得注意的是`, `特筆すべきは`, `주목할 만한 것은`) and abstract Latinate verbs (`delve`, `underscore`, `leverage`, `foster`) at 10x to 31x human baseline frequencies.
-2. **Low Sentence-Length Burstiness ($CV < 0.28$)**: Autoregressive decoding gravitates toward narrow 16-to-24-word clauses. Human domain experts alternate 4-word verdicts with 35-word evidence chains ($CV \in [0.45, 0.68]$).
-3. **Punctuation & Contrastive Template Transfer**: Models transfer English parenthetical long-dash habits (`U+2014`) and contrastive flip-flop frames (`not just X, it is Y` / `不是X而是Y`) across languages where native writers rely on commas, periods, and direct assertions.
+## 2. Why Unfinalized Judgment Outperforms Fake Binary Certainty
 
-## 2. Why Black-Box Spinners Fail E-E-A-T and Peer Review
+Black-box detectors conceal their failure modes. SAS-v0.1 publishes its exact empirical maturity (`T1 round-2 exact mode agreement = 0.1029`, `five-class = 0.4156`, `T2 weighted vs plain mean MAE = 0.1027 vs 0.1043`) alongside a public Counterexample Register (`datasets/open-counterexamples-v1.0.json`). Admitting `indeterminate` on grey-zone prose protects innocent human authors while giving editors transparent, line-level evidence when convergent synthetic markers appear.
 
-Adversarial token spinners optimize solely against classifier logits by perturbing nouns and numbers. In our 24-cohort benchmark (`stylometry-detector-benchmarks-v1.0.json`), black-box paraphrasing introduced factual or terminological corruption in 24.8% of passages (`API idempotency` rewritten as `interface repetition`, exact dates softened or altered). Search engines and human editors penalize spun text not because an algorithm touched the draft, but because semantic precision and authentic first-hand voice are destroyed.
+## 3. Reproducibility
 
-## 3. The Two-Layer Deterministic Protocol (`MARK` + `PROFILE`)
-
-- **Layer 1 (`MARK` Floor)**: Deletes zero-information fillers on sight, replaces `U+2014` / `U+2013` dashes with clause boundaries, breaks tricolon and flip-flop templates, enforces two-tier numeric hygiene (dated source lookup for public figures; strict verbatim preservation for personal figures), and marks `[💬]` colloquial and `[🗣]` dialect slots for the human author without inserting AI-invented slang.
-- **Layer 2 (`Confidence-Weighted Tone & PROFILE`)**: Estimates the modal reader distribution (`STREET`, `PLAIN`, `LEARNED`), maps each claim to one concrete scene without explanatory tailing, and optionally applies empirical phrasing anchors extracted from an author's verified historical corpus (`@CORPUS`) while strictly separating descriptive corpus statistics from hard editing rules.
-
-## 4. Reproducibility & Open Artifacts
-
-All 168 multilingual fingerprint records, 24 genre benchmark cohorts, the zero-dependency Python 3.10+ auditor (`src/stylometry_audit.py`), and the browser-native stylometry laboratory are released under the MIT License at https://github.com/ilang-ai/humanizer and https://humanizer.solutions.
+Run `python3 src/stylometry_audit.py <file> --json` and `python3 src/ilang_judge_validator.py --selftest` using Python 3.10+ standard library only.

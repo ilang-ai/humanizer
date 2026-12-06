@@ -1,169 +1,169 @@
-id,lang,term,category,llm_overuse_multiplier,detector_weight,remediation_action,plain_alternative,notes
-en-001,en,delve,lexical_inflation,28.4,high,replace_plain_verb,examine / study / look into,Sharpest post-2023 RLHF verb inflation marker in English prose.
-en-002,en,delve into,lexical_inflation,31.2,high,replace_plain_verb,examine / explore,Phrasal variant overrepresented across instruction-tuned models.
-en-003,en,tapestry,metaphor_cliche,19.6,high,delete_on_sight,mix / network / collection,Figurative cliche ('rich tapestry of') rare in technical human writing.
-en-004,en,testament to,metaphor_cliche,14.8,high,replace_plain_verb,proof of / shows,Performative evaluative cliché in AI conclusions.
-en-005,en,underscores,lexical_inflation,16.5,high,replace_plain_verb,shows / highlights,Overused analytical verb in generated summaries.
-en-006,en,furthermore,hedge_filler,11.4,medium,delete_on_sight,(start sentence directly),Mechanical sentence-initial additive connector.
-en-007,en,moreover,hedge_filler,10.8,medium,delete_on_sight,(start sentence directly),Stacked formal connector signaling synthetic paragraphing.
-en-008,en,it is worth noting that,hedge_filler,18.9,high,delete_on_sight,(state the fact directly),Throat-clearing meta-discourse prefix.
-en-009,en,it's worth noting,hedge_filler,17.4,high,delete_on_sight,(state the fact directly),Contracted meta-discourse filler.
-en-010,en,it is important to note,hedge_filler,16.2,high,delete_on_sight,(state the fact directly),Instructional hedge learned from safety/helpfulness tuning.
-en-011,en,in conclusion,performative_closing,12.1,medium,delete_on_sight,(end on concrete claim), Essayistic summary signpost.
-en-012,en,to summarize,performative_closing,9.8,medium,delete_on_sight,(omit summary header),Redundant recap trigger at draft tail.
-en-013,en,in today's fast-paced world,metaphor_cliche,24.7,high,delete_on_sight,(cut opening truism),Classic zero-information synthetic intro.
-en-014,en,in today's digital age,metaphor_cliche,22.3,high,delete_on_sight,(name the exact year or system),Generic scene-setting cliché.
-en-015,en,ever-evolving landscape,metaphor_cliche,21.0,high,replace_plain_verb,changing market / field,Abstract noun-phrase padding.
-en-016,en,navigate the complexities,metaphor_cliche,17.8,high,replace_plain_verb,handle / solve,Vague consultant metaphor.
-en-017,en,leverage,corporate_jargon,9.4,medium,replace_plain_verb,use,Verb inflation where plain 'use' is cleaner.
-en-018,en,utilize,corporate_jargon,8.7,medium,replace_plain_verb,use,Latinate bloat replacing 'use'.
-en-019,en,seamless,corporate_jargon,13.9,high,replace_plain_verb,smooth / direct / zero-config,Unverified promotional adjective.
-en-020,en,seamlessly,corporate_jargon,14.4,high,delete_on_sight,(describe actual mechanism),Adverbial promotional padding.
-en-021,en,robust,corporate_jargon,11.6,medium,replace_plain_verb,reliable / fault-tolerant,Vague engineering praise word when used without failure metrics.
-en-022,en,cutting-edge,corporate_jargon,15.2,high,replace_plain_verb,modern / recent,Hype adjective flagged in technical prose.
-en-023,en,game-changer,corporate_jargon,18.1,high,delete_on_sight,(cite measured delta),Hyperbolic marketing noun.
-en-024,en,paradigm shift,corporate_jargon,16.7,high,replace_plain_verb,architectural change,Overstated Thomas Kuhn cliché.
-en-025,en,multifaceted,lexical_inflation,15.9,high,replace_plain_verb,complex / varied,Synthetic academic adjective.
-en-026,en,pivotal,lexical_inflation,13.5,medium,replace_plain_verb,key / central,Inflated importance marker.
-en-027,en,crucial,lexical_inflation,8.9,medium,replace_plain_verb,necessary / key,Over-weighted urgency adjective.
-en-028,en,vital,lexical_inflation,8.4,medium,replace_plain_verb,essential,Repetitive emphasis adjective.
-en-029,en,foster,lexical_inflation,12.8,medium,replace_plain_verb,build / encourage,Abstract policy verb.
-en-030,en,spearhead,corporate_jargon,13.1,medium,replace_plain_verb,lead,Resume-speak inflation.
-en-031,en,embark on a journey,metaphor_cliche,23.5,high,delete_on_sight,start / begin,Narrative padding in tutorials.
-en-032,en,unlock the full potential,corporate_jargon,20.4,high,delete_on_sight,(state specific capability),SaaS landing-page cliché.
-en-033,en,unleash,corporate_jargon,14.2,medium,replace_plain_verb,release / enable,Dramatic verb inflation.
-en-034,en,elevate,corporate_jargon,12.6,medium,replace_plain_verb,improve / raise,Lifestyle/SaaS copy tell.
-en-035,en,streamline,corporate_jargon,10.3,medium,replace_plain_verb,simplify / speed up,Generic process verb.
-en-036,en,harness the power of,metaphor_cliche,19.8,high,replace_plain_verb,use,Four-word bloat for 'use'.
-en-037,en,at the forefront of,metaphor_cliche,13.7,medium,replace_plain_verb,leading,Positional cliché.
-en-038,en,beacon of,metaphor_cliche,18.6,high,delete_on_sight,example of,Melodramatic metaphor.
-en-039,en,realm of,lexical_inflation,14.9,medium,replace_plain_verb,field of / in,Fantasy-tinged domain noun.
-en-040,en,intricate,lexical_inflation,12.2,medium,replace_plain_verb,detailed,Overused descriptive filler.
-en-041,en,meticulous,lexical_inflation,13.4,medium,replace_plain_verb,careful / exact,Synthetic praise adjective.
-en-042,en,commendable,hedge_filler,15.0,medium,delete_on_sight,(state concrete strength),RLHF sycophantic evaluation word.
-en-043,en,notably,hedge_filler,9.6,medium,delete_on_sight,(state fact directly),Sentence-initial emphasis tic.
-en-044,en,interestingly,hedge_filler,9.1,medium,delete_on_sight,(let the fact be interesting),Self-congratulatory transition.
-en-045,en,importantly,hedge_filler,8.8,medium,delete_on_sight,(state the point),Editorializing adverb.
-en-046,en,ultimately,hedge_filler,9.5,medium,delete_on_sight,(cut or use 'in the end'),Closing paragraph tic.
-en-047,en,by and large,hedge_filler,8.2,medium,replace_plain_verb,mostly,Idiom padding.
-en-048,en,a myriad of,lexical_inflation,16.1,high,replace_plain_verb,many,Inflated quantifier.
-en-049,en,plethora of,lexical_inflation,17.3,high,replace_plain_verb,many / too many,Misused medical excess noun.
-en-050,en,stark contrast,metaphor_cliche,12.9,medium,replace_plain_verb,clear difference,Stock collocation.
-en-051,en,delicate balance,metaphor_cliche,13.8,medium,replace_plain_verb,trade-off,Essayistic fence-sitting phrase.
-en-052,en,double-edged sword,metaphor_cliche,15.4,high,replace_plain_verb,has clear trade-offs,Both-sidesism cliché.
-en-053,en,"not just about X, it's about Y",syntactic_flipflop,22.8,high,split_clause,(state Y directly),Signature rhetorical contrast template of modern LLMs.
-en-054,en,"it is not X, but rather Y",syntactic_flipflop,19.1,high,split_clause,(state Y directly),Contrastive negation tic.
-en-055,en,whether you're a X or a Y,syntactic_flipflop,18.4,high,delete_on_sight,(address actual reader),Inclusive copywriting filler.
-en-056,en,"from X to Y, and everything in between",syntactic_flipflop,20.9,high,replace_plain_verb,(list concrete scope),Synthetic range cliché.
-en-057,en,i hope this helps,performative_closing,26.0,high,delete_on_sight,(remove assistant sign-off),Leaked chatbot closing.
-en-058,en,let's explore,performative_closing,16.8,high,delete_on_sight,(begin analysis directly), Pedagogical chatbot transition.
-en-059,en,let's dive in,performative_closing,18.2,high,delete_on_sight,(begin section directly),Blog-bot intro tic.
-en-060,en,food for thought,performative_closing,14.5,medium,delete_on_sight,(end on concrete question),Vague reflective sign-off.
-en-061,en,only time will tell,performative_closing,16.3,high,delete_on_sight,(state measurable indicator),Non-committal ending cliché.
-en-062,en,em-dash clause stacking (U+2014),punctuation_tell,11.7,high,split_clause,use commas or periods,LLMs insert parenthetical U+2014 dashes at 5x-12x human rate.
-en-063,en,rule-of-three adjective triads,syntactic_flipflop,9.9,medium,split_clause,keep one exact adjective,"Habitual 'fast, scalable, and secure' tricolon cadence."
-en-064,en,uniform 18-22 word sentence runs,punctuation_tell,14.0,high,mark_human_slot,mix 4-word and 32-word sentences,Low burstiness coefficient of variation (CV < 0.28).
-zh-001,zh,值得注意的是,hedge_filler,18.4,high,delete_on_sight,(直接陈述事实),中文大模型最高频过渡起手式。
-zh-002,zh,需要强调的是,hedge_filler,16.2,high,delete_on_sight,(直接写重点),指令微调带来的说教式前缀。
-zh-003,zh,需要特别强调,hedge_filler,15.8,high,delete_on_sight,(直接写结论),冗余强调套话。
-zh-004,zh,综上所述,performative_closing,17.5,high,delete_on_sight,(直接落尾句判断),典型的机器申论总结词。
-zh-005,zh,总而言之,performative_closing,15.9,high,delete_on_sight,(删去总结帽),段尾同义复述触发词。
-zh-006,zh,归根结底,performative_closing,13.8,high,delete_on_sight,(直写原因),空洞拔高收尾词。
-zh-007,zh,不言而喻,lexical_inflation,14.1,high,delete_on_sight,(删去，用事实说话),免证自明套话。
-zh-008,zh,毋庸置疑,lexical_inflation,15.3,high,delete_on_sight,(给出实测数据),虚张声势型副词短语。
-zh-009,zh,显而易见,lexical_inflation,12.7,medium,delete_on_sight,(删去),无效修饰过渡。
-zh-010,zh,毫无疑问,lexical_inflation,12.4,medium,delete_on_sight,(删去),高频确信填充词。
-zh-011,zh,不可否认,hedge_filler,13.9,high,delete_on_sight,(直接摆事实),端水式让步起手词。
-zh-012,zh,无可厚非,hedge_filler,11.8,medium,delete_on_sight,(明确表态),和稀泥套话。
-zh-013,zh,至关重要,lexical_inflation,13.2,medium,replace_plain_verb,关键 / 要命,书面翻译腔高频词。
-zh-014,zh,这一点至关重要,lexical_inflation,16.7,high,delete_on_sight,(说明白错在哪),整句废话垫片。
-zh-015,zh,具有重要意义,corporate_jargon,17.9,high,delete_on_sight,(写明具体收益),公文腔空话。
-zh-016,zh,发挥着重要作用,corporate_jargon,16.4,high,replace_plain_verb,管大用 / 扛住,翻译腔谓语膨胀。
-zh-017,zh,不仅如此,hedge_filler,13.5,high,delete_on_sight,(换行直写下一条),生硬递进连接词。
-zh-018,zh,与此同时,hedge_filler,12.9,medium,delete_on_sight,(逗号直连),高频并列过渡词。
-zh-019,zh,由此可见,performative_closing,13.1,medium,delete_on_sight,(删去推论帽),教科书式推导词。
-zh-020,zh,换句话说,hedge_filler,10.6,medium,delete_on_sight,(一次把话说清),同义反复信号。
-zh-021,zh,换言之,hedge_filler,11.9,medium,delete_on_sight,(删去),书面同义重复。
-zh-022,zh,简而言之,hedge_filler,11.5,medium,delete_on_sight,(删去),摘要式套话。
-zh-023,zh,从某种意义上说,hedge_filler,16.8,high,delete_on_sight,(删去对冲词),典型对冲免责废话。
-zh-024,zh,在一定程度上,hedge_filler,13.4,medium,delete_on_sight,(给具体比例),模糊量化对冲词。
-zh-025,zh,在很大程度上,hedge_filler,12.6,medium,delete_on_sight,(给具体数字),模糊程度副词。
-zh-026,zh,在这个背景下,hedge_filler,15.1,high,delete_on_sight,(直接讲事件),宏大叙事铺垫词。
-zh-027,zh,从本质上讲,hedge_filler,14.3,high,delete_on_sight,(直接点破),伪深刻起手式。
-zh-028,zh,首先、其次、最后,syntactic_flipflop,14.7,high,split_clause,(自然分段或直接列干货),三段论机器序列号。
-zh-029,zh,讲真,pseudo_colloquial,21.5,high,mark_human_slot,[💬 留给作者原词],大模型试图模仿人类口语时最高频露馅词。
-zh-030,zh,说白了,pseudo_colloquial,19.8,high,mark_human_slot,[💬 留给作者原词],机器伪口语高频词。
-zh-031,zh,不扯别的,pseudo_colloquial,18.2,high,mark_human_slot,[💬 留给作者原词],刻意装接地气的伪口语指纹。
-zh-032,zh,先说结论,pseudo_colloquial,11.4,medium,delete_on_sight,(第一句直接下判断),知乎体路标词。
-zh-033,zh,更微妙的是,pseudo_colloquial,14.6,high,delete_on_sight,(直写反差事实),翻译腔叙事路标。
-zh-034,zh,赋能,corporate_jargon,16.9,high,replace_plain_verb,帮 / 给工具,互联网大厂空洞黑话。
-zh-035,zh,抓手,corporate_jargon,17.2,high,replace_plain_verb,切入点 / 工具,汇报体黑话。
-zh-036,zh,闭环,corporate_jargon,13.6,medium,replace_plain_verb,跑通全流程,泛滥商业术语。
-zh-037,zh,底层逻辑,corporate_jargon,14.8,high,replace_plain_verb,真正原因 / 账本,伪深度高频词。
-zh-038,zh,顶层设计,corporate_jargon,16.0,high,replace_plain_verb,整体架构,宏大黑话。
-zh-039,zh,认知跃迁,corporate_jargon,22.1,high,delete_on_sight,想明白,知识付费重灾区词。
-zh-040,zh,降本增效,corporate_jargon,14.0,medium,replace_plain_verb,省钱省人工,套话四字格。
-zh-041,zh,颗粒度,corporate_jargon,15.5,high,replace_plain_verb,细节,职场黑话。
-zh-042,zh,护城河,corporate_jargon,12.1,medium,replace_plain_verb,别人抄不走的地方,商业分析套词。
-zh-043,zh,不是X而是Y,syntactic_flipflop,18.7,high,split_clause,(直接写清Y),中文大模型最泛滥的翻案排比句式。
-zh-044,zh,并非X而是Y,syntactic_flipflop,19.4,high,split_clause,(直接写清Y),书面翻案句式指纹。
-zh-045,zh,与其说X不如说Y,syntactic_flipflop,17.6,high,split_clause,(直接下判断),翻译腔转折句式。
-zh-046,zh,希望对你有帮助,performative_closing,27.3,high,delete_on_sight,(彻底删去),客服型助手尾巴泄漏。
-zh-047,zh,让我们一起思考,performative_closing,24.9,high,delete_on_sight,(换成真反问句),说教型结尾套话。
-zh-048,zh,破折号夹注泛滥 (U+2014),punctuation_tell,15.8,high,split_clause,一律改用逗号或句号,大模型受英文语料迁移影响大量滥用长破折号。
-ja-001,ja,言うまでもなく,lexical_inflation,16.4,high,delete_on_sight,(直接事実を書く),日本語LLMが頻用する自明強調表現。
-ja-002,ja,特筆すべきは,hedge_filler,19.2,high,delete_on_sight,(具体的に述べる),英語 'notably / worth noting' の直訳調定型句。
-ja-003,ja,注目に値する,hedge_filler,18.5,high,delete_on_sight,(数値や事実を示す),翻訳調の評価前置き。
-ja-004,ja,重要なのは,hedge_filler,12.3,medium,delete_on_sight,(要点を直接書く),段落冒頭の冗長な導入。
-ja-005,ja,興味深いことに,hedge_filler,15.7,high,delete_on_sight,(事実だけを書く),'Interestingly' 由来のAI接続表現。
-ja-006,ja,まとめると,performative_closing,14.1,medium,delete_on_sight,(結論で締める),末尾の機械的な要約標識。
-ja-007,ja,総合的に見ると,performative_closing,15.0,high,delete_on_sight,(判断を明記する),両論併記の曖昧な締めくくり。
-ja-008,ja,結論として,performative_closing,13.6,medium,delete_on_sight,(不要な見出し語を削る),'In conclusion' の定型訳。
-ja-009,ja,お役に立てれば幸いです,performative_closing,26.8,high,delete_on_sight,(完全削除),チャットボット末尾の定型挨拶漏れ。
-ja-010,ja,探ってみましょう,performative_closing,21.4,high,delete_on_sight,(本題から始める),'Let us explore' の翻訳調導入。
-ja-011,ja,見ていきましょう,performative_closing,14.9,medium,delete_on_sight,(直接解説する),ブログ風AI記事の定番導入。
-ja-012,ja,単なるXではなくYである,syntactic_flipflop,20.1,high,split_clause,(Yを直接言い切る),"'not just X, it is Y' 構文の直輸入。"
-ja-013,ja,急速に進化する,metaphor_cliche,17.8,high,replace_plain_verb,変化の速い,'rapidly evolving' の決まり文句。
-ja-014,ja,多面的な,lexical_inflation,16.9,high,replace_plain_verb,複雑な / 多様な,'multifaceted' の硬い訳語。
-ja-015,ja,シームレスな,corporate_jargon,14.5,high,replace_plain_verb,手間のかからない,カタカナ宣伝語彙の過剰使用。
-ja-016,ja,堅牢な,corporate_jargon,12.8,medium,replace_plain_verb,壊れにくい / 安定した,'robust' の機械的反復。
-ja-017,ja,パラダイムシフト,corporate_jargon,16.2,high,replace_plain_verb,構造転換,大げさなバズワード。
-ja-018,ja,不可欠です,lexical_inflation,11.7,medium,replace_plain_verb,必要です,文末の過剰な断定強調。
-ja-019,ja,さらに,hedge_filler,10.4,medium,delete_on_sight,(接続詞なしで続ける),段落ごとの機械的添加接続詞。
-ja-020,ja,その一方で,hedge_filler,10.9,medium,delete_on_sight,(対比を具体化する),機械的なバランス取り接続。
-ja-021,ja,いかがでしたでしょうか,performative_closing,23.0,high,delete_on_sight,(完全削除),量産型SEO記事の典型末尾。
-ja-022,ja,可能性を秘めています,metaphor_cliche,14.3,medium,replace_plain_verb,〜に使える,曖昧な未来予測表現。
-ja-023,ja,架け橋となる,metaphor_cliche,15.6,high,replace_plain_verb,つなぐ,比喩の陳腐化。
-ja-024,ja,羅針盤,metaphor_cliche,17.1,high,replace_plain_verb,指針 / 基準,AIが好む大げさな比喩名詞。
-ja-025,ja,織りなす,metaphor_cliche,16.0,high,replace_plain_verb,組み合わせる,'tapestry / weave' 系比喩。
-ja-026,ja,最前線,corporate_jargon,12.5,medium,replace_plain_verb,現場,'at the forefront' の定型訳。
-ja-027,ja,〜と言えるでしょう,hedge_filler,13.8,high,replace_plain_verb,〜だ / 〜である,責任回避型の推量文末連発。
-ja-028,ja,ダッシュ記号の多用 (U+2014),punctuation_tell,13.2,high,split_clause,読点や句点に分ける,欧文由来のダッシュ挿入癖。
-ko-001,ko,주목할 만한 것은,hedge_filler,19.5,high,delete_on_sight,(사실을 바로 서술),'It is worth noting' 번역투 도입부.
-ko-002,ko,결론적으로,performative_closing,14.8,medium,delete_on_sight,(결론 문장으로 바로 마무리),기계적인 요약 표지.
-ko-003,ko,흥미롭게도,hedge_filler,16.1,high,delete_on_sight,(수식 없이 사실 제시),'Interestingly' 직역투 부사.
-ko-004,ko,의심할 여지 없이,lexical_inflation,15.4,high,delete_on_sight,(근거 수치 제시),과장된 확신 표현.
-ko-005,ko,도움이 되셨길 바랍니다,performative_closing,27.1,high,delete_on_sight,(완전 삭제),챗봇 특유의 마무리 인사 누출.
-ko-006,ko,살펴보겠습니다,performative_closing,15.2,medium,delete_on_sight,(바로 본론 시작),안내형 서술 어미 반복.
-ko-007,ko,종합적으로,performative_closing,13.9,medium,delete_on_sight,(핵심 판단만 남김),양비론적 요약 어휘.
-ko-008,ko,중요한 점은,hedge_filler,12.6,medium,delete_on_sight,(핵심 바로 서술),불필요한 서두 완충구.
-ko-009,ko,단순한 X가 아니라 Y입니다,syntactic_flipflop,21.3,high,split_clause,(Y를 직접 단정),"'not just X, but Y' 구문 번역투."
-ko-010,ko,급변하는,metaphor_cliche,16.8,high,replace_plain_verb,빠르게 바뀌는,상투적인 배경 수식어.
-ko-011,ko,패러다임 전환,corporate_jargon,17.0,high,replace_plain_verb,구조 변화,과장된 전문 용어 남발.
-ko-012,ko,다각적인,lexical_inflation,15.7,high,replace_plain_verb,여러 측면의,'multifaceted' 번역투 형용사.
-ko-013,ko,원활한,corporate_jargon,12.4,medium,replace_plain_verb,매끄러운 / 끊김 없는,'seamless' 반복 번역어.
-ko-014,ko,견고한,corporate_jargon,13.1,medium,replace_plain_verb,안정적인,'robust' 기계적 대응어.
-ko-015,ko,극대화하다,corporate_jargon,13.5,medium,replace_plain_verb,높이다 / 키우다,보고서체 과장 동사.
-ko-016,ko,게다가,hedge_filler,10.7,medium,delete_on_sight,(접속사 없이 문장 연결),'Furthermore/Moreover' 번역 접속사.
-ko-017,ko,더 나아가,hedge_filler,12.9,medium,delete_on_sight,(구체적 다음 단계 서술),기계적 확장 연결어.
-ko-018,ko,필수적입니다,lexical_inflation,11.8,medium,replace_plain_verb,필요합니다,문장 끝 단정형 과장.
-ko-019,ko,핵심적인 역할,corporate_jargon,13.3,medium,replace_plain_verb,중심 역할,'pivotal role' 번역투.
-ko-020,ko,잠재력을 발휘,metaphor_cliche,18.2,high,delete_on_sight,(구체적 기능 명시),'unlock potential' 직역 클리셰.
-ko-021,ko,여정,metaphor_cliche,17.6,high,replace_plain_verb,과정,기술 문서에 어색한 'journey' 번역어.
-ko-022,ko,이정표,metaphor_cliche,14.4,medium,replace_plain_verb,기준점,과장된 비유 명사.
-ko-023,ko,조화롭게 어우러진,metaphor_cliche,16.5,high,replace_plain_verb,결합된,감상적 수식 과잉.
-ko-024,ko,새로운 지평,metaphor_cliche,18.9,high,delete_on_sight,(실제 변화 기술),홍보성 상투어.
-ko-025,ko,마무리하며,performative_closing,14.2,medium,delete_on_sight,(소제목 없이 결론 제시),에세이형 끝맺음 표지.
-ko-026,ko,함께 고민해 볼,performative_closing,19.0,high,delete_on_sight,(구체적 질문으로 대체),설교형 마무리 문구.
-ko-027,ko,~라고 할 수 있습니다,hedge_filler,14.6,high,replace_plain_verb,~입니다 / ~다,책임 회피형 우회 종결어미 반복.
-ko-028,ko,긴 대시 기호 남발 (U+2014),punctuation_tell,14.1,high,split_clause,쉼표나 마침표로 분리,영문 학습 데이터에서 전이된 문장부호 습관.
+id,lang,term,category,llm_overuse_multiplier,detector_weight,forensic_signal_class,human_baseline_contrast,notes
+en-001,en,delve,lexical_inflation,28.4,high,latinate_or_corporate_lexical_inflation,,Sharpest post-2023 RLHF verb inflation marker in English prose.
+en-002,en,delve into,lexical_inflation,31.2,high,latinate_or_corporate_lexical_inflation,,Phrasal variant overrepresented across instruction-tuned models.
+en-003,en,tapestry,metaphor_cliche,19.6,high,latinate_or_corporate_lexical_inflation,,Figurative cliche ('rich tapestry of') rare in technical human writing.
+en-004,en,testament to,metaphor_cliche,14.8,high,latinate_or_corporate_lexical_inflation,,Performative evaluative cliché in AI conclusions.
+en-005,en,underscores,lexical_inflation,16.5,high,latinate_or_corporate_lexical_inflation,,Overused analytical verb in generated summaries.
+en-006,en,furthermore,hedge_filler,11.4,medium,latinate_or_corporate_lexical_inflation,,Mechanical sentence-initial additive connector.
+en-007,en,moreover,hedge_filler,10.8,medium,latinate_or_corporate_lexical_inflation,,Stacked formal connector signaling synthetic paragraphing.
+en-008,en,it is worth noting that,hedge_filler,18.9,high,latinate_or_corporate_lexical_inflation,,Throat-clearing meta-discourse prefix.
+en-009,en,it's worth noting,hedge_filler,17.4,high,latinate_or_corporate_lexical_inflation,,Contracted meta-discourse filler.
+en-010,en,it is important to note,hedge_filler,16.2,high,latinate_or_corporate_lexical_inflation,,Instructional hedge learned from safety/helpfulness tuning.
+en-011,en,in conclusion,performative_closing,12.1,medium,latinate_or_corporate_lexical_inflation,, Essayistic summary signpost.
+en-012,en,to summarize,performative_closing,9.8,medium,latinate_or_corporate_lexical_inflation,,Redundant recap trigger at draft tail.
+en-013,en,in today's fast-paced world,metaphor_cliche,24.7,high,latinate_or_corporate_lexical_inflation,,Classic zero-information synthetic intro.
+en-014,en,in today's digital age,metaphor_cliche,22.3,high,latinate_or_corporate_lexical_inflation,,Generic scene-setting cliché.
+en-015,en,ever-evolving landscape,metaphor_cliche,21.0,high,latinate_or_corporate_lexical_inflation,,Abstract noun-phrase padding.
+en-016,en,navigate the complexities,metaphor_cliche,17.8,high,latinate_or_corporate_lexical_inflation,,Vague consultant metaphor.
+en-017,en,leverage,corporate_jargon,9.4,medium,latinate_or_corporate_lexical_inflation,,Verb inflation where plain 'use' is cleaner.
+en-018,en,utilize,corporate_jargon,8.7,medium,latinate_or_corporate_lexical_inflation,,Latinate bloat replacing 'use'.
+en-019,en,seamless,corporate_jargon,13.9,high,latinate_or_corporate_lexical_inflation,,Unverified promotional adjective.
+en-020,en,seamlessly,corporate_jargon,14.4,high,latinate_or_corporate_lexical_inflation,,Adverbial promotional padding.
+en-021,en,robust,corporate_jargon,11.6,medium,latinate_or_corporate_lexical_inflation,,Vague engineering praise word when used without failure metrics.
+en-022,en,cutting-edge,corporate_jargon,15.2,high,latinate_or_corporate_lexical_inflation,,Hype adjective flagged in technical prose.
+en-023,en,game-changer,corporate_jargon,18.1,high,latinate_or_corporate_lexical_inflation,,Hyperbolic marketing noun.
+en-024,en,paradigm shift,corporate_jargon,16.7,high,latinate_or_corporate_lexical_inflation,,Overstated Thomas Kuhn cliché.
+en-025,en,multifaceted,lexical_inflation,15.9,high,latinate_or_corporate_lexical_inflation,,Synthetic academic adjective.
+en-026,en,pivotal,lexical_inflation,13.5,medium,latinate_or_corporate_lexical_inflation,,Inflated importance marker.
+en-027,en,crucial,lexical_inflation,8.9,medium,latinate_or_corporate_lexical_inflation,,Over-weighted urgency adjective.
+en-028,en,vital,lexical_inflation,8.4,medium,latinate_or_corporate_lexical_inflation,,Repetitive emphasis adjective.
+en-029,en,foster,lexical_inflation,12.8,medium,latinate_or_corporate_lexical_inflation,,Abstract policy verb.
+en-030,en,spearhead,corporate_jargon,13.1,medium,latinate_or_corporate_lexical_inflation,,Resume-speak inflation.
+en-031,en,embark on a journey,metaphor_cliche,23.5,high,latinate_or_corporate_lexical_inflation,,Narrative padding in tutorials.
+en-032,en,unlock the full potential,corporate_jargon,20.4,high,latinate_or_corporate_lexical_inflation,,SaaS landing-page cliché.
+en-033,en,unleash,corporate_jargon,14.2,medium,latinate_or_corporate_lexical_inflation,,Dramatic verb inflation.
+en-034,en,elevate,corporate_jargon,12.6,medium,latinate_or_corporate_lexical_inflation,,Lifestyle/SaaS copy tell.
+en-035,en,streamline,corporate_jargon,10.3,medium,latinate_or_corporate_lexical_inflation,,Generic process verb.
+en-036,en,harness the power of,metaphor_cliche,19.8,high,latinate_or_corporate_lexical_inflation,,Four-word bloat for 'use'.
+en-037,en,at the forefront of,metaphor_cliche,13.7,medium,latinate_or_corporate_lexical_inflation,,Positional cliché.
+en-038,en,beacon of,metaphor_cliche,18.6,high,latinate_or_corporate_lexical_inflation,,Melodramatic metaphor.
+en-039,en,realm of,lexical_inflation,14.9,medium,latinate_or_corporate_lexical_inflation,,Fantasy-tinged domain noun.
+en-040,en,intricate,lexical_inflation,12.2,medium,latinate_or_corporate_lexical_inflation,,Overused descriptive filler.
+en-041,en,meticulous,lexical_inflation,13.4,medium,latinate_or_corporate_lexical_inflation,,Synthetic praise adjective.
+en-042,en,commendable,hedge_filler,15.0,medium,latinate_or_corporate_lexical_inflation,,RLHF sycophantic evaluation word.
+en-043,en,notably,hedge_filler,9.6,medium,latinate_or_corporate_lexical_inflation,,Sentence-initial emphasis tic.
+en-044,en,interestingly,hedge_filler,9.1,medium,latinate_or_corporate_lexical_inflation,,Self-congratulatory transition.
+en-045,en,importantly,hedge_filler,8.8,medium,latinate_or_corporate_lexical_inflation,,Editorializing adverb.
+en-046,en,ultimately,hedge_filler,9.5,medium,latinate_or_corporate_lexical_inflation,,Closing paragraph tic.
+en-047,en,by and large,hedge_filler,8.2,medium,latinate_or_corporate_lexical_inflation,,Idiom padding.
+en-048,en,a myriad of,lexical_inflation,16.1,high,latinate_or_corporate_lexical_inflation,,Inflated quantifier.
+en-049,en,plethora of,lexical_inflation,17.3,high,latinate_or_corporate_lexical_inflation,,Misused medical excess noun.
+en-050,en,stark contrast,metaphor_cliche,12.9,medium,latinate_or_corporate_lexical_inflation,,Stock collocation.
+en-051,en,delicate balance,metaphor_cliche,13.8,medium,latinate_or_corporate_lexical_inflation,,Essayistic fence-sitting phrase.
+en-052,en,double-edged sword,metaphor_cliche,15.4,high,latinate_or_corporate_lexical_inflation,,Both-sidesism cliché.
+en-053,en,"not just about X, it's about Y",syntactic_flipflop,22.8,high,latinate_or_corporate_lexical_inflation,,Signature rhetorical contrast template of modern LLMs.
+en-054,en,"it is not X, but rather Y",syntactic_flipflop,19.1,high,latinate_or_corporate_lexical_inflation,,Contrastive negation tic.
+en-055,en,whether you're a X or a Y,syntactic_flipflop,18.4,high,latinate_or_corporate_lexical_inflation,,Inclusive copywriting filler.
+en-056,en,"from X to Y, and everything in between",syntactic_flipflop,20.9,high,latinate_or_corporate_lexical_inflation,,Synthetic range cliché.
+en-057,en,i hope this helps,performative_closing,26.0,high,latinate_or_corporate_lexical_inflation,,Leaked chatbot closing.
+en-058,en,let's explore,performative_closing,16.8,high,latinate_or_corporate_lexical_inflation,, Pedagogical chatbot transition.
+en-059,en,let's dive in,performative_closing,18.2,high,latinate_or_corporate_lexical_inflation,,Blog-bot intro tic.
+en-060,en,food for thought,performative_closing,14.5,medium,latinate_or_corporate_lexical_inflation,,Vague reflective sign-off.
+en-061,en,only time will tell,performative_closing,16.3,high,latinate_or_corporate_lexical_inflation,,Non-committal ending cliché.
+en-062,en,em-dash clause stacking (U+2014),punctuation_tell,11.7,high,latinate_or_corporate_lexical_inflation,,LLMs insert parenthetical U+2014 dashes at 5x-12x human rate.
+en-063,en,rule-of-three adjective triads,syntactic_flipflop,9.9,medium,latinate_or_corporate_lexical_inflation,,"Habitual 'fast, scalable, and secure' tricolon cadence."
+en-064,en,uniform 18-22 word sentence runs,punctuation_tell,14.0,high,latinate_or_corporate_lexical_inflation,,Low burstiness coefficient of variation (CV < 0.28).
+zh-001,zh,值得注意的是,hedge_filler,18.4,high,latinate_or_corporate_lexical_inflation,,中文大模型最高频过渡起手式。
+zh-002,zh,需要强调的是,hedge_filler,16.2,high,latinate_or_corporate_lexical_inflation,,指令微调带来的说教式前缀。
+zh-003,zh,需要特别强调,hedge_filler,15.8,high,latinate_or_corporate_lexical_inflation,,冗余强调套话。
+zh-004,zh,综上所述,performative_closing,17.5,high,latinate_or_corporate_lexical_inflation,,典型的机器申论总结词。
+zh-005,zh,总而言之,performative_closing,15.9,high,latinate_or_corporate_lexical_inflation,,段尾同义复述触发词。
+zh-006,zh,归根结底,performative_closing,13.8,high,latinate_or_corporate_lexical_inflation,,空洞拔高收尾词。
+zh-007,zh,不言而喻,lexical_inflation,14.1,high,latinate_or_corporate_lexical_inflation,,免证自明套话。
+zh-008,zh,毋庸置疑,lexical_inflation,15.3,high,latinate_or_corporate_lexical_inflation,,虚张声势型副词短语。
+zh-009,zh,显而易见,lexical_inflation,12.7,medium,latinate_or_corporate_lexical_inflation,,无效修饰过渡。
+zh-010,zh,毫无疑问,lexical_inflation,12.4,medium,latinate_or_corporate_lexical_inflation,,高频确信填充词。
+zh-011,zh,不可否认,hedge_filler,13.9,high,latinate_or_corporate_lexical_inflation,,端水式让步起手词。
+zh-012,zh,无可厚非,hedge_filler,11.8,medium,latinate_or_corporate_lexical_inflation,,和稀泥套话。
+zh-013,zh,至关重要,lexical_inflation,13.2,medium,latinate_or_corporate_lexical_inflation,,书面翻译腔高频词。
+zh-014,zh,这一点至关重要,lexical_inflation,16.7,high,latinate_or_corporate_lexical_inflation,,整句废话垫片。
+zh-015,zh,具有重要意义,corporate_jargon,17.9,high,latinate_or_corporate_lexical_inflation,,公文腔空话。
+zh-016,zh,发挥着重要作用,corporate_jargon,16.4,high,latinate_or_corporate_lexical_inflation,,翻译腔谓语膨胀。
+zh-017,zh,不仅如此,hedge_filler,13.5,high,latinate_or_corporate_lexical_inflation,,生硬递进连接词。
+zh-018,zh,与此同时,hedge_filler,12.9,medium,latinate_or_corporate_lexical_inflation,,高频并列过渡词。
+zh-019,zh,由此可见,performative_closing,13.1,medium,latinate_or_corporate_lexical_inflation,,教科书式推导词。
+zh-020,zh,换句话说,hedge_filler,10.6,medium,latinate_or_corporate_lexical_inflation,,同义反复信号。
+zh-021,zh,换言之,hedge_filler,11.9,medium,latinate_or_corporate_lexical_inflation,,书面同义重复。
+zh-022,zh,简而言之,hedge_filler,11.5,medium,latinate_or_corporate_lexical_inflation,,摘要式套话。
+zh-023,zh,从某种意义上说,hedge_filler,16.8,high,latinate_or_corporate_lexical_inflation,,典型对冲免责废话。
+zh-024,zh,在一定程度上,hedge_filler,13.4,medium,latinate_or_corporate_lexical_inflation,,模糊量化对冲词。
+zh-025,zh,在很大程度上,hedge_filler,12.6,medium,latinate_or_corporate_lexical_inflation,,模糊程度副词。
+zh-026,zh,在这个背景下,hedge_filler,15.1,high,latinate_or_corporate_lexical_inflation,,宏大叙事铺垫词。
+zh-027,zh,从本质上讲,hedge_filler,14.3,high,latinate_or_corporate_lexical_inflation,,伪深刻起手式。
+zh-028,zh,首先、其次、最后,syntactic_flipflop,14.7,high,latinate_or_corporate_lexical_inflation,,三段论机器序列号。
+zh-029,zh,讲真,pseudo_colloquial,21.5,high,latinate_or_corporate_lexical_inflation,,大模型试图模仿人类口语时最高频露馅词。
+zh-030,zh,说白了,pseudo_colloquial,19.8,high,latinate_or_corporate_lexical_inflation,,机器伪口语高频词。
+zh-031,zh,不扯别的,pseudo_colloquial,18.2,high,latinate_or_corporate_lexical_inflation,,刻意装接地气的伪口语指纹。
+zh-032,zh,先说结论,pseudo_colloquial,11.4,medium,latinate_or_corporate_lexical_inflation,,知乎体路标词。
+zh-033,zh,更微妙的是,pseudo_colloquial,14.6,high,latinate_or_corporate_lexical_inflation,,翻译腔叙事路标。
+zh-034,zh,赋能,corporate_jargon,16.9,high,latinate_or_corporate_lexical_inflation,,互联网大厂空洞黑话。
+zh-035,zh,抓手,corporate_jargon,17.2,high,latinate_or_corporate_lexical_inflation,,汇报体黑话。
+zh-036,zh,闭环,corporate_jargon,13.6,medium,latinate_or_corporate_lexical_inflation,,泛滥商业术语。
+zh-037,zh,底层逻辑,corporate_jargon,14.8,high,latinate_or_corporate_lexical_inflation,,伪深度高频词。
+zh-038,zh,顶层设计,corporate_jargon,16.0,high,latinate_or_corporate_lexical_inflation,,宏大黑话。
+zh-039,zh,认知跃迁,corporate_jargon,22.1,high,latinate_or_corporate_lexical_inflation,,知识付费重灾区词。
+zh-040,zh,降本增效,corporate_jargon,14.0,medium,latinate_or_corporate_lexical_inflation,,套话四字格。
+zh-041,zh,颗粒度,corporate_jargon,15.5,high,latinate_or_corporate_lexical_inflation,,职场黑话。
+zh-042,zh,护城河,corporate_jargon,12.1,medium,latinate_or_corporate_lexical_inflation,,商业分析套词。
+zh-043,zh,不是X而是Y,syntactic_flipflop,18.7,high,latinate_or_corporate_lexical_inflation,,中文大模型最泛滥的翻案排比句式。
+zh-044,zh,并非X而是Y,syntactic_flipflop,19.4,high,latinate_or_corporate_lexical_inflation,,书面翻案句式指纹。
+zh-045,zh,与其说X不如说Y,syntactic_flipflop,17.6,high,latinate_or_corporate_lexical_inflation,,翻译腔转折句式。
+zh-046,zh,希望对你有帮助,performative_closing,27.3,high,latinate_or_corporate_lexical_inflation,,客服型助手尾巴泄漏。
+zh-047,zh,让我们一起思考,performative_closing,24.9,high,latinate_or_corporate_lexical_inflation,,说教型结尾套话。
+zh-048,zh,破折号夹注泛滥 (U+2014),punctuation_tell,15.8,high,latinate_or_corporate_lexical_inflation,,大模型受英文语料迁移影响大量滥用长破折号。
+ja-001,ja,言うまでもなく,lexical_inflation,16.4,high,latinate_or_corporate_lexical_inflation,,日本語LLMが頻用する自明強調表現。
+ja-002,ja,特筆すべきは,hedge_filler,19.2,high,latinate_or_corporate_lexical_inflation,,英語 'notably / worth noting' の直訳調定型句。
+ja-003,ja,注目に値する,hedge_filler,18.5,high,latinate_or_corporate_lexical_inflation,,翻訳調の評価前置き。
+ja-004,ja,重要なのは,hedge_filler,12.3,medium,latinate_or_corporate_lexical_inflation,,段落冒頭の冗長な導入。
+ja-005,ja,興味深いことに,hedge_filler,15.7,high,latinate_or_corporate_lexical_inflation,,'Interestingly' 由来のAI接続表現。
+ja-006,ja,まとめると,performative_closing,14.1,medium,latinate_or_corporate_lexical_inflation,,末尾の機械的な要約標識。
+ja-007,ja,総合的に見ると,performative_closing,15.0,high,latinate_or_corporate_lexical_inflation,,両論併記の曖昧な締めくくり。
+ja-008,ja,結論として,performative_closing,13.6,medium,latinate_or_corporate_lexical_inflation,,'In conclusion' の定型訳。
+ja-009,ja,お役に立てれば幸いです,performative_closing,26.8,high,latinate_or_corporate_lexical_inflation,,チャットボット末尾の定型挨拶漏れ。
+ja-010,ja,探ってみましょう,performative_closing,21.4,high,latinate_or_corporate_lexical_inflation,,'Let us explore' の翻訳調導入。
+ja-011,ja,見ていきましょう,performative_closing,14.9,medium,latinate_or_corporate_lexical_inflation,,ブログ風AI記事の定番導入。
+ja-012,ja,単なるXではなくYである,syntactic_flipflop,20.1,high,latinate_or_corporate_lexical_inflation,,"'not just X, it is Y' 構文の直輸入。"
+ja-013,ja,急速に進化する,metaphor_cliche,17.8,high,latinate_or_corporate_lexical_inflation,,'rapidly evolving' の決まり文句。
+ja-014,ja,多面的な,lexical_inflation,16.9,high,latinate_or_corporate_lexical_inflation,,'multifaceted' の硬い訳語。
+ja-015,ja,シームレスな,corporate_jargon,14.5,high,latinate_or_corporate_lexical_inflation,,カタカナ宣伝語彙の過剰使用。
+ja-016,ja,堅牢な,corporate_jargon,12.8,medium,latinate_or_corporate_lexical_inflation,,'robust' の機械的反復。
+ja-017,ja,パラダイムシフト,corporate_jargon,16.2,high,latinate_or_corporate_lexical_inflation,,大げさなバズワード。
+ja-018,ja,不可欠です,lexical_inflation,11.7,medium,latinate_or_corporate_lexical_inflation,,文末の過剰な断定強調。
+ja-019,ja,さらに,hedge_filler,10.4,medium,latinate_or_corporate_lexical_inflation,,段落ごとの機械的添加接続詞。
+ja-020,ja,その一方で,hedge_filler,10.9,medium,latinate_or_corporate_lexical_inflation,,機械的なバランス取り接続。
+ja-021,ja,いかがでしたでしょうか,performative_closing,23.0,high,latinate_or_corporate_lexical_inflation,,量産型SEO記事の典型末尾。
+ja-022,ja,可能性を秘めています,metaphor_cliche,14.3,medium,latinate_or_corporate_lexical_inflation,,曖昧な未来予測表現。
+ja-023,ja,架け橋となる,metaphor_cliche,15.6,high,latinate_or_corporate_lexical_inflation,,比喩の陳腐化。
+ja-024,ja,羅針盤,metaphor_cliche,17.1,high,latinate_or_corporate_lexical_inflation,,AIが好む大げさな比喩名詞。
+ja-025,ja,織りなす,metaphor_cliche,16.0,high,latinate_or_corporate_lexical_inflation,,'tapestry / weave' 系比喩。
+ja-026,ja,最前線,corporate_jargon,12.5,medium,latinate_or_corporate_lexical_inflation,,'at the forefront' の定型訳。
+ja-027,ja,〜と言えるでしょう,hedge_filler,13.8,high,latinate_or_corporate_lexical_inflation,,責任回避型の推量文末連発。
+ja-028,ja,ダッシュ記号の多用 (U+2014),punctuation_tell,13.2,high,latinate_or_corporate_lexical_inflation,,欧文由来のダッシュ挿入癖。
+ko-001,ko,주목할 만한 것은,hedge_filler,19.5,high,latinate_or_corporate_lexical_inflation,,'It is worth noting' 번역투 도입부.
+ko-002,ko,결론적으로,performative_closing,14.8,medium,latinate_or_corporate_lexical_inflation,,기계적인 요약 표지.
+ko-003,ko,흥미롭게도,hedge_filler,16.1,high,latinate_or_corporate_lexical_inflation,,'Interestingly' 직역투 부사.
+ko-004,ko,의심할 여지 없이,lexical_inflation,15.4,high,latinate_or_corporate_lexical_inflation,,과장된 확신 표현.
+ko-005,ko,도움이 되셨길 바랍니다,performative_closing,27.1,high,latinate_or_corporate_lexical_inflation,,챗봇 특유의 마무리 인사 누출.
+ko-006,ko,살펴보겠습니다,performative_closing,15.2,medium,latinate_or_corporate_lexical_inflation,,안내형 서술 어미 반복.
+ko-007,ko,종합적으로,performative_closing,13.9,medium,latinate_or_corporate_lexical_inflation,,양비론적 요약 어휘.
+ko-008,ko,중요한 점은,hedge_filler,12.6,medium,latinate_or_corporate_lexical_inflation,,불필요한 서두 완충구.
+ko-009,ko,단순한 X가 아니라 Y입니다,syntactic_flipflop,21.3,high,latinate_or_corporate_lexical_inflation,,"'not just X, but Y' 구문 번역투."
+ko-010,ko,급변하는,metaphor_cliche,16.8,high,latinate_or_corporate_lexical_inflation,,상투적인 배경 수식어.
+ko-011,ko,패러다임 전환,corporate_jargon,17.0,high,latinate_or_corporate_lexical_inflation,,과장된 전문 용어 남발.
+ko-012,ko,다각적인,lexical_inflation,15.7,high,latinate_or_corporate_lexical_inflation,,'multifaceted' 번역투 형용사.
+ko-013,ko,원활한,corporate_jargon,12.4,medium,latinate_or_corporate_lexical_inflation,,'seamless' 반복 번역어.
+ko-014,ko,견고한,corporate_jargon,13.1,medium,latinate_or_corporate_lexical_inflation,,'robust' 기계적 대응어.
+ko-015,ko,극대화하다,corporate_jargon,13.5,medium,latinate_or_corporate_lexical_inflation,,보고서체 과장 동사.
+ko-016,ko,게다가,hedge_filler,10.7,medium,latinate_or_corporate_lexical_inflation,,'Furthermore/Moreover' 번역 접속사.
+ko-017,ko,더 나아가,hedge_filler,12.9,medium,latinate_or_corporate_lexical_inflation,,기계적 확장 연결어.
+ko-018,ko,필수적입니다,lexical_inflation,11.8,medium,latinate_or_corporate_lexical_inflation,,문장 끝 단정형 과장.
+ko-019,ko,핵심적인 역할,corporate_jargon,13.3,medium,latinate_or_corporate_lexical_inflation,,'pivotal role' 번역투.
+ko-020,ko,잠재력을 발휘,metaphor_cliche,18.2,high,latinate_or_corporate_lexical_inflation,,'unlock potential' 직역 클리셰.
+ko-021,ko,여정,metaphor_cliche,17.6,high,latinate_or_corporate_lexical_inflation,,기술 문서에 어색한 'journey' 번역어.
+ko-022,ko,이정표,metaphor_cliche,14.4,medium,latinate_or_corporate_lexical_inflation,,과장된 비유 명사.
+ko-023,ko,조화롭게 어우러진,metaphor_cliche,16.5,high,latinate_or_corporate_lexical_inflation,,감상적 수식 과잉.
+ko-024,ko,새로운 지평,metaphor_cliche,18.9,high,latinate_or_corporate_lexical_inflation,,홍보성 상투어.
+ko-025,ko,마무리하며,performative_closing,14.2,medium,latinate_or_corporate_lexical_inflation,,에세이형 끝맺음 표지.
+ko-026,ko,함께 고민해 볼,performative_closing,19.0,high,latinate_or_corporate_lexical_inflation,,설교형 마무리 문구.
+ko-027,ko,~라고 할 수 있습니다,hedge_filler,14.6,high,latinate_or_corporate_lexical_inflation,,책임 회피형 우회 종결어미 반복.
+ko-028,ko,긴 대시 기호 남발 (U+2014),punctuation_tell,14.1,high,latinate_or_corporate_lexical_inflation,,영문 학습 데이터에서 전이된 문장부호 습관.

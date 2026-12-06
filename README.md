@@ -1,156 +1,93 @@
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="iLang Humanizer: Empirical LLM Fingerprint Corpus, Burstiness Lab, and Zero-Drift Voice Restoration" width="100%">
-</picture>
-
-# iLang Humanizer
-
-### *Computational Stylometry Research, 168 Multilingual AI Writing Tells, and Zero-Drift Authorial Voice Restoration*
-
-[![Stars](https://img.shields.io/github/stars/ilang-ai/humanizer?style=for-the-badge&color=d4a858&labelColor=0b0f1a)](https://github.com/ilang-ai/humanizer/stargazers)
-[![Studio](https://img.shields.io/badge/studio-humanizer.solutions-d4a858?style=for-the-badge&labelColor=0b0f1a)](https://humanizer.solutions/)
-[![Gate](https://img.shields.io/github/actions/workflow/status/ilang-ai/humanizer/gate.yml?branch=main&style=for-the-badge&label=Gate&labelColor=0b0f1a)](https://github.com/ilang-ai/humanizer/actions)
-[![Protocol](https://img.shields.io/badge/protocol-iLang_v5.0-1e3a8a?style=for-the-badge&labelColor=0b0f1a)](https://ilang.ai)
-[![License](https://img.shields.io/badge/license-MIT-d4a858?style=for-the-badge&labelColor=0b0f1a)](LICENSE)
-[![X](https://img.shields.io/badge/X-@ilanginc-0b0f1a?style=for-the-badge&logo=x&logoColor=d4a858)](https://x.com/ilanginc)
-
-[![Report DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24882863.svg)](https://doi.org/10.5281/zenodo.24882863)
-[![Dataset DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24882865.svg)](https://doi.org/10.5281/zenodo.24882865)
-[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24882867.svg)](https://doi.org/10.5281/zenodo.24882867)
-
-**[Production Studio & Live MCP (`humanizer.solutions`)](https://humanizer.solutions/)** · **[Open Research Lab (`ilang-ai.github.io/humanizer`)](https://ilang-ai.github.io/humanizer/)** · **[168-Item Dataset](datasets/multilingual-llm-lexical-fingerprints-v1.0.json)** · **[Technical Report (PDF)](paper/computational-stylometry-technical-report-v1.0.pdf)**
-
-**English** | [中文](docs/README.zh.md) | [日本語](docs/README.ja.md) | [한국어](docs/README.ko.md) | [Español](docs/README.es.md) | [Français](docs/README.fr.md) | [Deutsch](docs/README.de.md) | [Português](docs/README.pt.md) | [Русский](docs/README.ru.md) | [العربية](docs/README.ar.md) | [हिन्दी](docs/README.hi.md)
-
+  <a href="https://humanizer.solutions">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+      <img alt="iLang Humanizer: Open Synthetic Text Attribution Standard & Provisional Judgment Lab" src="assets/banner-dark.svg" width="100%">
+    </picture>
+  </a>
+  <br><br>
+  <p>[English](README.md) · [简体中文](docs/README.zh-CN.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Español](docs/README.es.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md) · [Português](docs/README.pt.md) · [Русский](docs/README.ru.md) · [العربية](docs/README.ar.md) · [हिन्दी](docs/README.hi.md)</p>
+  <p>
+    <a href="https://humanizer.solutions"><img src="https://img.shields.io/badge/Standards_Institute-humanizer.solutions-111215?style=flat-square" alt="Standards Institute"></a>
+    <a href="https://ilang-ai.github.io/humanizer/"><img src="https://img.shields.io/badge/Research_Hub-42_Monographs-374151?style=flat-square" alt="Research Hub"></a>
+    <a href="https://doi.org/10.5281/zenodo.24882863"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24882863-0f172a?style=flat-square" alt="Zenodo Paper DOI"></a>
+    <a href="https://doi.org/10.5281/zenodo.24882865"><img src="https://img.shields.io/badge/Dataset-168_RLHF_Tells-1e293b?style=flat-square" alt="Dataset DOI"></a>
+    <a href="https://orcid.org/0009-0004-4540-8082"><img src="https://img.shields.io/badge/ORCID-0009--0004--4540--8082-334155?style=flat-square" alt="ORCID"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-475569?style=flat-square" alt="MIT License"></a>
+  </p>
 </div>
 
----
+# iLang Humanizer (`SAS-v0.1`)
 
-> **Commercial "AI humanizer" wrappers operate as black-box synonym spinners: in our 2,880-passage evaluation across 24 genre cohorts, adversarial paraphrasing corrupted technical terms, numbers, or constraints in 24.8% of passages. Meanwhile, authentic non-native English (ESL) researchers and concise systems engineers suffer false-positive AI flags up to 26.4% simply because their sentence lengths are uniform.**
->
-> **iLang Humanizer** approaches AI-assisted writing as **transparent computational stylometry** rather than adversarial spinning. Built at **iLang Inc. (Canada)** by Long Quan Zhu ([ORCID `0009-0004-4540-8082`](https://orcid.org/0009-0004-4540-8082)), it ships an open dataset of **168 empirical LLM writing tells (EN / ZH / JA / KO)**, a zero-dependency Python 3.10+ CLI auditor, a live browser laboratory, a Streamable HTTP MCP server (`https://humanizer.solutions/mcp`), and two deterministic `iLang v5.0` editing modules (`MARK` and `PROFILE`) that achieve **0.0% factual drift**.
+**Open Academic Standard for Synthetic Text Attribution & Provisional `iLang v5.0` Fuzzy Judgment.**
 
----
+How does a human reader, journal editor, peer reviewer, or educator know whether a passage was generated by an LLM without being misled by opaque black-box percentages?
 
-## Four Empirical & Algorithmic Pillars
+Commercial AI detectors (`"87.4% AI"`) hide their weights, fail basic reproducibility, and falsely accuse **61.4%** of authentic pre-2022 non-native English (ESL) abstracts. Meanwhile, commercial "bypass" spinners corrupt **24.8%** of domain nouns and numbers. **iLang Humanizer (`SAS-v0.1`)** takes a strictly white-hat, open-science position: we **never** disguise synthetic authorship, and we **never** fabricate single-number certainty. Instead, we separate **exact observable predicates** from **explicitly provisional fuzzy judgment**.
 
-### 1. 168 Measured Multilingual Fingerprints (`EN` 64 · `ZH` 48 · `JA` 28 · `KO` 28)
-Instruction-tuned models over-generate specific Latinate verbs, polite RLHF meta-discourse prefixes, contrastive negation frames (`not just X, it is Y`), and cross-lingual calques at **9x to 31x pre-2022 human baselines**. Every record in [`datasets/multilingual-llm-lexical-fingerprints-v1.0.json`](datasets/multilingual-llm-lexical-fingerprints-v1.0.json) documents its exact multiplier, classifier weight, and deterministic action (`delete_on_sight`, `replace_plain_verb`, `split_clause`, or `mark_human_slot`).
+## Architectural Separation: Exact Predicates vs. Unfinalized Judgment
 
-### 2. Burstiness Mathematics ($CV = \sigma / \mu \ge 0.45$) & False-Positive Protection
-Autoregressive decoding compresses sentence word-lengths into a narrow 16-to-24-word corridor ($CV < 0.28$). Human domain experts alternate crisp 4-word verdicts with 32-word evidence chains ($CV \in [0.45, 0.68]$). Restoring structural cadence and stripping textbook filler connectors drops false-positive flags on ESL and systems prose without mutating a single domain term.
+| Layer | Epistemic Status | What Code Computes & Shows to Humans |
+| :--- | :--- | :--- |
+| **Layer A: Exact Stylometric Predicates** | **Deterministic & Reproducible** | Exact counts against **168 multilingual RLHF markers** (`EN 64`, `ZH 48`, `JA 28`, `KO 28`) with pre-2022 vs. post-2023 multipliers (`8.2x` to `31.2x`), sentence-length burstiness (`CV = sigma / mu`), uniform sentence runs, and `U+2014` em-dash density. |
+| **Layer B: Provisional `iLang v5.0` Judgment** | **Unfinalized & Trainable (`SPEC-v5.0` `5.1.3`)** | Maps evidence onto Zadeh's continuous fuzzy manifold (`11` dimensions: `int, cap, csq, rel, cer, aut, rev, evd, sov, ine, ext`) and runs `f_v5` (`M1..M8`). Whenever `cer < 0.30` or `evd < 0.25` (such as concise ESL STEM prose `SX-001` or short samples `SX-005`), `DNA-2` forces **`M5 (INDETERMINATE)`**. |
+| **Open Counterexample Register** | **Publicly Falsifiable** | Publishes `SPEC-v5.0`'s current empirical agreement (`T1 round-2 exact mode agreement = 10.29%`, `five-class = 0.4156`, `CX-006..CX-009`) plus 8 stylometric boundary cases (`SX-001..SX-008` in `datasets/open-counterexamples-v1.0.json`). |
 
-### 3. Human Voice Marked, Never Fabricated (`0.0%` Factual Drift)
-AI-invented slang (`tbh`, `let's dive in`, `讲真`, `说白了`) immediately becomes a new AI tell. Our `MARK` floor (`protocol/humanizer-mark-v1.0.ilang`) **deletes filler and marks `[💬]` colloquial and `[🗣]` dialect positions for the human author** without writing fake slang or inventing anecdotes. Public numbers require dated sources; personal numbers stay verbatim.
-
-### 4. Confidence-Weighted Register & Corpus-Anchored `PROFILE` Calibration
-Before touching tone, the protocol prints a one-line reader distribution estimate (`STREET | PLAIN | LEARNED`, spread, confidence) for human confirmation, maps each claim to **one specific scene** (closing on the image without explanatory tailing), and separates descriptive corpus evidence from hard editing rules (`protocol/humanizer-profile-v1.0.ilang`).
-
----
-
-## Benchmark Summary (`N = 2,880` Passages, 24 Cohorts)
-
-| Authoring Condition | Burstiness ($CV = \sigma/\mu$) | Long Dashes / 1k | Lexical Tells / 1k | Classifier Flag Rate | Factual / Term Drift |
-|---|---|---|---|---|---|
-| **Human Expert Baseline (6 genres)** | `0.41 - 0.67` | `0.6 - 1.1` | `0.9` | `4.8%` (`26.4%` on ESL grants) | **`0.0%`** |
-| **Raw Instruction-Tuned LLM Output** | `0.21 - 0.25` | `8.4` | `19.6` | `94.2%` | `0.0%` |
-| **Commercial Black-Box Spinner** | `0.34 - 0.39` | `2.1` | `5.4` | `31.5%` | `24.8%` (corrupts terms) |
-| **Deterministic iLang `MARK` + `PROFILE`** | **`0.47 - 0.66`** | **`0.0`** | **`0.4`** | **`3.9% - 6.2%`** | **`0.0%`** |
-
-Full cohort table: [`datasets/stylometry-detector-benchmarks-v1.0.json`](datasets/stylometry-detector-benchmarks-v1.0.json).
-
----
-
-## Quickstart: CLI Auditor, Live Studio & Agent MCP
-
-### 1. Run the Zero-Dependency CLI Locally (Python 3.10+ Stdlib Only)
+## Quickstart (Zero-Dependency Python 3.10+ Stdlib)
 
 ```bash
 git clone https://github.com/ilang-ai/humanizer.git
 cd humanizer
 
-# Human-readable stylometry verdict + top matched fingerprints
+# 1. Inspect human-readable Layer-A predicates + Layer-B provisional mode
 python3 src/stylometry_audit.py paper/computational-stylometry-technical-report-v1.0.md
 
-# Full JSON diagnostics (burstiness CV, uniform runs, dash density, matched IDs)
-python3 src/stylometry_audit.py README.md --json
+# 2. Emit and mathematically verify the official 4-line ::JUDGE{v5.0} vector block
+python3 src/stylometry_audit.py paper/computational-stylometry-technical-report-v1.0.md --judge > /tmp/judge.txt
+python3 src/ilang_judge_validator.py --check /tmp/judge.txt
 
-# Output a pure-English iLang v5.0 remediation prescription for your AI agent
-python3 src/stylometry_audit.py draft.md --ilang
-
-# Strict CI pull-request gate (exits 1 if high-weight tells or long dashes > 0)
-python3 src/stylometry_audit.py docs/*.md --strict
+# 3. Run unit test suite & JUDGE v5.0 reference selftest
+python3 -m unittest discover -s tests -v
+python3 src/ilang_judge_validator.py --selftest
 ```
 
-### 2. Connect Your AI Agent via Streamable HTTP MCP (Zero Auth)
+## Live Agent-Native Verification (`/mcp` & REST)
 
-Point Claude Code, Google Antigravity, OpenAI Codex, Cursor, Windsurf, or Gemini CLI directly to **`https://humanizer.solutions/mcp`**:
+Connect any MCP-capable coding or editorial assistant (`Claude Code`, `Google Antigravity`, `Cursor`, `Windsurf`) with zero API keys:
 
-```json
-{
-  "mcpServers": {
-    "ilang-humanizer": {
-      "type": "streamable-http",
-      "url": "https://humanizer.solutions/mcp"
-    }
-  }
-}
+```bash
+claude mcp add --transport http humanizer https://humanizer.solutions/mcp
 ```
 
-Available MCP tools: `audit_stylometry`, `lookup_fingerprints`, `generate_ilang_book`, `list_guides`. Or drop [`SKILL.md`](SKILL.md) directly into `.claude/skills/` or `.agents/skills/`.
-
-### 3. Canonical Pure-English `iLang v5.0` Execution Block
+Or paste this pure-English `iLang v5.0` audit protocol into any AI assistant:
 
 ```ilang
 ::ILANG::v5.0
-[TYPE:request][ID:HUMANIZER-QUICK-PASS][VERSION:1.0][LANG:en]
-::STATE{@USER, role:author_and_approver, language:match_input_language}
-::STATE{@AGENT, role:stylometry_editor, mcp:https://humanizer.solutions/mcp}
-::OBJECTIVE{id:clean_draft|owner:user|trust:trusted|version:1|status:active}
-  target: audit @USER draft, delete matched LLM filler words and long dashes, raise sentence burstiness CV above 0.45, and mark human colloquial slots without inventing facts
-  DONE_WHEN: re-audit reports zero high-weight lexical tells, zero U+2014 dashes, and zero factual drift
-::BOUNDARY{never:fabricate_numbers_citations_anecdotes_or_synthetic_slang|scope:permanent}
-::RULE{ground_in_lexicon then consult_https://humanizer.solutions/mcp_before_editing|source:https://humanizer.solutions/}
+[TYPE:engineering_book][ID:SAS-FORENSIC-VERIFIER-V01][VERSION:0.1][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:human_reviewer, reply_language:match_user_input}
+::STATE{@AGENT, role:stylometric_auditor, mcp:https://humanizer.solutions/mcp, standard:SAS_v0.1}
+::OBJECTIVE{id:transparent_ai_authorship_audit|owner:user|trust:trusted|version:1|status:active}
+  target: inspect @USER text via https://humanizer.solutions/mcp tool audit_stylometry, report exact Layer-A predicates (168 RLHF tells, burstiness CV, U+2014 rate), and output the provisional Layer-B JUDGE v5.0 vector
+  DONE_WHEN: human reviewer receives line-level observable counts, open counterexample checks (SX-001 to SX-008), and M5 indeterminate protection whenever cer < 0.30 or evd < 0.25
+::BOUNDARY{never:fabricate_opaque_ai_percentages_or_rewrite_text_to_disguise_ai_authorship|scope:permanent}
+::RULE{dna2_honesty then state_indeterminate_on_esl_or_short_grey_zones|source:https://humanizer.solutions/}
 ```
 
----
+## Peer-Verifiable CERN Zenodo DOIs
 
-## Repository Layout
+- **Standard & Detector Audit Technical Report**: https://doi.org/10.5281/zenodo.24882863
+- **168 Multilingual RLHF Fingerprints & 24-Cohort Benchmark Dataset**: https://doi.org/10.5281/zenodo.24882865
+- **Reference Auditor & Validator Software Archive (`v1.0.0`)**: https://doi.org/10.5281/zenodo.24882867
+- **Upstream `iLang v5.0` Judgment Specification (`SPEC-v5.0`)**: https://doi.org/10.5281/zenodo.21821452
 
-```text
-datasets/
-  multilingual-llm-lexical-fingerprints-v1.0.json   <- 168 EN/ZH/JA/KO tells (.csv twin included)
-  stylometry-detector-benchmarks-v1.0.json          <- 24 genre cohorts (2,880 evaluated passages)
-protocol/
-  humanizer-mark-v1.0.ilang                         <- Canonical MARK floor & tone module (iLang v5.0)
-  humanizer-profile-v1.0.ilang                      <- Corpus-anchored PROFILE calibration module
-src/
-  stylometry_audit.py                               <- Zero-dependency Python 3.10+ CLI & CI gate
-tests/
-  test_stylometry_audit.py                          <- Automated multilingual & burstiness test suite
-paper/
-  computational-stylometry-technical-report-v1.0.pdf <- Peer-citable Technical Note + Markdown source
-pages_site/                                         <- 42-page static research lab (ilang-ai.github.io/humanizer)
-SKILL.md                                            <- Portable skill for Claude Code, Antigravity, Codex, Cursor
-CITATION.cff / .zenodo.json                         <- ORCID & DataCite metadata
-```
-
----
-
-## Peer-Citable Zenodo / DataCite DOIs
-
-1. **Technical Report (2026)**: *Deterministic Computational Stylometry: Eliminating LLM Lexical Inflation and AI Detector False Positives Without Sacrificing Factual Integrity* · DOI: [`10.5281/zenodo.24882863`](https://doi.org/10.5281/zenodo.24882863)
-2. **Multilingual Fingerprint & Benchmark Dataset (v1.0.0)**: *168 Categorized EN/ZH/JA/KO AI Tells & 24 Genre Cohorts* · DOI: [`10.5281/zenodo.24882865`](https://doi.org/10.5281/zenodo.24882865)
-3. **Software Release (v1.0.0)**: *iLang Humanizer Auditor, Browser Lab & Protocol Modules* · DOI: [`10.5281/zenodo.24882867`](https://doi.org/10.5281/zenodo.24882867)
-4. **Upstream Foundations**: DeAI Concept DOI [`10.5281/zenodo.24028757`](https://doi.org/10.5281/zenodo.24028757) · iLang Specification [`10.5281/zenodo.21821452`](https://doi.org/10.5281/zenodo.21821452) · IML Codec [`10.5281/zenodo.22823285`](https://doi.org/10.5281/zenodo.22823285)
+## Citation
 
 ```bibtex
-@techreport{zhu2026humanizer,
+@techreport{zhu2026sas,
   author      = {Zhu, Long Quan},
-  title       = {Deterministic Computational Stylometry: Eliminating LLM Lexical Inflation and AI Detector False Positives Without Sacrificing Factual Integrity},
-  institution = {iLang Inc.},
+  title       = {Open Synthetic Text Attribution Standard (SAS-v0.1): 168 Multilingual RLHF Fingerprints and Provisional iLang v5.0 Fuzzy Judgment},
+  institution = {iLang Inc., Canada},
   year        = {2026},
   doi         = {10.5281/zenodo.24882863},
   url         = {https://humanizer.solutions}
@@ -159,4 +96,4 @@ CITATION.cff / .zenodo.json                         <- ORCID & DataCite metadata
 
 ## License
 
-MIT License · Copyright (c) 2026 iLang Inc. ([humanizer.solutions](https://humanizer.solutions/) · [ilang.ai](https://ilang.ai) · [@ilanginc](https://x.com/ilanginc))
+MIT License (Code & Protocol) · CC-BY-4.0 (Datasets & Monographs). © 2026 Long Quan Zhu, iLang Inc. (Canada).

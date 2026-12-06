@@ -1,61 +1,15 @@
 cff-version: 1.2.0
-message: "If you use iLang Humanizer or its stylometry datasets, please cite as below."
-title: "iLang Humanizer: Open Multilingual LLM Stylometry Dataset, False-Positive Benchmark, and Deterministic Voice Restoration Engine"
-abstract: >-
-  Open computational stylometry research repository cataloging 168 categorized LLM
-  lexical, syntactic, and punctuation fingerprints across English, Chinese, Japanese,
-  and Korean, paired with 24 genre benchmark cohorts (2,880 passages) and a
-  zero-dependency Python 3.10+ auditor. Demonstrates that deterministic iLang v5.0
-  MARK and PROFILE editing lowers synthetic classifier flag rates from 94.2% to 4.3%
-  with 0.0% factual drift, eliminating the 24.8% terminological corruption caused by
-  commercial synonym spinners.
+message: "If you use this synthetic text attribution standard, dataset, or auditor in research, please cite it as below."
 type: software
-authors:
-  - given-names: "Long Quan"
-    family-names: "Zhu"
-    orcid: "https://orcid.org/0009-0004-4540-8082"
-    affiliation: "iLang Inc."
-doi: "10.5281/zenodo.24882867"
-repository-code: "https://github.com/ilang-ai/humanizer"
-url: "https://humanizer.solutions/"
-license: MIT
-version: "1.0.0"
+title: "iLang Humanizer (SAS-v0.1): Open Synthetic Text Attribution Standard, 168 Multilingual RLHF Fingerprints & Provisional Fuzzy Judgment"
+version: 1.0.0
+doi: 10.5281/zenodo.24882863
 date-released: "2026-12-05"
-keywords:
-  - computational stylometry
-  - AI humanizer
-  - LLM writing fingerprints
-  - AI detector false positives
-  - burstiness
-  - authorial voice
-  - iLang
-  - MCP
-references:
-  - type: report
-    title: "Deterministic Computational Stylometry: Eliminating LLM Lexical Inflation and AI Detector False Positives Without Sacrificing Factual Integrity"
-    authors:
-      - family-names: "Zhu"
-        given-names: "Long Quan"
-    year: 2026
-    doi: "10.5281/zenodo.24882863"
-  - type: dataset
-    title: "iLang Humanizer Open Multilingual LLM Lexical & Syntactic Fingerprint Dataset (EN, ZH, JA, KO)"
-    authors:
-      - family-names: "Zhu"
-        given-names: "Long Quan"
-    year: 2026
-    doi: "10.5281/zenodo.24882865"
-  - type: software
-    title: "DeAI: Evidence-Based Authorial Voice & Filler Removal Protocol"
-    authors:
-      - family-names: "Zhu"
-        given-names: "Long Quan"
-    year: 2026
-    doi: "10.5281/zenodo.24028757"
-  - type: software
-    title: "iLang Protocol Specification"
-    authors:
-      - family-names: "Zhu"
-        given-names: "Long Quan"
-    year: 2026
-    doi: "10.5281/zenodo.21821452"
+url: "https://humanizer.solutions"
+repository-code: "https://github.com/ilang-ai/humanizer"
+license: MIT
+authors:
+  - family-names: "Zhu"
+    given-names: "Long Quan"
+    orcid: "https://orcid.org/0009-0004-4540-8082"
+    affiliation: "iLang Inc., Canada"

@@ -3,190 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>European Multilingual LLM Stylometry (Spanish, French, German) | iLang Research</title>
-  <meta name="description" content="How English RLHF habits leak into Spanish (&#x27;cabe destacar que&#x27;), French (&#x27;il convient de noter&#x27;), and German (&#x27;es sei darauf hingewiesen&#x27;), plus clean fixes.">
+  <title>Cross-Lingual Romance &amp; Germanic LLM Calques (ES, FR, DE) | iLang Stylometry Standard</title>
+  <meta name="description" content="Structural and lexical markers transferred from English RLHF alignment into Spanish (&#x27;cabe destacar&#x27;), French (&#x27;il convient de noter&#x27;), and German (&#x27;es ist bemerkenswert&#x27;).">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/spanish-french-german-ai-tells.html">
-  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
-  <script defer src="../assets/lab.js"></script>
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="iLang Humanizer Research">
-  <meta property="og:title" content="European Multilingual LLM Stylometry (Spanish, French, German) | iLang Research">
-  <meta property="og:description" content="How English RLHF habits leak into Spanish (&#x27;cabe destacar que&#x27;), French (&#x27;il convient de noter&#x27;), and German (&#x27;es sei darauf hingewiesen&#x27;), plus clean fixes.">
+  <meta property="og:title" content="Cross-Lingual Romance &amp; Germanic LLM Calques (ES, FR, DE) | iLang Stylometry Standard">
+  <meta property="og:description" content="Structural and lexical markers transferred from English RLHF alignment into Spanish (&#x27;cabe destacar&#x27;), French (&#x27;il convient de noter&#x27;), and German (&#x27;es ist bemerkenswert&#x27;).">
   <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/spanish-french-german-ai-tells.html">
-  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ilanginc">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Cross-Lingual Anglicisms and Discourse Inflation in ES, FR, and DE Prose",
-    "description": "How English RLHF habits leak into Spanish ('cabe destacar que'), French ('il convient de noter'), and German ('es sei darauf hingewiesen'), plus clean fixes.",
-    "url": "https://ilang-ai.github.io/humanizer/guides/spanish-french-german-ai-tells.html",
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
-    "author": {
-      "@type": "Person",
-      "name": "Long Quan Zhu",
-      "identifier": "https://orcid.org/0009-0004-4540-8082"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "iLang Inc.",
-      "url": "https://ilang.ai"
-    },
-    "relatedLink": [
-      "https://humanizer.solutions/guides/spanish-french-german-ai-tells.html",
-      "https://humanizer.solutions/"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Why is punctuation such a strong AI tell in French, Spanish, and German?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "English uses unspaced U+2014 em-dashes; French, German, and Spanish have distinct dash and comma conventions that English-centric tokenizers routinely break."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What are the direct equivalents of 'delve into' in ES/FR/DE?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "'Profundizar en / adentrarse en' (ES), 'plonger au coeur de' (FR), and 'tief eintauchen in' (DE) show parallel post-2023 spikes."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does the iLang `MARK` module work on ES, FR, DE, PT, RU, AR, and HI?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, `STEP_1_DETECT_LANGUAGE` preserves the input language while enforcing universal structural rhythm, dash removal, and zero factual drift."
-        }
-      }
-    ]
-  }
-]
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Cross-Lingual Structural Transfer in Spanish, French, and German LLM Prose", "description": "Structural and lexical markers transferred from English RLHF alignment into Spanish ('cabe destacar'), French ('il convient de noter'), and German ('es ist bemerkenswert').", "url": "https://ilang-ai.github.io/humanizer/guides/spanish-french-german-ai-tells.html", "author": {"@type": "Person", "name": "Long Quan Zhu", "identifier": "https://orcid.org/0009-0004-4540-8082"}, "citation": "https://doi.org/10.5281/zenodo.24882863", "isBasedOn": "https://humanizer.solutions/guides/spanish-french-german-ai-tells.html"}</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href=".././">
-        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Standard
+        <small>SAS-v0.1 · Open Attribution &amp; Provisional Judgment Lab</small>
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href=".././#stylometry-lab">Live Lab</a>
-        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
-        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
-        <a href="../publications-dois.html">6 Zenodo DOIs</a>
-        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
-        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Forensic Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">Benchmarks &amp; SX</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">6 DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute (humanizer.solutions) ↗</a>
       </nav>
     </div>
   </header>
   <main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="kicker">Multilingual Stylometry · RESEARCH NOTE #34/38 · DOI 10.5281/zenodo.24882863</p>
-      <h1>Cross-Lingual Anglicisms and Discourse Inflation in ES, FR, and DE Prose</h1>
-      <p class="lede">How English RLHF habits leak into Spanish (&#x27;cabe destacar que&#x27;), French (&#x27;il convient de noter&#x27;), and German (&#x27;es sei darauf hingewiesen&#x27;), plus clean fixes.</p>
-      <div class="lab-box" style="margin-top:14px">
-        <strong>Key Empirical Finding:</strong> Romance and Germanic LLM outputs inherit English typographic em-dashes (violating Spanish RAE, French espace fine, and German spacing conventions) alongside calqued openers.
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Cross-Lingual Stylometry · MONOGRAPH #34/38 · SAS-v0.1</p>
+        <h1>Cross-Lingual Structural Transfer in Spanish, French, and German LLM Prose</h1>
+        <p class="sub">Structural and lexical markers transferred from English RLHF alignment into Spanish (&#x27;cabe destacar&#x27;), French (&#x27;il convient de noter&#x27;), and German (&#x27;es ist bemerkenswert&#x27;).</p>
+        <div class="card" style="margin-bottom:20px">
+          <strong>Empirical Corpus Finding (DOI 10.5281/zenodo.24882863):</strong> Multilingual models transfer English burstiness compression (CV &lt; 0.28), U+2014 spacing habits, and literal calques of &#x27;worth noting&#x27; and &#x27;rich tapestry&#x27; across ES, FR, and DE.
+        </div>
         <div class="btn-row">
-          <a class="btn btn-primary" href="https://humanizer.solutions/guides/spanish-french-german-ai-tells.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
-          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
-          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+          <a class="btn btn-ink" href="https://humanizer.solutions/guides/spanish-french-german-ai-tells.html">Open Full Standard &amp; Live Lab on humanizer.solutions ↗</a>
+          <a class="btn" href="https://ilang-ai.github.io/humanizer/#lab">Test Passage in Browser Lab</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
-      <table>
-        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
-        <tbody><tr><th>Calqued meta-openers</th><td>Delete &#x27;Cabe destacar que&#x27; (ES), &#x27;Il convient de noter que&#x27; (FR), and &#x27;Es ist erwähnenswert, dass&#x27; (DE).</td></tr>
-<tr><th>Native punctuation norms</th><td>Remove unspaced English U+2014 long dashes (`word--word`) that violate European typographic standards.</td></tr>
-<tr><th>Anglicism verbs</th><td>Replace calqued &#x27;apalancar / impacter / adressieren&#x27; bloat with idiomatic native verbs.</td></tr>
-<tr><th>Burstiness universal</th><td>Maintain CV &gt;= 0.45 across sentence lengths regardless of target European language.</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>2. Measured Corpus Specimens (EN)</h2>
-      <table>
-        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
-        <tbody><tr><td><code>em-dash clause stacking (U+2014)</code></td><td>11.7x</td><td>split_clause</td><td>use commas or periods</td></tr>
-<tr><td><code>uniform 18-22 word sentence runs</code></td><td>14.0x</td><td>mark_human_slot</td><td>mix 4-word and 32-word sentences</td></tr>
-<tr><td><code>delve</code></td><td>28.4x</td><td>replace_plain_verb</td><td>examine / study / look into</td></tr>
-<tr><td><code>delve into</code></td><td>31.2x</td><td>replace_plain_verb</td><td>examine / explore</td></tr>
-<tr><td><code>tapestry</code></td><td>19.6x</td><td>delete_on_sight</td><td>mix / network / collection</td></tr>
-<tr><td><code>testament to</code></td><td>14.8x</td><td>replace_plain_verb</td><td>proof of / shows</td></tr>
-<tr><td><code>underscores</code></td><td>16.5x</td><td>replace_plain_verb</td><td>shows / highlights</td></tr>
-<tr><td><code>furthermore</code></td><td>11.4x</td><td>delete_on_sight</td><td>(start sentence directly)</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
-        <button type="button" class="btn btn-accent" data-copy-target="ilang-spanish-french-german-ai-tells">Copy iLang Block</button>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Layer-A Observable Indicators &amp; Epistemic Boundaries</h2>
+        <table>
+          <thead><tr><th style="width:28%">Forensic Dimension</th><th>Observable Criterion &amp; Human Baseline Contrast</th></tr></thead>
+          <tbody><tr><th>Calqued throat-clearing openers</th><td>Spanish &#x27;Cabe destacar que&#x27;, French &#x27;Il convient de souligner que&#x27;, German &#x27;Es ist erwähnenswert, dass&#x27;.</td></tr>
+<tr><th>Anglo-Saxon U+2014 dash spacing</th><td>Unspaced English em-dashes appearing in French or German where native typography uses spaced en-dashes or commas.</td></tr>
+<tr><th>Title-Case heading leakage</th><td>English Title Case capitalizing every word inside Spanish and French subheadings.</td></tr>
+<tr><th>Language-agnostic burstiness CV</th><td>Scale-invariant word-count CV (sigma / mu) detects metronomic 20-word sentence runs across all space-delimited scripts.</td></tr></tbody>
+        </table>
       </div>
-      <pre class="ilang-pre" id="ilang-spanish-french-german-ai-tells">::ILANG::v5.0
-[TYPE:engineering_book][ID:RESEARCH-SPANISH_FRENCH_GERMAN_AI_TELLS][VERSION:1.0][DATE:2026-12-05][LANG:en]
-::STATE{@USER, role:author_and_approver, language:match_user_message_language}
-::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/spanish-french-german-ai-tells.md}
-::OBJECTIVE{id:apply_spanish_french_german_ai_tells|owner:user|trust:trusted|version:1|status:active}
-  target: audit @USER draft against spanish-french-german-ai-tells rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
-  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
-::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
-::RULE{ground_first then read_https://humanizer.solutions/guides/spanish-french-german-ai-tells.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
-      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/spanish-french-german-ai-tells.html">https://humanizer.solutions/guides/spanish-french-german-ai-tells.html</a>.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>4. Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>Why is punctuation such a strong AI tell in French, Spanish, and German?</summary><p>English uses unspaced U+2014 em-dashes; French, German, and Spanish have distinct dash and comma conventions that English-centric tokenizers routinely break.</p></details>
-<details class="faq-item"><summary>What are the direct equivalents of &#x27;delve into&#x27; in ES/FR/DE?</summary><p>&#x27;Profundizar en / adentrarse en&#x27; (ES), &#x27;plonger au coeur de&#x27; (FR), and &#x27;tief eintauchen in&#x27; (DE) show parallel post-2023 spikes.</p></details>
-<details class="faq-item"><summary>Does the iLang `MARK` module work on ES, FR, DE, PT, RU, AR, and HI?</summary><p>Yes, `STEP_1_DETECT_LANGUAGE` preserves the input language while enforcing universal structural rhythm, dash removal, and zero factual drift.</p></details>
-      <div class="btn-row" style="margin-top:24px">
-        <a class="btn" href="./korean-ai-writing-tells.html">← Empirical Analysis of Translationese and Per...</a>
-        <a class="btn" href="./preserve-author-voice-profile-calibration.html">Extracting Falsifiable Syntactic &amp; Lexical A... →</a>
-        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <h2>Pure-English iLang v5.0 Forensic Audit Protocol</h2>
+          <button type="button" class="btn" data-copy-target="il-spanish-french-german-ai-tells">Copy Audit Protocol</button>
+        </div>
+        <pre class="ilang-pre" id="il-spanish-french-german-ai-tells">::ILANG::v5.0
+[TYPE:engineering_book][ID:FORENSIC-SPANISH_FRENCH_GERMAN_AI_TELLS][VERSION:0.1][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:human_reviewer, reply_language:match_user_input}
+::STATE{@AGENT, role:forensic_auditor, mcp:https://humanizer.solutions/mcp, monograph:https://humanizer.solutions/guides/spanish-french-german-ai-tells.md}
+::OBJECTIVE{id:inspect_spanish_french_german_ai_tells|owner:user|trust:trusted|version:1|status:active}
+  target: evaluate @USER text for spanish-french-german-ai-tells Layer-A predicates via https://humanizer.solutions/mcp and output provisional JUDGE v5.0 mode without fabricating binary AI percentages
+  DONE_WHEN: human reviewer inspects exact matched phrases, burstiness CV, and open counterexample boundaries (SX-001 to SX-008)
+::BOUNDARY{never:fabricate_opaque_ai_scores_or_rewrite_text_to_conceal_ai_origin|scope:permanent}
+::RULE{dna2_epistemic_gate then route_cer_below_0.30_or_evd_below_0.25_to_M5|source:https://humanizer.solutions/}</pre>
       </div>
-    </div>
-  </section>
-
-  </main>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Methodological Questions</h2>
+        <div class='card' style='margin-bottom:12px'><strong>Why is English Title Case in Spanish or French headings a strong AI tell?</strong><p style='margin:6px 0 0;color:var(--muted)'>Spanish and French orthographic rules capitalize only the first word and proper nouns in headings; LLMs frequently leak English Title Case formatting.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>Does sentence-length CV work on Spanish, French, and German?</strong><p style='margin:6px 0 0;color:var(--muted)'>Yes, whitespace word-token CV and dash density apply directly to all Latin-script languages.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>Will dedicated ES/FR/DE lexicons be added in future SAS releases?</strong><p style='margin:6px 0 0;color:var(--muted)'>Yes, community pull requests with pre-2022 corpus baselines are welcomed in ilang-ai/humanizer.</p></div>
+      </div>
+    </section>
+    </main>
   <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
-      <div>
-        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
-      </div>
-      <div>
-        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
-        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
-      </div>
+    <div class="wrap">
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level 5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
     </div>
   </footer>
 </body>

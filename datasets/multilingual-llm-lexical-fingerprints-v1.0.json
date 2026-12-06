@@ -1,5 +1,5 @@
 {
-  "dataset": "iLang Humanizer Open Multilingual LLM Lexical & Syntactic Fingerprint Dataset",
+  "dataset": "Open Synthetic Prose Attribution Lexicon: 168 Multilingual RLHF Fingerprints",
   "version": "1.0.0",
   "released": "2026-12-05",
   "license": "MIT",
@@ -23,9 +23,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 28.4,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "examine / study / look into",
-      "notes": "Sharpest post-2023 RLHF verb inflation marker in English prose."
+      "notes": "Sharpest post-2023 RLHF verb inflation marker in English prose.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-002",
@@ -34,9 +34,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 31.2,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "examine / explore",
-      "notes": "Phrasal variant overrepresented across instruction-tuned models."
+      "notes": "Phrasal variant overrepresented across instruction-tuned models.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-003",
@@ -45,9 +45,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 19.6,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "mix / network / collection",
-      "notes": "Figurative cliche ('rich tapestry of') rare in technical human writing."
+      "notes": "Figurative cliche ('rich tapestry of') rare in technical human writing.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-004",
@@ -56,9 +56,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 14.8,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "proof of / shows",
-      "notes": "Performative evaluative cliché in AI conclusions."
+      "notes": "Performative evaluative cliché in AI conclusions.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-005",
@@ -67,9 +67,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 16.5,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "shows / highlights",
-      "notes": "Overused analytical verb in generated summaries."
+      "notes": "Overused analytical verb in generated summaries.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-006",
@@ -78,9 +78,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 11.4,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(start sentence directly)",
-      "notes": "Mechanical sentence-initial additive connector."
+      "notes": "Mechanical sentence-initial additive connector.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-007",
@@ -89,9 +89,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 10.8,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(start sentence directly)",
-      "notes": "Stacked formal connector signaling synthetic paragraphing."
+      "notes": "Stacked formal connector signaling synthetic paragraphing.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-008",
@@ -100,9 +100,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 18.9,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(state the fact directly)",
-      "notes": "Throat-clearing meta-discourse prefix."
+      "notes": "Throat-clearing meta-discourse prefix.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-009",
@@ -111,9 +111,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 17.4,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(state the fact directly)",
-      "notes": "Contracted meta-discourse filler."
+      "notes": "Contracted meta-discourse filler.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-010",
@@ -122,9 +122,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 16.2,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(state the fact directly)",
-      "notes": "Instructional hedge learned from safety/helpfulness tuning."
+      "notes": "Instructional hedge learned from safety/helpfulness tuning.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-011",
@@ -133,9 +133,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 12.1,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(end on concrete claim)",
-      "notes": " Essayistic summary signpost."
+      "notes": " Essayistic summary signpost.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-012",
@@ -144,9 +144,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 9.8,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(omit summary header)",
-      "notes": "Redundant recap trigger at draft tail."
+      "notes": "Redundant recap trigger at draft tail.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-013",
@@ -155,9 +155,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 24.7,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(cut opening truism)",
-      "notes": "Classic zero-information synthetic intro."
+      "notes": "Classic zero-information synthetic intro.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-014",
@@ -166,9 +166,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 22.3,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(name the exact year or system)",
-      "notes": "Generic scene-setting cliché."
+      "notes": "Generic scene-setting cliché.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-015",
@@ -177,9 +177,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 21.0,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "changing market / field",
-      "notes": "Abstract noun-phrase padding."
+      "notes": "Abstract noun-phrase padding.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-016",
@@ -188,9 +188,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 17.8,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "handle / solve",
-      "notes": "Vague consultant metaphor."
+      "notes": "Vague consultant metaphor.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-017",
@@ -199,9 +199,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 9.4,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "use",
-      "notes": "Verb inflation where plain 'use' is cleaner."
+      "notes": "Verb inflation where plain 'use' is cleaner.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-018",
@@ -210,9 +210,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 8.7,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "use",
-      "notes": "Latinate bloat replacing 'use'."
+      "notes": "Latinate bloat replacing 'use'.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-019",
@@ -221,9 +221,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 13.9,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "smooth / direct / zero-config",
-      "notes": "Unverified promotional adjective."
+      "notes": "Unverified promotional adjective.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-020",
@@ -232,9 +232,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 14.4,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(describe actual mechanism)",
-      "notes": "Adverbial promotional padding."
+      "notes": "Adverbial promotional padding.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-021",
@@ -243,9 +243,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 11.6,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "reliable / fault-tolerant",
-      "notes": "Vague engineering praise word when used without failure metrics."
+      "notes": "Vague engineering praise word when used without failure metrics.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-022",
@@ -254,9 +254,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 15.2,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "modern / recent",
-      "notes": "Hype adjective flagged in technical prose."
+      "notes": "Hype adjective flagged in technical prose.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-023",
@@ -265,9 +265,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 18.1,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(cite measured delta)",
-      "notes": "Hyperbolic marketing noun."
+      "notes": "Hyperbolic marketing noun.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-024",
@@ -276,9 +276,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 16.7,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "architectural change",
-      "notes": "Overstated Thomas Kuhn cliché."
+      "notes": "Overstated Thomas Kuhn cliché.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-025",
@@ -287,9 +287,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 15.9,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "complex / varied",
-      "notes": "Synthetic academic adjective."
+      "notes": "Synthetic academic adjective.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-026",
@@ -298,9 +298,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 13.5,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "key / central",
-      "notes": "Inflated importance marker."
+      "notes": "Inflated importance marker.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-027",
@@ -309,9 +309,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 8.9,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "necessary / key",
-      "notes": "Over-weighted urgency adjective."
+      "notes": "Over-weighted urgency adjective.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-028",
@@ -320,9 +320,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 8.4,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "essential",
-      "notes": "Repetitive emphasis adjective."
+      "notes": "Repetitive emphasis adjective.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-029",
@@ -331,9 +331,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 12.8,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "build / encourage",
-      "notes": "Abstract policy verb."
+      "notes": "Abstract policy verb.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-030",
@@ -342,9 +342,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 13.1,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "lead",
-      "notes": "Resume-speak inflation."
+      "notes": "Resume-speak inflation.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-031",
@@ -353,9 +353,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 23.5,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "start / begin",
-      "notes": "Narrative padding in tutorials."
+      "notes": "Narrative padding in tutorials.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-032",
@@ -364,9 +364,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 20.4,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(state specific capability)",
-      "notes": "SaaS landing-page cliché."
+      "notes": "SaaS landing-page cliché.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-033",
@@ -375,9 +375,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 14.2,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "release / enable",
-      "notes": "Dramatic verb inflation."
+      "notes": "Dramatic verb inflation.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-034",
@@ -386,9 +386,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 12.6,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "improve / raise",
-      "notes": "Lifestyle/SaaS copy tell."
+      "notes": "Lifestyle/SaaS copy tell.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-035",
@@ -397,9 +397,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 10.3,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "simplify / speed up",
-      "notes": "Generic process verb."
+      "notes": "Generic process verb.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-036",
@@ -408,9 +408,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 19.8,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "use",
-      "notes": "Four-word bloat for 'use'."
+      "notes": "Four-word bloat for 'use'.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-037",
@@ -419,9 +419,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 13.7,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "leading",
-      "notes": "Positional cliché."
+      "notes": "Positional cliché.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-038",
@@ -430,9 +430,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 18.6,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "example of",
-      "notes": "Melodramatic metaphor."
+      "notes": "Melodramatic metaphor.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-039",
@@ -441,9 +441,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 14.9,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "field of / in",
-      "notes": "Fantasy-tinged domain noun."
+      "notes": "Fantasy-tinged domain noun.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-040",
@@ -452,9 +452,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 12.2,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "detailed",
-      "notes": "Overused descriptive filler."
+      "notes": "Overused descriptive filler.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-041",
@@ -463,9 +463,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 13.4,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "careful / exact",
-      "notes": "Synthetic praise adjective."
+      "notes": "Synthetic praise adjective.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-042",
@@ -474,9 +474,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 15.0,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(state concrete strength)",
-      "notes": "RLHF sycophantic evaluation word."
+      "notes": "RLHF sycophantic evaluation word.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-043",
@@ -485,9 +485,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 9.6,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(state fact directly)",
-      "notes": "Sentence-initial emphasis tic."
+      "notes": "Sentence-initial emphasis tic.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-044",
@@ -496,9 +496,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 9.1,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(let the fact be interesting)",
-      "notes": "Self-congratulatory transition."
+      "notes": "Self-congratulatory transition.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-045",
@@ -507,9 +507,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 8.8,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(state the point)",
-      "notes": "Editorializing adverb."
+      "notes": "Editorializing adverb.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-046",
@@ -518,9 +518,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 9.5,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(cut or use 'in the end')",
-      "notes": "Closing paragraph tic."
+      "notes": "Closing paragraph tic.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-047",
@@ -529,9 +529,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 8.2,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "mostly",
-      "notes": "Idiom padding."
+      "notes": "Idiom padding.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-048",
@@ -540,9 +540,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 16.1,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "many",
-      "notes": "Inflated quantifier."
+      "notes": "Inflated quantifier.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-049",
@@ -551,9 +551,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 17.3,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "many / too many",
-      "notes": "Misused medical excess noun."
+      "notes": "Misused medical excess noun.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-050",
@@ -562,9 +562,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 12.9,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "clear difference",
-      "notes": "Stock collocation."
+      "notes": "Stock collocation.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-051",
@@ -573,9 +573,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 13.8,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "trade-off",
-      "notes": "Essayistic fence-sitting phrase."
+      "notes": "Essayistic fence-sitting phrase.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-052",
@@ -584,9 +584,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 15.4,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "has clear trade-offs",
-      "notes": "Both-sidesism cliché."
+      "notes": "Both-sidesism cliché.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-053",
@@ -595,9 +595,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 22.8,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "(state Y directly)",
-      "notes": "Signature rhetorical contrast template of modern LLMs."
+      "notes": "Signature rhetorical contrast template of modern LLMs.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-054",
@@ -606,9 +606,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 19.1,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "(state Y directly)",
-      "notes": "Contrastive negation tic."
+      "notes": "Contrastive negation tic.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-055",
@@ -617,9 +617,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 18.4,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(address actual reader)",
-      "notes": "Inclusive copywriting filler."
+      "notes": "Inclusive copywriting filler.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-056",
@@ -628,9 +628,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 20.9,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "(list concrete scope)",
-      "notes": "Synthetic range cliché."
+      "notes": "Synthetic range cliché.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-057",
@@ -639,9 +639,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 26.0,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(remove assistant sign-off)",
-      "notes": "Leaked chatbot closing."
+      "notes": "Leaked chatbot closing.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-058",
@@ -650,9 +650,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 16.8,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(begin analysis directly)",
-      "notes": " Pedagogical chatbot transition."
+      "notes": " Pedagogical chatbot transition.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-059",
@@ -661,9 +661,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 18.2,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(begin section directly)",
-      "notes": "Blog-bot intro tic."
+      "notes": "Blog-bot intro tic.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-060",
@@ -672,9 +672,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 14.5,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(end on concrete question)",
-      "notes": "Vague reflective sign-off."
+      "notes": "Vague reflective sign-off.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-061",
@@ -683,9 +683,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 16.3,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(state measurable indicator)",
-      "notes": "Non-committal ending cliché."
+      "notes": "Non-committal ending cliché.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-062",
@@ -694,9 +694,9 @@
       "category": "punctuation_tell",
       "llm_overuse_multiplier": 11.7,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "use commas or periods",
-      "notes": "LLMs insert parenthetical U+2014 dashes at 5x-12x human rate."
+      "notes": "LLMs insert parenthetical U+2014 dashes at 5x-12x human rate.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-063",
@@ -705,9 +705,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 9.9,
       "detector_weight": "medium",
-      "remediation_action": "split_clause",
-      "plain_alternative": "keep one exact adjective",
-      "notes": "Habitual 'fast, scalable, and secure' tricolon cadence."
+      "notes": "Habitual 'fast, scalable, and secure' tricolon cadence.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "en-064",
@@ -716,9 +716,9 @@
       "category": "punctuation_tell",
       "llm_overuse_multiplier": 14.0,
       "detector_weight": "high",
-      "remediation_action": "mark_human_slot",
-      "plain_alternative": "mix 4-word and 32-word sentences",
-      "notes": "Low burstiness coefficient of variation (CV < 0.28)."
+      "notes": "Low burstiness coefficient of variation (CV < 0.28).",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-001",
@@ -727,9 +727,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 18.4,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直接陈述事实)",
-      "notes": "中文大模型最高频过渡起手式。"
+      "notes": "中文大模型最高频过渡起手式。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-002",
@@ -738,9 +738,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 16.2,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直接写重点)",
-      "notes": "指令微调带来的说教式前缀。"
+      "notes": "指令微调带来的说教式前缀。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-003",
@@ -749,9 +749,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 15.8,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直接写结论)",
-      "notes": "冗余强调套话。"
+      "notes": "冗余强调套话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-004",
@@ -760,9 +760,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 17.5,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直接落尾句判断)",
-      "notes": "典型的机器申论总结词。"
+      "notes": "典型的机器申论总结词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-005",
@@ -771,9 +771,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 15.9,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(删去总结帽)",
-      "notes": "段尾同义复述触发词。"
+      "notes": "段尾同义复述触发词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-006",
@@ -782,9 +782,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 13.8,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直写原因)",
-      "notes": "空洞拔高收尾词。"
+      "notes": "空洞拔高收尾词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-007",
@@ -793,9 +793,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 14.1,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(删去，用事实说话)",
-      "notes": "免证自明套话。"
+      "notes": "免证自明套话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-008",
@@ -804,9 +804,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 15.3,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(给出实测数据)",
-      "notes": "虚张声势型副词短语。"
+      "notes": "虚张声势型副词短语。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-009",
@@ -815,9 +815,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 12.7,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(删去)",
-      "notes": "无效修饰过渡。"
+      "notes": "无效修饰过渡。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-010",
@@ -826,9 +826,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 12.4,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(删去)",
-      "notes": "高频确信填充词。"
+      "notes": "高频确信填充词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-011",
@@ -837,9 +837,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 13.9,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直接摆事实)",
-      "notes": "端水式让步起手词。"
+      "notes": "端水式让步起手词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-012",
@@ -848,9 +848,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 11.8,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(明确表态)",
-      "notes": "和稀泥套话。"
+      "notes": "和稀泥套话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-013",
@@ -859,9 +859,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 13.2,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "关键 / 要命",
-      "notes": "书面翻译腔高频词。"
+      "notes": "书面翻译腔高频词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-014",
@@ -870,9 +870,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 16.7,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(说明白错在哪)",
-      "notes": "整句废话垫片。"
+      "notes": "整句废话垫片。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-015",
@@ -881,9 +881,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 17.9,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(写明具体收益)",
-      "notes": "公文腔空话。"
+      "notes": "公文腔空话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-016",
@@ -892,9 +892,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 16.4,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "管大用 / 扛住",
-      "notes": "翻译腔谓语膨胀。"
+      "notes": "翻译腔谓语膨胀。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-017",
@@ -903,9 +903,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 13.5,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(换行直写下一条)",
-      "notes": "生硬递进连接词。"
+      "notes": "生硬递进连接词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-018",
@@ -914,9 +914,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 12.9,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(逗号直连)",
-      "notes": "高频并列过渡词。"
+      "notes": "高频并列过渡词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-019",
@@ -925,9 +925,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 13.1,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(删去推论帽)",
-      "notes": "教科书式推导词。"
+      "notes": "教科书式推导词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-020",
@@ -936,9 +936,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 10.6,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(一次把话说清)",
-      "notes": "同义反复信号。"
+      "notes": "同义反复信号。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-021",
@@ -947,9 +947,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 11.9,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(删去)",
-      "notes": "书面同义重复。"
+      "notes": "书面同义重复。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-022",
@@ -958,9 +958,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 11.5,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(删去)",
-      "notes": "摘要式套话。"
+      "notes": "摘要式套话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-023",
@@ -969,9 +969,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 16.8,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(删去对冲词)",
-      "notes": "典型对冲免责废话。"
+      "notes": "典型对冲免责废话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-024",
@@ -980,9 +980,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 13.4,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(给具体比例)",
-      "notes": "模糊量化对冲词。"
+      "notes": "模糊量化对冲词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-025",
@@ -991,9 +991,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 12.6,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(给具体数字)",
-      "notes": "模糊程度副词。"
+      "notes": "模糊程度副词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-026",
@@ -1002,9 +1002,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 15.1,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直接讲事件)",
-      "notes": "宏大叙事铺垫词。"
+      "notes": "宏大叙事铺垫词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-027",
@@ -1013,9 +1013,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 14.3,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直接点破)",
-      "notes": "伪深刻起手式。"
+      "notes": "伪深刻起手式。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-028",
@@ -1024,9 +1024,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 14.7,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "(自然分段或直接列干货)",
-      "notes": "三段论机器序列号。"
+      "notes": "三段论机器序列号。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-029",
@@ -1035,9 +1035,9 @@
       "category": "pseudo_colloquial",
       "llm_overuse_multiplier": 21.5,
       "detector_weight": "high",
-      "remediation_action": "mark_human_slot",
-      "plain_alternative": "[💬 留给作者原词]",
-      "notes": "大模型试图模仿人类口语时最高频露馅词。"
+      "notes": "大模型试图模仿人类口语时最高频露馅词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-030",
@@ -1046,9 +1046,9 @@
       "category": "pseudo_colloquial",
       "llm_overuse_multiplier": 19.8,
       "detector_weight": "high",
-      "remediation_action": "mark_human_slot",
-      "plain_alternative": "[💬 留给作者原词]",
-      "notes": "机器伪口语高频词。"
+      "notes": "机器伪口语高频词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-031",
@@ -1057,9 +1057,9 @@
       "category": "pseudo_colloquial",
       "llm_overuse_multiplier": 18.2,
       "detector_weight": "high",
-      "remediation_action": "mark_human_slot",
-      "plain_alternative": "[💬 留给作者原词]",
-      "notes": "刻意装接地气的伪口语指纹。"
+      "notes": "刻意装接地气的伪口语指纹。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-032",
@@ -1068,9 +1068,9 @@
       "category": "pseudo_colloquial",
       "llm_overuse_multiplier": 11.4,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(第一句直接下判断)",
-      "notes": "知乎体路标词。"
+      "notes": "知乎体路标词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-033",
@@ -1079,9 +1079,9 @@
       "category": "pseudo_colloquial",
       "llm_overuse_multiplier": 14.6,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直写反差事实)",
-      "notes": "翻译腔叙事路标。"
+      "notes": "翻译腔叙事路标。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-034",
@@ -1090,9 +1090,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 16.9,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "帮 / 给工具",
-      "notes": "互联网大厂空洞黑话。"
+      "notes": "互联网大厂空洞黑话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-035",
@@ -1101,9 +1101,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 17.2,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "切入点 / 工具",
-      "notes": "汇报体黑话。"
+      "notes": "汇报体黑话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-036",
@@ -1112,9 +1112,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 13.6,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "跑通全流程",
-      "notes": "泛滥商业术语。"
+      "notes": "泛滥商业术语。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-037",
@@ -1123,9 +1123,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 14.8,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "真正原因 / 账本",
-      "notes": "伪深度高频词。"
+      "notes": "伪深度高频词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-038",
@@ -1134,9 +1134,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 16.0,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "整体架构",
-      "notes": "宏大黑话。"
+      "notes": "宏大黑话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-039",
@@ -1145,9 +1145,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 22.1,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "想明白",
-      "notes": "知识付费重灾区词。"
+      "notes": "知识付费重灾区词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-040",
@@ -1156,9 +1156,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 14.0,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "省钱省人工",
-      "notes": "套话四字格。"
+      "notes": "套话四字格。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-041",
@@ -1167,9 +1167,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 15.5,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "细节",
-      "notes": "职场黑话。"
+      "notes": "职场黑话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-042",
@@ -1178,9 +1178,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 12.1,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "别人抄不走的地方",
-      "notes": "商业分析套词。"
+      "notes": "商业分析套词。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-043",
@@ -1189,9 +1189,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 18.7,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "(直接写清Y)",
-      "notes": "中文大模型最泛滥的翻案排比句式。"
+      "notes": "中文大模型最泛滥的翻案排比句式。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-044",
@@ -1200,9 +1200,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 19.4,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "(直接写清Y)",
-      "notes": "书面翻案句式指纹。"
+      "notes": "书面翻案句式指纹。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-045",
@@ -1211,9 +1211,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 17.6,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "(直接下判断)",
-      "notes": "翻译腔转折句式。"
+      "notes": "翻译腔转折句式。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-046",
@@ -1222,9 +1222,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 27.3,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(彻底删去)",
-      "notes": "客服型助手尾巴泄漏。"
+      "notes": "客服型助手尾巴泄漏。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-047",
@@ -1233,9 +1233,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 24.9,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(换成真反问句)",
-      "notes": "说教型结尾套话。"
+      "notes": "说教型结尾套话。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "zh-048",
@@ -1244,9 +1244,9 @@
       "category": "punctuation_tell",
       "llm_overuse_multiplier": 15.8,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "一律改用逗号或句号",
-      "notes": "大模型受英文语料迁移影响大量滥用长破折号。"
+      "notes": "大模型受英文语料迁移影响大量滥用长破折号。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-001",
@@ -1255,9 +1255,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 16.4,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直接事実を書く)",
-      "notes": "日本語LLMが頻用する自明強調表現。"
+      "notes": "日本語LLMが頻用する自明強調表現。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-002",
@@ -1266,9 +1266,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 19.2,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(具体的に述べる)",
-      "notes": "英語 'notably / worth noting' の直訳調定型句。"
+      "notes": "英語 'notably / worth noting' の直訳調定型句。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-003",
@@ -1277,9 +1277,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 18.5,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(数値や事実を示す)",
-      "notes": "翻訳調の評価前置き。"
+      "notes": "翻訳調の評価前置き。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-004",
@@ -1288,9 +1288,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 12.3,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(要点を直接書く)",
-      "notes": "段落冒頭の冗長な導入。"
+      "notes": "段落冒頭の冗長な導入。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-005",
@@ -1299,9 +1299,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 15.7,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(事実だけを書く)",
-      "notes": "'Interestingly' 由来のAI接続表現。"
+      "notes": "'Interestingly' 由来のAI接続表現。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-006",
@@ -1310,9 +1310,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 14.1,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(結論で締める)",
-      "notes": "末尾の機械的な要約標識。"
+      "notes": "末尾の機械的な要約標識。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-007",
@@ -1321,9 +1321,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 15.0,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(判断を明記する)",
-      "notes": "両論併記の曖昧な締めくくり。"
+      "notes": "両論併記の曖昧な締めくくり。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-008",
@@ -1332,9 +1332,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 13.6,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(不要な見出し語を削る)",
-      "notes": "'In conclusion' の定型訳。"
+      "notes": "'In conclusion' の定型訳。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-009",
@@ -1343,9 +1343,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 26.8,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(完全削除)",
-      "notes": "チャットボット末尾の定型挨拶漏れ。"
+      "notes": "チャットボット末尾の定型挨拶漏れ。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-010",
@@ -1354,9 +1354,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 21.4,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(本題から始める)",
-      "notes": "'Let us explore' の翻訳調導入。"
+      "notes": "'Let us explore' の翻訳調導入。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-011",
@@ -1365,9 +1365,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 14.9,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(直接解説する)",
-      "notes": "ブログ風AI記事の定番導入。"
+      "notes": "ブログ風AI記事の定番導入。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-012",
@@ -1376,9 +1376,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 20.1,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "(Yを直接言い切る)",
-      "notes": "'not just X, it is Y' 構文の直輸入。"
+      "notes": "'not just X, it is Y' 構文の直輸入。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-013",
@@ -1387,9 +1387,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 17.8,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "変化の速い",
-      "notes": "'rapidly evolving' の決まり文句。"
+      "notes": "'rapidly evolving' の決まり文句。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-014",
@@ -1398,9 +1398,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 16.9,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "複雑な / 多様な",
-      "notes": "'multifaceted' の硬い訳語。"
+      "notes": "'multifaceted' の硬い訳語。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-015",
@@ -1409,9 +1409,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 14.5,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "手間のかからない",
-      "notes": "カタカナ宣伝語彙の過剰使用。"
+      "notes": "カタカナ宣伝語彙の過剰使用。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-016",
@@ -1420,9 +1420,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 12.8,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "壊れにくい / 安定した",
-      "notes": "'robust' の機械的反復。"
+      "notes": "'robust' の機械的反復。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-017",
@@ -1431,9 +1431,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 16.2,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "構造転換",
-      "notes": "大げさなバズワード。"
+      "notes": "大げさなバズワード。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-018",
@@ -1442,9 +1442,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 11.7,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "必要です",
-      "notes": "文末の過剰な断定強調。"
+      "notes": "文末の過剰な断定強調。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-019",
@@ -1453,9 +1453,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 10.4,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(接続詞なしで続ける)",
-      "notes": "段落ごとの機械的添加接続詞。"
+      "notes": "段落ごとの機械的添加接続詞。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-020",
@@ -1464,9 +1464,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 10.9,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(対比を具体化する)",
-      "notes": "機械的なバランス取り接続。"
+      "notes": "機械的なバランス取り接続。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-021",
@@ -1475,9 +1475,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 23.0,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(完全削除)",
-      "notes": "量産型SEO記事の典型末尾。"
+      "notes": "量産型SEO記事の典型末尾。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-022",
@@ -1486,9 +1486,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 14.3,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "〜に使える",
-      "notes": "曖昧な未来予測表現。"
+      "notes": "曖昧な未来予測表現。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-023",
@@ -1497,9 +1497,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 15.6,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "つなぐ",
-      "notes": "比喩の陳腐化。"
+      "notes": "比喩の陳腐化。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-024",
@@ -1508,9 +1508,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 17.1,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "指針 / 基準",
-      "notes": "AIが好む大げさな比喩名詞。"
+      "notes": "AIが好む大げさな比喩名詞。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-025",
@@ -1519,9 +1519,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 16.0,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "組み合わせる",
-      "notes": "'tapestry / weave' 系比喩。"
+      "notes": "'tapestry / weave' 系比喩。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-026",
@@ -1530,9 +1530,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 12.5,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "現場",
-      "notes": "'at the forefront' の定型訳。"
+      "notes": "'at the forefront' の定型訳。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-027",
@@ -1541,9 +1541,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 13.8,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "〜だ / 〜である",
-      "notes": "責任回避型の推量文末連発。"
+      "notes": "責任回避型の推量文末連発。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ja-028",
@@ -1552,9 +1552,9 @@
       "category": "punctuation_tell",
       "llm_overuse_multiplier": 13.2,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "読点や句点に分ける",
-      "notes": "欧文由来のダッシュ挿入癖。"
+      "notes": "欧文由来のダッシュ挿入癖。",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-001",
@@ -1563,9 +1563,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 19.5,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(사실을 바로 서술)",
-      "notes": "'It is worth noting' 번역투 도입부."
+      "notes": "'It is worth noting' 번역투 도입부.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-002",
@@ -1574,9 +1574,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 14.8,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(결론 문장으로 바로 마무리)",
-      "notes": "기계적인 요약 표지."
+      "notes": "기계적인 요약 표지.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-003",
@@ -1585,9 +1585,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 16.1,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(수식 없이 사실 제시)",
-      "notes": "'Interestingly' 직역투 부사."
+      "notes": "'Interestingly' 직역투 부사.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-004",
@@ -1596,9 +1596,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 15.4,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(근거 수치 제시)",
-      "notes": "과장된 확신 표현."
+      "notes": "과장된 확신 표현.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-005",
@@ -1607,9 +1607,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 27.1,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(완전 삭제)",
-      "notes": "챗봇 특유의 마무리 인사 누출."
+      "notes": "챗봇 특유의 마무리 인사 누출.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-006",
@@ -1618,9 +1618,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 15.2,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(바로 본론 시작)",
-      "notes": "안내형 서술 어미 반복."
+      "notes": "안내형 서술 어미 반복.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-007",
@@ -1629,9 +1629,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 13.9,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(핵심 판단만 남김)",
-      "notes": "양비론적 요약 어휘."
+      "notes": "양비론적 요약 어휘.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-008",
@@ -1640,9 +1640,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 12.6,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(핵심 바로 서술)",
-      "notes": "불필요한 서두 완충구."
+      "notes": "불필요한 서두 완충구.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-009",
@@ -1651,9 +1651,9 @@
       "category": "syntactic_flipflop",
       "llm_overuse_multiplier": 21.3,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "(Y를 직접 단정)",
-      "notes": "'not just X, but Y' 구문 번역투."
+      "notes": "'not just X, but Y' 구문 번역투.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-010",
@@ -1662,9 +1662,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 16.8,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "빠르게 바뀌는",
-      "notes": "상투적인 배경 수식어."
+      "notes": "상투적인 배경 수식어.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-011",
@@ -1673,9 +1673,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 17.0,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "구조 변화",
-      "notes": "과장된 전문 용어 남발."
+      "notes": "과장된 전문 용어 남발.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-012",
@@ -1684,9 +1684,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 15.7,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "여러 측면의",
-      "notes": "'multifaceted' 번역투 형용사."
+      "notes": "'multifaceted' 번역투 형용사.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-013",
@@ -1695,9 +1695,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 12.4,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "매끄러운 / 끊김 없는",
-      "notes": "'seamless' 반복 번역어."
+      "notes": "'seamless' 반복 번역어.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-014",
@@ -1706,9 +1706,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 13.1,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "안정적인",
-      "notes": "'robust' 기계적 대응어."
+      "notes": "'robust' 기계적 대응어.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-015",
@@ -1717,9 +1717,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 13.5,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "높이다 / 키우다",
-      "notes": "보고서체 과장 동사."
+      "notes": "보고서체 과장 동사.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-016",
@@ -1728,9 +1728,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 10.7,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(접속사 없이 문장 연결)",
-      "notes": "'Furthermore/Moreover' 번역 접속사."
+      "notes": "'Furthermore/Moreover' 번역 접속사.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-017",
@@ -1739,9 +1739,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 12.9,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(구체적 다음 단계 서술)",
-      "notes": "기계적 확장 연결어."
+      "notes": "기계적 확장 연결어.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-018",
@@ -1750,9 +1750,9 @@
       "category": "lexical_inflation",
       "llm_overuse_multiplier": 11.8,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "필요합니다",
-      "notes": "문장 끝 단정형 과장."
+      "notes": "문장 끝 단정형 과장.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-019",
@@ -1761,9 +1761,9 @@
       "category": "corporate_jargon",
       "llm_overuse_multiplier": 13.3,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "중심 역할",
-      "notes": "'pivotal role' 번역투."
+      "notes": "'pivotal role' 번역투.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-020",
@@ -1772,9 +1772,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 18.2,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(구체적 기능 명시)",
-      "notes": "'unlock potential' 직역 클리셰."
+      "notes": "'unlock potential' 직역 클리셰.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-021",
@@ -1783,9 +1783,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 17.6,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "과정",
-      "notes": "기술 문서에 어색한 'journey' 번역어."
+      "notes": "기술 문서에 어색한 'journey' 번역어.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-022",
@@ -1794,9 +1794,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 14.4,
       "detector_weight": "medium",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "기준점",
-      "notes": "과장된 비유 명사."
+      "notes": "과장된 비유 명사.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-023",
@@ -1805,9 +1805,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 16.5,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "결합된",
-      "notes": "감상적 수식 과잉."
+      "notes": "감상적 수식 과잉.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-024",
@@ -1816,9 +1816,9 @@
       "category": "metaphor_cliche",
       "llm_overuse_multiplier": 18.9,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(실제 변화 기술)",
-      "notes": "홍보성 상투어."
+      "notes": "홍보성 상투어.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-025",
@@ -1827,9 +1827,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 14.2,
       "detector_weight": "medium",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(소제목 없이 결론 제시)",
-      "notes": "에세이형 끝맺음 표지."
+      "notes": "에세이형 끝맺음 표지.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-026",
@@ -1838,9 +1838,9 @@
       "category": "performative_closing",
       "llm_overuse_multiplier": 19.0,
       "detector_weight": "high",
-      "remediation_action": "delete_on_sight",
-      "plain_alternative": "(구체적 질문으로 대체)",
-      "notes": "설교형 마무리 문구."
+      "notes": "설교형 마무리 문구.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-027",
@@ -1849,9 +1849,9 @@
       "category": "hedge_filler",
       "llm_overuse_multiplier": 14.6,
       "detector_weight": "high",
-      "remediation_action": "replace_plain_verb",
-      "plain_alternative": "~입니다 / ~다",
-      "notes": "책임 회피형 우회 종결어미 반복."
+      "notes": "책임 회피형 우회 종결어미 반복.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     },
     {
       "id": "ko-028",
@@ -1860,9 +1860,9 @@
       "category": "punctuation_tell",
       "llm_overuse_multiplier": 14.1,
       "detector_weight": "high",
-      "remediation_action": "split_clause",
-      "plain_alternative": "쉼표나 마침표로 분리",
-      "notes": "영문 학습 데이터에서 전이된 문장부호 습관."
+      "notes": "영문 학습 데이터에서 전이된 문장부호 습관.",
+      "forensic_signal_class": "latinate_or_corporate_lexical_inflation",
+      "human_baseline_contrast": ""
     }
   ]
 }

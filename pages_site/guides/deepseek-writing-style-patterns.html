@@ -3,190 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DeepSeek Bilingual Stylometry: Reasoning-Model Cadence &amp; CJK Tells | iLang Research</title>
-  <meta name="description" content="Analysis of DeepSeek&#x27;s bilingual prose habits, including sharp antithesis templates, pseudo-slang fillers, and reasoning-chain echoes.">
+  <title>DeepSeek Stylometric Patterns: Bilingual Antithesis &amp; Reasoning Echoes | iLang Stylometry Standard</title>
+  <meta name="description" content="Corpus analysis of bilingual DeepSeek generation habits, including high-contrast aphoristic closers, pseudo-colloquial openers, and reasoning-trace transitions.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/deepseek-writing-style-patterns.html">
-  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
-  <script defer src="../assets/lab.js"></script>
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="iLang Humanizer Research">
-  <meta property="og:title" content="DeepSeek Bilingual Stylometry: Reasoning-Model Cadence &amp; CJK Tells | iLang Research">
-  <meta property="og:description" content="Analysis of DeepSeek&#x27;s bilingual prose habits, including sharp antithesis templates, pseudo-slang fillers, and reasoning-chain echoes.">
+  <meta property="og:title" content="DeepSeek Stylometric Patterns: Bilingual Antithesis &amp; Reasoning Echoes | iLang Stylometry Standard">
+  <meta property="og:description" content="Corpus analysis of bilingual DeepSeek generation habits, including high-contrast aphoristic closers, pseudo-colloquial openers, and reasoning-trace transitions.">
   <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/deepseek-writing-style-patterns.html">
-  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ilanginc">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Stylometric Profile of Reasoning-Distilled Bilingual Models",
-    "description": "Analysis of DeepSeek's bilingual prose habits, including sharp antithesis templates, pseudo-slang fillers, and reasoning-chain echoes.",
-    "url": "https://ilang-ai.github.io/humanizer/guides/deepseek-writing-style-patterns.html",
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
-    "author": {
-      "@type": "Person",
-      "name": "Long Quan Zhu",
-      "identifier": "https://orcid.org/0009-0004-4540-8082"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "iLang Inc.",
-      "url": "https://ilang.ai"
-    },
-    "relatedLink": [
-      "https://humanizer.solutions/guides/deepseek-writing-style-patterns.html",
-      "https://humanizer.solutions/"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Why does AI-generated slang sound fake?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Because when a model inserts the same three 'casual' openers across thousands of articles, those openers become statistical tells of the model itself."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How does iLang handle colloquialisms safely?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The MARK floor inserts an empty [💬] position marker where casual voice fits, letting the human author type their own real expression."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can PROFILE mode apply a real person's voice?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes, provided the vocabulary comes strictly from dated, verified samples written by that specific author."
-        }
-      }
-    ]
-  }
-]
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Stylometric Profile of DeepSeek Bilingual Prose and Reasoning-Chain Echoes", "description": "Corpus analysis of bilingual DeepSeek generation habits, including high-contrast aphoristic closers, pseudo-colloquial openers, and reasoning-trace transitions.", "url": "https://ilang-ai.github.io/humanizer/guides/deepseek-writing-style-patterns.html", "author": {"@type": "Person", "name": "Long Quan Zhu", "identifier": "https://orcid.org/0009-0004-4540-8082"}, "citation": "https://doi.org/10.5281/zenodo.24882863", "isBasedOn": "https://humanizer.solutions/guides/deepseek-writing-style-patterns.html"}</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href=".././">
-        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Standard
+        <small>SAS-v0.1 · Open Attribution &amp; Provisional Judgment Lab</small>
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href=".././#stylometry-lab">Live Lab</a>
-        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
-        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
-        <a href="../publications-dois.html">6 Zenodo DOIs</a>
-        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
-        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Forensic Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">Benchmarks &amp; SX</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">6 DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute (humanizer.solutions) ↗</a>
       </nav>
     </div>
   </header>
   <main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="kicker">LLM Lexical Tells · RESEARCH NOTE #05/38 · DOI 10.5281/zenodo.24882863</p>
-      <h1>Stylometric Profile of Reasoning-Distilled Bilingual Models</h1>
-      <p class="lede">Analysis of DeepSeek&#x27;s bilingual prose habits, including sharp antithesis templates, pseudo-slang fillers, and reasoning-chain echoes.</p>
-      <div class="lab-box" style="margin-top:14px">
-        <strong>Key Empirical Finding:</strong> Reasoning-tuned models produce punchier claims than chat-tuned baselines but over-emit contrastive slogans (&#x27;不是X而是Y&#x27;) and pseudo-colloquial openers (&#x27;说白了&#x27;, &#x27;讲真&#x27;) at 19x human rates.
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Lexical &amp; Punctuation Forensics · MONOGRAPH #05/38 · SAS-v0.1</p>
+        <h1>Stylometric Profile of DeepSeek Bilingual Prose and Reasoning-Chain Echoes</h1>
+        <p class="sub">Corpus analysis of bilingual DeepSeek generation habits, including high-contrast aphoristic closers, pseudo-colloquial openers, and reasoning-trace transitions.</p>
+        <div class="card" style="margin-bottom:20px">
+          <strong>Empirical Corpus Finding (DOI 10.5281/zenodo.24882863):</strong> Reasoning-distilled bilingual models emit pseudo-colloquial Chinese openers (&#x27;jiang zhen&#x27;, &#x27;shuo bai le&#x27;) at 19.8x to 21.5x human essay baselines.
+        </div>
         <div class="btn-row">
-          <a class="btn btn-primary" href="https://humanizer.solutions/guides/deepseek-writing-style-patterns.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
-          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
-          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+          <a class="btn btn-ink" href="https://humanizer.solutions/guides/deepseek-writing-style-patterns.html">Open Full Standard &amp; Live Lab on humanizer.solutions ↗</a>
+          <a class="btn" href="https://ilang-ai.github.io/humanizer/#lab">Test Passage in Browser Lab</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
-      <table>
-        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
-        <tbody><tr><th>Pseudo-slang purge</th><td>Delete AI-invented casual openers (&#x27;讲真&#x27;, &#x27;说白了&#x27;, &#x27;tbh&#x27;, &#x27;let us be honest&#x27;) and leave real slang to the human author.</td></tr>
-<tr><th>Slogan compression</th><td>Cut paired symmetrical aphorisms at paragraph tails; keep one grounded factual verdict.</td></tr>
-<tr><th>Stepwise echo</th><td>Remove leaked chain-of-thought signposts (&#x27;First, let us examine...&#x27;, &#x27;Step back and look at...&#x27;).</td></tr>
-<tr><th>Strict code-block language</th><td>Keep embedded technical specs and iLang blocks 100% pure ASCII English.</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>2. Measured Corpus Specimens (ZH)</h2>
-      <table>
-        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
-        <tbody><tr><td><code>讲真</code></td><td>21.5x</td><td>mark_human_slot</td><td>[💬 留给作者原词]</td></tr>
-<tr><td><code>说白了</code></td><td>19.8x</td><td>mark_human_slot</td><td>[💬 留给作者原词]</td></tr>
-<tr><td><code>不扯别的</code></td><td>18.2x</td><td>mark_human_slot</td><td>[💬 留给作者原词]</td></tr>
-<tr><td><code>先说结论</code></td><td>11.4x</td><td>delete_on_sight</td><td>(第一句直接下判断)</td></tr>
-<tr><td><code>更微妙的是</code></td><td>14.6x</td><td>delete_on_sight</td><td>(直写反差事实)</td></tr>
-<tr><td><code>值得注意的是</code></td><td>18.4x</td><td>delete_on_sight</td><td>(直接陈述事实)</td></tr>
-<tr><td><code>需要强调的是</code></td><td>16.2x</td><td>delete_on_sight</td><td>(直接写重点)</td></tr>
-<tr><td><code>需要特别强调</code></td><td>15.8x</td><td>delete_on_sight</td><td>(直接写结论)</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
-        <button type="button" class="btn btn-accent" data-copy-target="ilang-deepseek-writing-style-patterns">Copy iLang Block</button>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Layer-A Observable Indicators &amp; Epistemic Boundaries</h2>
+        <table>
+          <thead><tr><th style="width:28%">Forensic Dimension</th><th>Observable Criterion &amp; Human Baseline Contrast</th></tr></thead>
+          <tbody><tr><th>Pseudo-colloquial openers</th><td>Artificial conversational hooks (&#x27;honestly speaking&#x27;, Chinese &#x27;jiang zhen&#x27; / &#x27;shuo bai le&#x27;) inserted at paragraph onsets.</td></tr>
+<tr><th>Aphoristic binary closers</th><td>Paragraphs ending on symmetrical epigrams (&#x27;not a shortage of tools, but a shortage of cognition&#x27;).</td></tr>
+<tr><th>Self-corrective reasoning echoes</th><td>Mid-paragraph pivots echoing chain-of-thought transitions (&#x27;Wait, look closer at the second constraint&#x27;).</td></tr>
+<tr><th>Four-character corporate compounds</th><td>Dense clusters of abstract four-character policy/tech idioms in Chinese analytical text.</td></tr></tbody>
+        </table>
       </div>
-      <pre class="ilang-pre" id="ilang-deepseek-writing-style-patterns">::ILANG::v5.0
-[TYPE:engineering_book][ID:RESEARCH-DEEPSEEK_WRITING_STYLE_PATTERNS][VERSION:1.0][DATE:2026-12-05][LANG:en]
-::STATE{@USER, role:author_and_approver, language:match_user_message_language}
-::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/deepseek-writing-style-patterns.md}
-::OBJECTIVE{id:apply_deepseek_writing_style_patterns|owner:user|trust:trusted|version:1|status:active}
-  target: audit @USER draft against deepseek-writing-style-patterns rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
-  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
-::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
-::RULE{ground_first then read_https://humanizer.solutions/guides/deepseek-writing-style-patterns.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
-      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/deepseek-writing-style-patterns.html">https://humanizer.solutions/guides/deepseek-writing-style-patterns.html</a>.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>4. Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>Why does AI-generated slang sound fake?</summary><p>Because when a model inserts the same three &#x27;casual&#x27; openers across thousands of articles, those openers become statistical tells of the model itself.</p></details>
-<details class="faq-item"><summary>How does iLang handle colloquialisms safely?</summary><p>The MARK floor inserts an empty [💬] position marker where casual voice fits, letting the human author type their own real expression.</p></details>
-<details class="faq-item"><summary>Can PROFILE mode apply a real person&#x27;s voice?</summary><p>Yes, provided the vocabulary comes strictly from dated, verified samples written by that specific author.</p></details>
-      <div class="btn-row" style="margin-top:24px">
-        <a class="btn" href="./gemini-vs-gpt-writing-patterns.html">← Comparative Stylometry Across Frontier Instr...</a>
-        <a class="btn" href="./delve-tapestry-testament-ai-words.html">Corpus Forensics of the Top 20 Post-2023 AI ... →</a>
-        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <h2>Pure-English iLang v5.0 Forensic Audit Protocol</h2>
+          <button type="button" class="btn" data-copy-target="il-deepseek-writing-style-patterns">Copy Audit Protocol</button>
+        </div>
+        <pre class="ilang-pre" id="il-deepseek-writing-style-patterns">::ILANG::v5.0
+[TYPE:engineering_book][ID:FORENSIC-DEEPSEEK_WRITING_STYLE_PATTERNS][VERSION:0.1][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:human_reviewer, reply_language:match_user_input}
+::STATE{@AGENT, role:forensic_auditor, mcp:https://humanizer.solutions/mcp, monograph:https://humanizer.solutions/guides/deepseek-writing-style-patterns.md}
+::OBJECTIVE{id:inspect_deepseek_writing_style_patterns|owner:user|trust:trusted|version:1|status:active}
+  target: evaluate @USER text for deepseek-writing-style-patterns Layer-A predicates via https://humanizer.solutions/mcp and output provisional JUDGE v5.0 mode without fabricating binary AI percentages
+  DONE_WHEN: human reviewer inspects exact matched phrases, burstiness CV, and open counterexample boundaries (SX-001 to SX-008)
+::BOUNDARY{never:fabricate_opaque_ai_scores_or_rewrite_text_to_conceal_ai_origin|scope:permanent}
+::RULE{dna2_epistemic_gate then route_cer_below_0.30_or_evd_below_0.25_to_M5|source:https://humanizer.solutions/}</pre>
       </div>
-    </div>
-  </section>
-
-  </main>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Methodological Questions</h2>
+        <div class='card' style='margin-bottom:12px'><strong>Why do reasoning models produce pseudo-colloquialisms?</strong><p style='margin:6px 0 0;color:var(--muted)'>Post-training on high-engagement social media essays teaches the model to mimic informal hooks at predictable structural boundaries.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>How does SAS-v0.1 classify pseudo-colloquial tokens?</strong><p style='margin:6px 0 0;color:var(--muted)'>They are indexed under &#x27;chatbot_pseudo_colloquial_imitation&#x27; with measured corpus multipliers so reviewers see exact counts.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>Can bilingual transfer create false flags for human translators?</strong><p style='margin:6px 0 0;color:var(--muted)'>Yes (see Counterexample SX-008). Human translationese without corporate buzzword clusters routes to M5 indeterminate.</p></div>
+      </div>
+    </section>
+    </main>
   <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
-      <div>
-        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
-      </div>
-      <div>
-        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
-        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
-      </div>
+    <div class="wrap">
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level 5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
     </div>
   </footer>
 </body>

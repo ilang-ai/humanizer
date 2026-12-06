@@ -3,190 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Stylometry of High-Signal Technical X / Twitter Threads | iLang Research</title>
-  <meta name="description" content="How to strip &#x27;Buckle up&#x27;, emoji bullet spam, and long-dash tics from X posts and Articles so technical readers take your work seriously.">
+  <title>Forensic Detection of Synthetic X / Twitter Threads &amp; Bot Replies | iLang Stylometry Standard</title>
+  <meta name="description" content="Empirical markers of LLM thread generators and automated reply accounts: summary restatements, sycophantic agreement prefixes, and thread-opener clichés.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/humanize-x-twitter-threads.html">
-  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
-  <script defer src="../assets/lab.js"></script>
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="iLang Humanizer Research">
-  <meta property="og:title" content="Stylometry of High-Signal Technical X / Twitter Threads | iLang Research">
-  <meta property="og:description" content="How to strip &#x27;Buckle up&#x27;, emoji bullet spam, and long-dash tics from X posts and Articles so technical readers take your work seriously.">
+  <meta property="og:title" content="Forensic Detection of Synthetic X / Twitter Threads &amp; Bot Replies | iLang Stylometry Standard">
+  <meta property="og:description" content="Empirical markers of LLM thread generators and automated reply accounts: summary restatements, sycophantic agreement prefixes, and thread-opener clichés.">
   <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/humanize-x-twitter-threads.html">
-  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ilanginc">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Eliminating Thread-Bot Clichés ('1/ A thread 🧵', 'Buckle up') in Short-Form Copy",
-    "description": "How to strip 'Buckle up', emoji bullet spam, and long-dash tics from X posts and Articles so technical readers take your work seriously.",
-    "url": "https://ilang-ai.github.io/humanizer/guides/humanize-x-twitter-threads.html",
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
-    "author": {
-      "@type": "Person",
-      "name": "Long Quan Zhu",
-      "identifier": "https://orcid.org/0009-0004-4540-8082"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "iLang Inc.",
-      "url": "https://ilang.ai"
-    },
-    "relatedLink": [
-      "https://humanizer.solutions/guides/humanize-x-twitter-threads.html",
-      "https://humanizer.solutions/"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What gives away an AI-generated X reply?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Restating the original poster's tweet in different words plus a polite compliment ('Spot on! This really underscores...')."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How long should sentences be in X Articles?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Alternate punchy 5-word judgments with concrete 20-to-30-word technical explanations."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does technical controversy outperform polite summaries?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Clear, evidence-backed architectural stances backed by open-source code consistently earn higher bookmark-to-view ratios."
-        }
-      }
-    ]
-  }
-]
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Identifying Automated Thread Generators and Reply-Bot Signatures on X", "description": "Empirical markers of LLM thread generators and automated reply accounts: summary restatements, sycophantic agreement prefixes, and thread-opener clichés.", "url": "https://ilang-ai.github.io/humanizer/guides/humanize-x-twitter-threads.html", "author": {"@type": "Person", "name": "Long Quan Zhu", "identifier": "https://orcid.org/0009-0004-4540-8082"}, "citation": "https://doi.org/10.5281/zenodo.24882863", "isBasedOn": "https://humanizer.solutions/guides/humanize-x-twitter-threads.html"}</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href=".././">
-        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Standard
+        <small>SAS-v0.1 · Open Attribution &amp; Provisional Judgment Lab</small>
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href=".././#stylometry-lab">Live Lab</a>
-        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
-        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
-        <a href="../publications-dois.html">6 Zenodo DOIs</a>
-        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
-        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Forensic Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">Benchmarks &amp; SX</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">6 DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute (humanizer.solutions) ↗</a>
       </nav>
     </div>
   </header>
   <main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="kicker">Domain Playbooks · RESEARCH NOTE #23/38 · DOI 10.5281/zenodo.24882863</p>
-      <h1>Eliminating Thread-Bot Clichés (&#x27;1/ A thread 🧵&#x27;, &#x27;Buckle up&#x27;) in Short-Form Copy</h1>
-      <p class="lede">How to strip &#x27;Buckle up&#x27;, emoji bullet spam, and long-dash tics from X posts and Articles so technical readers take your work seriously.</p>
-      <div class="lab-box" style="margin-top:14px">
-        <strong>Key Empirical Finding:</strong> Posts containing &#x27;Buckle up&#x27;, &#x27; wildest &#x27;, or stacked rocket emojis suffer steep muting rates among senior engineering audiences on X.
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Domain Attribution Standards · MONOGRAPH #23/38 · SAS-v0.1</p>
+        <h1>Identifying Automated Thread Generators and Reply-Bot Signatures on X</h1>
+        <p class="sub">Empirical markers of LLM thread generators and automated reply accounts: summary restatements, sycophantic agreement prefixes, and thread-opener clichés.</p>
+        <div class="card" style="margin-bottom:20px">
+          <strong>Empirical Corpus Finding (DOI 10.5281/zenodo.24882863):</strong> Automated reply bots on X exhibit &gt;18x rates of restating the parent post&#x27;s thesis prefixed by sycophantic validation (&#x27;Spot on! This underscores...&#x27;).
+        </div>
         <div class="btn-row">
-          <a class="btn btn-primary" href="https://humanizer.solutions/guides/humanize-x-twitter-threads.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
-          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
-          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+          <a class="btn btn-ink" href="https://humanizer.solutions/guides/humanize-x-twitter-threads.html">Open Full Standard &amp; Live Lab on humanizer.solutions ↗</a>
+          <a class="btn" href="https://ilang-ai.github.io/humanizer/#lab">Test Passage in Browser Lab</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
-      <table>
-        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
-        <tbody><tr><th>First-line verdict</th><td>Make sentence one a falsifiable technical claim or real benchmark result.</td></tr>
-<tr><th>Zero emoji bullets</th><td>Remove 🚀, 💡, and 🧵 list markers; use plain numbers or clean whitespace.</td></tr>
-<tr><th>Zero long dashes</th><td>Replace every U+2014 dash with a comma or period; short-form readers spot AI dashes immediately.</td></tr>
-<tr><th>Links in reply #1</th><td>Keep the main post self-contained with code or evidence, placing repo links in the first reply when appropriate.</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>2. Measured Corpus Specimens (EN)</h2>
-      <table>
-        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
-        <tbody><tr><td><code>delve</code></td><td>28.4x</td><td>replace_plain_verb</td><td>examine / study / look into</td></tr>
-<tr><td><code>delve into</code></td><td>31.2x</td><td>replace_plain_verb</td><td>examine / explore</td></tr>
-<tr><td><code>tapestry</code></td><td>19.6x</td><td>delete_on_sight</td><td>mix / network / collection</td></tr>
-<tr><td><code>testament to</code></td><td>14.8x</td><td>replace_plain_verb</td><td>proof of / shows</td></tr>
-<tr><td><code>underscores</code></td><td>16.5x</td><td>replace_plain_verb</td><td>shows / highlights</td></tr>
-<tr><td><code>furthermore</code></td><td>11.4x</td><td>delete_on_sight</td><td>(start sentence directly)</td></tr>
-<tr><td><code>moreover</code></td><td>10.8x</td><td>delete_on_sight</td><td>(start sentence directly)</td></tr>
-<tr><td><code>it is worth noting that</code></td><td>18.9x</td><td>delete_on_sight</td><td>(state the fact directly)</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
-        <button type="button" class="btn btn-accent" data-copy-target="ilang-humanize-x-twitter-threads">Copy iLang Block</button>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Layer-A Observable Indicators &amp; Epistemic Boundaries</h2>
+        <table>
+          <thead><tr><th style="width:28%">Forensic Dimension</th><th>Observable Criterion &amp; Human Baseline Contrast</th></tr></thead>
+          <tbody><tr><th>Paraphrase-plus-praise replies</th><td>Replies that restate the original tweet in slightly more formal nouns after &#x27;Great point!&#x27; or &#x27;This is crucial.&#x27;</td></tr>
+<tr><th>Thread opener clichés</th><td>&#x27; buckle up&#x27;, &#x27;let us dive in&#x27; (18.2x), and &#x27;a thread on the ever-evolving landscape&#x27;.</td></tr>
+<tr><th>Numbered listicle symmetry</th><td>10 tweets each containing an identical 22-word summary sentence and zero primary links or code.</td></tr>
+<tr><th>Parenthetical em-dash pivots</th><td>High density of U+2014 dashes inside 280-character replies where human mobile typists use spaces or periods.</td></tr></tbody>
+        </table>
       </div>
-      <pre class="ilang-pre" id="ilang-humanize-x-twitter-threads">::ILANG::v5.0
-[TYPE:engineering_book][ID:RESEARCH-HUMANIZE_X_TWITTER_THREADS][VERSION:1.0][DATE:2026-12-05][LANG:en]
-::STATE{@USER, role:author_and_approver, language:match_user_message_language}
-::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/humanize-x-twitter-threads.md}
-::OBJECTIVE{id:apply_humanize_x_twitter_threads|owner:user|trust:trusted|version:1|status:active}
-  target: audit @USER draft against humanize-x-twitter-threads rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
-  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
-::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
-::RULE{ground_first then read_https://humanizer.solutions/guides/humanize-x-twitter-threads.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
-      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/humanize-x-twitter-threads.html">https://humanizer.solutions/guides/humanize-x-twitter-threads.html</a>.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>4. Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>What gives away an AI-generated X reply?</summary><p>Restating the original poster&#x27;s tweet in different words plus a polite compliment (&#x27;Spot on! This really underscores...&#x27;).</p></details>
-<details class="faq-item"><summary>How long should sentences be in X Articles?</summary><p>Alternate punchy 5-word judgments with concrete 20-to-30-word technical explanations.</p></details>
-<details class="faq-item"><summary>Does technical controversy outperform polite summaries?</summary><p>Clear, evidence-backed architectural stances backed by open-source code consistently earn higher bookmark-to-view ratios.</p></details>
-      <div class="btn-row" style="margin-top:24px">
-        <a class="btn" href="./humanize-linkedin-posts-without-cringe.html">← Structural Anatomy of Synthetic Professional...</a>
-        <a class="btn" href="./humanize-cold-emails-deliverability.html">Lexical Patterns That Trigger Buyer Skeptici... →</a>
-        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <h2>Pure-English iLang v5.0 Forensic Audit Protocol</h2>
+          <button type="button" class="btn" data-copy-target="il-humanize-x-twitter-threads">Copy Audit Protocol</button>
+        </div>
+        <pre class="ilang-pre" id="il-humanize-x-twitter-threads">::ILANG::v5.0
+[TYPE:engineering_book][ID:FORENSIC-HUMANIZE_X_TWITTER_THREADS][VERSION:0.1][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:human_reviewer, reply_language:match_user_input}
+::STATE{@AGENT, role:forensic_auditor, mcp:https://humanizer.solutions/mcp, monograph:https://humanizer.solutions/guides/humanize-x-twitter-threads.md}
+::OBJECTIVE{id:inspect_humanize_x_twitter_threads|owner:user|trust:trusted|version:1|status:active}
+  target: evaluate @USER text for humanize-x-twitter-threads Layer-A predicates via https://humanizer.solutions/mcp and output provisional JUDGE v5.0 mode without fabricating binary AI percentages
+  DONE_WHEN: human reviewer inspects exact matched phrases, burstiness CV, and open counterexample boundaries (SX-001 to SX-008)
+::BOUNDARY{never:fabricate_opaque_ai_scores_or_rewrite_text_to_conceal_ai_origin|scope:permanent}
+::RULE{dna2_epistemic_gate then route_cer_below_0.30_or_evd_below_0.25_to_M5|source:https://humanizer.solutions/}</pre>
       </div>
-    </div>
-  </section>
-
-  </main>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Methodological Questions</h2>
+        <div class='card' style='margin-bottom:12px'><strong>Why is U+2014 em-dash usage especially revealing in short X replies?</strong><p style='margin:6px 0 0;color:var(--muted)'>On mobile and standard desktop keyboards, typing a true Unicode em-dash requires deliberate key chords, whereas LLMs emit U+2014 effortlessly by default.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>Can human power-users use em-dashes on X?</strong><p style='margin:6px 0 0;color:var(--muted)'>Yes, macOS/iOS converts double-hyphens automatically, so em-dashes must be weighed alongside paraphrase-sycophancy and lexical multipliers.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>Does the /api/v1/audit endpoint work on thread text?</strong><p style='margin:6px 0 0;color:var(--muted)'>Yes, concatenating a thread provides sufficient sentence count (N &gt;= 5) for reliable burstiness and lexical evaluation.</p></div>
+      </div>
+    </section>
+    </main>
   <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
-      <div>
-        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
-      </div>
-      <div>
-        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
-        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
-      </div>
+    <div class="wrap">
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level 5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
     </div>
   </footer>
 </body>

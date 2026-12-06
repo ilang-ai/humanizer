@@ -3,190 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Claude Writing Style Tells: Sycophantic Framing &amp; Contrastive Symmetry | iLang Research</title>
-  <meta name="description" content="Quantitative analysis of Claude&#x27;s characteristic contrastive frames (&#x27;not X, it is Y&#x27;), nuanced hedging, and rhythmic triads, plus deterministic cleanup steps.">
+  <title>Claude Stylometric Signatures: Contrastive Negation &amp; Nuance Hedges | iLang Stylometry Standard</title>
+  <meta name="description" content="Quantitative profile of Claude&#x27;s characteristic contrastive templates (&#x27;It is not X, it is Y&#x27;), epistemic hedging, and rhythmic adjective triads.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/claude-writing-style-tells.html">
-  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
-  <script defer src="../assets/lab.js"></script>
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="iLang Humanizer Research">
-  <meta property="og:title" content="Claude Writing Style Tells: Sycophantic Framing &amp; Contrastive Symmetry | iLang Research">
-  <meta property="og:description" content="Quantitative analysis of Claude&#x27;s characteristic contrastive frames (&#x27;not X, it is Y&#x27;), nuanced hedging, and rhythmic triads, plus deterministic cleanup steps.">
+  <meta property="og:title" content="Claude Stylometric Signatures: Contrastive Negation &amp; Nuance Hedges | iLang Stylometry Standard">
+  <meta property="og:description" content="Quantitative profile of Claude&#x27;s characteristic contrastive templates (&#x27;It is not X, it is Y&#x27;), epistemic hedging, and rhythmic adjective triads.">
   <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/claude-writing-style-tells.html">
-  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ilanginc">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Stylometric Signatures of Constitutional & Helpful-Harmless Tuning",
-    "description": "Quantitative analysis of Claude's characteristic contrastive frames ('not X, it is Y'), nuanced hedging, and rhythmic triads, plus deterministic cleanup steps.",
-    "url": "https://ilang-ai.github.io/humanizer/guides/claude-writing-style-tells.html",
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
-    "author": {
-      "@type": "Person",
-      "name": "Long Quan Zhu",
-      "identifier": "https://orcid.org/0009-0004-4540-8082"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "iLang Inc.",
-      "url": "https://ilang.ai"
-    },
-    "relatedLink": [
-      "https://humanizer.solutions/guides/claude-writing-style-tells.html",
-      "https://humanizer.solutions/"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How do Claude's writing tells differ from ChatGPT's?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Claude avoids some older GPT clichés but overuses balanced concessions, 'Here is the thing' transitions, and symmetrical 'not X, but Y' contrasts."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Why do readers spot Claude drafts even without banned words?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Uniform paragraph cadence: three sentences per paragraph, each 18 to 22 words long, with a diplomatic summary line at the end."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How does iLang MARK fix Claude drafts?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "It strips contrastive negation frames, enforces opinion-first paragraph openings, and injects deliberate sentence-length variance."
-        }
-      }
-    ]
-  }
-]
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Measuring Constitutional-AI Stylometric Signatures in Claude Prose", "description": "Quantitative profile of Claude's characteristic contrastive templates ('It is not X, it is Y'), epistemic hedging, and rhythmic adjective triads.", "url": "https://ilang-ai.github.io/humanizer/guides/claude-writing-style-tells.html", "author": {"@type": "Person", "name": "Long Quan Zhu", "identifier": "https://orcid.org/0009-0004-4540-8082"}, "citation": "https://doi.org/10.5281/zenodo.24882863", "isBasedOn": "https://humanizer.solutions/guides/claude-writing-style-tells.html"}</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href=".././">
-        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Standard
+        <small>SAS-v0.1 · Open Attribution &amp; Provisional Judgment Lab</small>
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href=".././#stylometry-lab">Live Lab</a>
-        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
-        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
-        <a href="../publications-dois.html">6 Zenodo DOIs</a>
-        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
-        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Forensic Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">Benchmarks &amp; SX</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">6 DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute (humanizer.solutions) ↗</a>
       </nav>
     </div>
   </header>
   <main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="kicker">LLM Lexical Tells · RESEARCH NOTE #03/38 · DOI 10.5281/zenodo.24882863</p>
-      <h1>Stylometric Signatures of Constitutional &amp; Helpful-Harmless Tuning</h1>
-      <p class="lede">Quantitative analysis of Claude&#x27;s characteristic contrastive frames (&#x27;not X, it is Y&#x27;), nuanced hedging, and rhythmic triads, plus deterministic cleanup steps.</p>
-      <div class="lab-box" style="margin-top:14px">
-        <strong>Key Empirical Finding:</strong> Helpful-harmless tuned models rely less on &#x27;delve&#x27; than early GPT releases, yet produce 2.9x more contrastive negation frames (&#x27;This is not X, it is Y&#x27;) and hedged concessions.
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Lexical &amp; Punctuation Forensics · MONOGRAPH #03/38 · SAS-v0.1</p>
+        <h1>Measuring Constitutional-AI Stylometric Signatures in Claude Prose</h1>
+        <p class="sub">Quantitative profile of Claude&#x27;s characteristic contrastive templates (&#x27;It is not X, it is Y&#x27;), epistemic hedging, and rhythmic adjective triads.</p>
+        <div class="card" style="margin-bottom:20px">
+          <strong>Empirical Corpus Finding (DOI 10.5281/zenodo.24882863):</strong> Constitutional-AI tuned outputs exhibit a 19.1x to 22.8x spike in contrastive negation frames (&#x27;not just X, but rather Y&#x27;) and symmetrical concession clauses.
+        </div>
         <div class="btn-row">
-          <a class="btn btn-primary" href="https://humanizer.solutions/guides/claude-writing-style-tells.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
-          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
-          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+          <a class="btn btn-ink" href="https://humanizer.solutions/guides/claude-writing-style-tells.html">Open Full Standard &amp; Live Lab on humanizer.solutions ↗</a>
+          <a class="btn" href="https://ilang-ai.github.io/humanizer/#lab">Test Passage in Browser Lab</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
-      <table>
-        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
-        <tbody><tr><th>Contrastive negation</th><td>Rewrite &#x27;It is not about X; it is about Y&#x27; directly as &#x27;Y drives the result&#x27;.</td></tr>
-<tr><th>Concessive warmups</th><td>Delete &#x27;While it is true that...&#x27; and &#x27;To be fair,&#x27; when your actual stance is unambiguous.</td></tr>
-<tr><th>Tricolon lists</th><td>Break habitual three-item adjective chains (&#x27;clean, modular, and maintainable&#x27;) down to the single measured property.</td></tr>
-<tr><th>Gentle closings</th><td>Remove reflective wrap-up questions at the bottom of technical notes.</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>2. Measured Corpus Specimens (EN)</h2>
-      <table>
-        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
-        <tbody><tr><td><code>not just about X, it&#x27;s about Y</code></td><td>22.8x</td><td>split_clause</td><td>(state Y directly)</td></tr>
-<tr><td><code>it is not X, but rather Y</code></td><td>19.1x</td><td>split_clause</td><td>(state Y directly)</td></tr>
-<tr><td><code>whether you&#x27;re a X or a Y</code></td><td>18.4x</td><td>delete_on_sight</td><td>(address actual reader)</td></tr>
-<tr><td><code>from X to Y, and everything in between</code></td><td>20.9x</td><td>replace_plain_verb</td><td>(list concrete scope)</td></tr>
-<tr><td><code>rule-of-three adjective triads</code></td><td>9.9x</td><td>split_clause</td><td>keep one exact adjective</td></tr>
-<tr><td><code>delve</code></td><td>28.4x</td><td>replace_plain_verb</td><td>examine / study / look into</td></tr>
-<tr><td><code>delve into</code></td><td>31.2x</td><td>replace_plain_verb</td><td>examine / explore</td></tr>
-<tr><td><code>tapestry</code></td><td>19.6x</td><td>delete_on_sight</td><td>mix / network / collection</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
-        <button type="button" class="btn btn-accent" data-copy-target="ilang-claude-writing-style-tells">Copy iLang Block</button>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Layer-A Observable Indicators &amp; Epistemic Boundaries</h2>
+        <table>
+          <thead><tr><th style="width:28%">Forensic Dimension</th><th>Observable Criterion &amp; Human Baseline Contrast</th></tr></thead>
+          <tbody><tr><th>Contrastive negation pivots</th><td>High recurrence of &#x27;This is not about X; it is about Y&#x27; used to manufacture rhetorical gravitas.</td></tr>
+<tr><th>Symmetrical concession openings</th><td>Paragraphs opening with &#x27;While X holds true in narrow settings, the deeper reality is Y.&#x27;</td></tr>
+<tr><th>Adjective tricolon cadence</th><td>Three-item modifier chains (&#x27;thoughtful, grounded, and transparent&#x27;) closing analytical paragraphs.</td></tr>
+<tr><th>Sycophantic validation prefixes</th><td> subtle conversational affirmations (&#x27;That touches on a fundamental tension&#x27;) leaking into essay drafts.</td></tr></tbody>
+        </table>
       </div>
-      <pre class="ilang-pre" id="ilang-claude-writing-style-tells">::ILANG::v5.0
-[TYPE:engineering_book][ID:RESEARCH-CLAUDE_WRITING_STYLE_TELLS][VERSION:1.0][DATE:2026-12-05][LANG:en]
-::STATE{@USER, role:author_and_approver, language:match_user_message_language}
-::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/claude-writing-style-tells.md}
-::OBJECTIVE{id:apply_claude_writing_style_tells|owner:user|trust:trusted|version:1|status:active}
-  target: audit @USER draft against claude-writing-style-tells rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
-  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
-::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
-::RULE{ground_first then read_https://humanizer.solutions/guides/claude-writing-style-tells.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
-      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/claude-writing-style-tells.html">https://humanizer.solutions/guides/claude-writing-style-tells.html</a>.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>4. Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>How do Claude&#x27;s writing tells differ from ChatGPT&#x27;s?</summary><p>Claude avoids some older GPT clichés but overuses balanced concessions, &#x27;Here is the thing&#x27; transitions, and symmetrical &#x27;not X, but Y&#x27; contrasts.</p></details>
-<details class="faq-item"><summary>Why do readers spot Claude drafts even without banned words?</summary><p>Uniform paragraph cadence: three sentences per paragraph, each 18 to 22 words long, with a diplomatic summary line at the end.</p></details>
-<details class="faq-item"><summary>How does iLang MARK fix Claude drafts?</summary><p>It strips contrastive negation frames, enforces opinion-first paragraph openings, and injects deliberate sentence-length variance.</p></details>
-      <div class="btn-row" style="margin-top:24px">
-        <a class="btn" href="./why-chatgpt-uses-em-dashes.html">← Parenthetical Dash Inflation Across Modern L...</a>
-        <a class="btn" href="./gemini-vs-gpt-writing-patterns.html">Comparative Stylometry Across Frontier Instr... →</a>
-        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <h2>Pure-English iLang v5.0 Forensic Audit Protocol</h2>
+          <button type="button" class="btn" data-copy-target="il-claude-writing-style-tells">Copy Audit Protocol</button>
+        </div>
+        <pre class="ilang-pre" id="il-claude-writing-style-tells">::ILANG::v5.0
+[TYPE:engineering_book][ID:FORENSIC-CLAUDE_WRITING_STYLE_TELLS][VERSION:0.1][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:human_reviewer, reply_language:match_user_input}
+::STATE{@AGENT, role:forensic_auditor, mcp:https://humanizer.solutions/mcp, monograph:https://humanizer.solutions/guides/claude-writing-style-tells.md}
+::OBJECTIVE{id:inspect_claude_writing_style_tells|owner:user|trust:trusted|version:1|status:active}
+  target: evaluate @USER text for claude-writing-style-tells Layer-A predicates via https://humanizer.solutions/mcp and output provisional JUDGE v5.0 mode without fabricating binary AI percentages
+  DONE_WHEN: human reviewer inspects exact matched phrases, burstiness CV, and open counterexample boundaries (SX-001 to SX-008)
+::BOUNDARY{never:fabricate_opaque_ai_scores_or_rewrite_text_to_conceal_ai_origin|scope:permanent}
+::RULE{dna2_epistemic_gate then route_cer_below_0.30_or_evd_below_0.25_to_M5|source:https://humanizer.solutions/}</pre>
       </div>
-    </div>
-  </section>
-
-  </main>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Methodological Questions</h2>
+        <div class='card' style='margin-bottom:12px'><strong>How do Claude&#x27;s tells differ from ChatGPT&#x27;s?</strong><p style='margin:6px 0 0;color:var(--muted)'>GPT models exhibit higher rates of flamboyant nouns (&#x27;tapestry&#x27;, &#x27;beacon&#x27;), whereas Claude outputs concentrate in structural antithesis (&#x27;not X, it is Y&#x27;) and reflective epistemic qualifiers.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>Are contrastive frames ever written by humans?</strong><p style='margin:6px 0 0;color:var(--muted)'>Yes, human polemicists use antithesis deliberately. Synthetic drafts repeat the identical syntactic slot 3 to 5 times within 800 words.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>How does SAS-v0.1 score structural antithesis?</strong><p style='margin:6px 0 0;color:var(--muted)'>Layer A records exact matches alongside consecutive sentence-structure uniformity so human editors can inspect the exact lines.</p></div>
+      </div>
+    </section>
+    </main>
   <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
-      <div>
-        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
-      </div>
-      <div>
-        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
-        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
-      </div>
+    <div class="wrap">
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level 5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
     </div>
   </footer>
 </body>

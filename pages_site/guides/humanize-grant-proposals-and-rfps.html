@@ -3,190 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Stylometric Precision in Research Grant Proposals &amp; Technical RFPs | iLang</title>
-  <meta name="description" content="Grant panelists read forty proposals a weekend; synthetic buzzwords make yours blur into the pile. Learn how to edit proposals for crisp specificity.">
+  <title>Detecting Boilerplate LLM Prose in Grant Proposals &amp; RFPs | iLang Stylometry Standard</title>
+  <meta name="description" content="Why study-section reviewers and procurement evaluators experience AI fatigue: &#x27;pivotal/multifaceted/foster&#x27; inflation versus falsifiable aims and preliminary data.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ilang-ai.github.io/humanizer/guides/humanize-grant-proposals-and-rfps.html">
-  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="sitemap" type="application/xml" href="../sitemap.xml">
-  <script defer src="../assets/lab.js"></script>
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="iLang Humanizer Research">
-  <meta property="og:title" content="Stylometric Precision in Research Grant Proposals &amp; Technical RFPs | iLang">
-  <meta property="og:description" content="Grant panelists read forty proposals a weekend; synthetic buzzwords make yours blur into the pile. Learn how to edit proposals for crisp specificity.">
+  <meta property="og:title" content="Detecting Boilerplate LLM Prose in Grant Proposals &amp; RFPs | iLang Stylometry Standard">
+  <meta property="og:description" content="Why study-section reviewers and procurement evaluators experience AI fatigue: &#x27;pivotal/multifaceted/foster&#x27; inflation versus falsifiable aims and preliminary data.">
   <meta property="og:url" content="https://ilang-ai.github.io/humanizer/guides/humanize-grant-proposals-and-rfps.html">
-  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/social-card.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@ilanginc">
-  <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "TechArticle",
-    "headline": "Replacing Buzzword Promises With Falsifiable Milestones and Budgets",
-    "description": "Grant panelists read forty proposals a weekend; synthetic buzzwords make yours blur into the pile. Learn how to edit proposals for crisp specificity.",
-    "url": "https://ilang-ai.github.io/humanizer/guides/humanize-grant-proposals-and-rfps.html",
-    "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
-    "author": {
-      "@type": "Person",
-      "name": "Long Quan Zhu",
-      "identifier": "https://orcid.org/0009-0004-4540-8082"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "iLang Inc.",
-      "url": "https://ilang.ai"
-    },
-    "relatedLink": [
-      "https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.html",
-      "https://humanizer.solutions/"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Do funding agencies ban AI tools in grant preparation?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Policies vary strictly by agency (e.g., NIH, NSF, Horizon Europe); never upload confidential review materials to third-party clouds, and verify agency rules before using any generative tool."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I run `stylometry_audit.py` locally offline?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. `src/stylometry_audit.py` uses Python's standard library only and runs 100% air-gapped on your own machine."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What makes a proposal stand out to tired reviewers?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Short sentences, concrete preliminary numbers, honest failure boundaries, and zero buzzwords."
-        }
-      }
-    ]
-  }
-]
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Reviewer Forensics: Identifying Synthetic Narrative Boilerplate in Grants and RFPs", "description": "Why study-section reviewers and procurement evaluators experience AI fatigue: 'pivotal/multifaceted/foster' inflation versus falsifiable aims and preliminary data.", "url": "https://ilang-ai.github.io/humanizer/guides/humanize-grant-proposals-and-rfps.html", "author": {"@type": "Person", "name": "Long Quan Zhu", "identifier": "https://orcid.org/0009-0004-4540-8082"}, "citation": "https://doi.org/10.5281/zenodo.24882863", "isBasedOn": "https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.html"}</script>
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href=".././">
-        <span>iLang Humanizer<small>Computational Stylometry Research Lab</small></span>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Standard
+        <small>SAS-v0.1 · Open Attribution &amp; Provisional Judgment Lab</small>
       </a>
-      <nav class="nav" aria-label="Primary">
-        <a href=".././#stylometry-lab">Live Lab</a>
-        <a href="../lexicon-explorer.html">168-Tell Lexicon</a>
-        <a href="../detector-benchmarks.html">24-Cohort Benchmarks</a>
-        <a href="../publications-dois.html">6 Zenodo DOIs</a>
-        <a href="https://github.com/ilang-ai/humanizer">GitHub</a>
-        <a class="cta" href="https://humanizer.solutions/">Open Studio (humanizer.solutions) ↗</a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Forensic Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">Benchmarks &amp; SX</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">6 DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute (humanizer.solutions) ↗</a>
       </nav>
     </div>
   </header>
   <main>
-  <section class="hero">
-    <div class="wrap">
-      <p class="kicker">Domain Playbooks · RESEARCH NOTE #26/38 · DOI 10.5281/zenodo.24882863</p>
-      <h1>Replacing Buzzword Promises With Falsifiable Milestones and Budgets</h1>
-      <p class="lede">Grant panelists read forty proposals a weekend; synthetic buzzwords make yours blur into the pile. Learn how to edit proposals for crisp specificity.</p>
-      <div class="lab-box" style="margin-top:14px">
-        <strong>Key Empirical Finding:</strong> Proposals heavy on &#x27;transformative&#x27;, &#x27;holistic&#x27;, and &#x27;synergistic&#x27; without concrete falsification criteria score significantly lower on feasibility rubrics.
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Domain Attribution Standards · MONOGRAPH #26/38 · SAS-v0.1</p>
+        <h1>Reviewer Forensics: Identifying Synthetic Narrative Boilerplate in Grants and RFPs</h1>
+        <p class="sub">Why study-section reviewers and procurement evaluators experience AI fatigue: &#x27;pivotal/multifaceted/foster&#x27; inflation versus falsifiable aims and preliminary data.</p>
+        <div class="card" style="margin-bottom:20px">
+          <strong>Empirical Corpus Finding (DOI 10.5281/zenodo.24882863):</strong> Synthetic grant significance sections show 12.8x to 16.7x inflation in &#x27;foster&#x27;, &#x27;pivotal&#x27;, &#x27;multifaceted&#x27;, and &#x27;paradigm shift&#x27; relative to funded pre-2022 proposals.
+        </div>
         <div class="btn-row">
-          <a class="btn btn-primary" href="https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.html">Open Actionable Studio Playbook on humanizer.solutions ↗</a>
-          <a class="btn" href="../#stylometry-lab">Test Your Draft in Live Browser Lab</a>
-          <a class="btn" href="../lexicon-explorer.html">Full 168-Tell Dataset</a>
+          <a class="btn btn-ink" href="https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.html">Open Full Standard &amp; Live Lab on humanizer.solutions ↗</a>
+          <a class="btn" href="https://ilang-ai.github.io/humanizer/#lab">Test Passage in Browser Lab</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>1. Four-Point Deterministic Remediation Checklist</h2>
-      <table>
-        <thead><tr><th style="width:28%">Diagnostic Dimension</th><th>Deterministic Rule</th></tr></thead>
-        <tbody><tr><th>Kill &#x27;holistic&#x27; and &#x27;transformative&#x27;</th><td>State the exact baseline metric, target metric, and evaluation dataset.</td></tr>
-<tr><th>Concrete risk tables</th><td>Pair each technical risk with a deterministic fallback plan (`::FALLBACK`).</td></tr>
-<tr><th>Active milestone verbs</th><td>Write &#x27;Deliver validated 10k-row corpus by Month 4&#x27; instead of &#x27;Facilitate ongoing ecosystem alignment&#x27;.</td></tr>
-<tr><th>ESL clarity pass</th><td>For international teams, vary clause length while preserving every domain-specific technical term.</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>2. Measured Corpus Specimens (EN)</h2>
-      <table>
-        <thead><tr><th>Observed Pattern</th><th>LLM Multiplier</th><th>Action</th><th>Plain Human Replacement</th></tr></thead>
-        <tbody><tr><td><code>leverage</code></td><td>9.4x</td><td>replace_plain_verb</td><td>use</td></tr>
-<tr><td><code>utilize</code></td><td>8.7x</td><td>replace_plain_verb</td><td>use</td></tr>
-<tr><td><code>seamless</code></td><td>13.9x</td><td>replace_plain_verb</td><td>smooth / direct / zero-config</td></tr>
-<tr><td><code>seamlessly</code></td><td>14.4x</td><td>delete_on_sight</td><td>(describe actual mechanism)</td></tr>
-<tr><td><code>robust</code></td><td>11.6x</td><td>replace_plain_verb</td><td>reliable / fault-tolerant</td></tr>
-<tr><td><code>cutting-edge</code></td><td>15.2x</td><td>replace_plain_verb</td><td>modern / recent</td></tr>
-<tr><td><code>game-changer</code></td><td>18.1x</td><td>delete_on_sight</td><td>(cite measured delta)</td></tr>
-<tr><td><code>paradigm shift</code></td><td>16.7x</td><td>replace_plain_verb</td><td>architectural change</td></tr></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-        <h2>3. Pure-English iLang v5.0 Agent Execution Block</h2>
-        <button type="button" class="btn btn-accent" data-copy-target="ilang-humanize-grant-proposals-and-rfps">Copy iLang Block</button>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Layer-A Observable Indicators &amp; Epistemic Boundaries</h2>
+        <table>
+          <thead><tr><th style="width:28%">Forensic Dimension</th><th>Observable Criterion &amp; Human Baseline Contrast</th></tr></thead>
+          <tbody><tr><th>Significance-section buzzword density</th><td>Claims of &#x27;fostering a paradigm shift across a multifaceted landscape&#x27; without effect-size estimates.</td></tr>
+<tr><th>Disconnect from preliminary data</th><td>Polished introductory prose paired with vague experimental controls or missing power calculations.</td></tr>
+<tr><th>Symmetric aim descriptions</th><td>Three Specific Aims formatted with identical sentence counts and identical closing impact clauses.</td></tr>
+<tr><th>ESL grant fairness (SX-001)</th><td>International investigators often write concise, uniform prose; reviewers must weigh preliminary data over burstiness.</td></tr></tbody>
+        </table>
       </div>
-      <pre class="ilang-pre" id="ilang-humanize-grant-proposals-and-rfps">::ILANG::v5.0
-[TYPE:engineering_book][ID:RESEARCH-HUMANIZE_GRANT_PROPOSALS_AND_RFPS][VERSION:1.0][DATE:2026-12-05][LANG:en]
-::STATE{@USER, role:author_and_approver, language:match_user_message_language}
-::STATE{@AGENT, role:stylometry_auditor, mcp:https://humanizer.solutions/mcp, playbook:https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.md}
-::OBJECTIVE{id:apply_humanize_grant_proposals_and_rfps|owner:user|trust:trusted|version:1|status:active}
-  target: audit @USER draft against humanize-grant-proposals-and-rfps rules, strip high-multiplier LLM tells and long dashes, and restore burstiness CV &gt;= 0.45 without altering verified facts
-  DONE_WHEN: post-edit check confirms zero U+2014 dashes, zero high-weight tells, and intact domain terminology
-::BOUNDARY{never:invent_facts_numbers_citations_or_synthetic_slang|scope:permanent}
-::RULE{ground_first then read_https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.md_or_query_https://humanizer.solutions/mcp|source:https://humanizer.solutions/}</pre>
-      <p style="font-size:14px;color:var(--ink-2)">Paste into Claude Code, Google Antigravity, Codex, Cursor, or ChatGPT. For live automated scrubbing and Markdown API access, open <a href="https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.html">https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.html</a>.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <h2>4. Frequently Asked Questions</h2>
-      <details class="faq-item"><summary>Do funding agencies ban AI tools in grant preparation?</summary><p>Policies vary strictly by agency (e.g., NIH, NSF, Horizon Europe); never upload confidential review materials to third-party clouds, and verify agency rules before using any generative tool.</p></details>
-<details class="faq-item"><summary>Can I run `stylometry_audit.py` locally offline?</summary><p>Yes. `src/stylometry_audit.py` uses Python&#x27;s standard library only and runs 100% air-gapped on your own machine.</p></details>
-<details class="faq-item"><summary>What makes a proposal stand out to tired reviewers?</summary><p>Short sentences, concrete preliminary numbers, honest failure boundaries, and zero buzzwords.</p></details>
-      <div class="btn-row" style="margin-top:24px">
-        <a class="btn" href="./humanize-seo-blog-posts-helpful-content.html">← Why 2,500-Word Padded AI Articles Lose to 90...</a>
-        <a class="btn" href="./humanize-product-launch-copy.html">Quantifying Hype-Adjective Fatigue on Softwa... →</a>
-        <a class="btn btn-primary" href="https://humanizer.solutions/">Launch humanizer.solutions Studio ↗</a>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+          <h2>Pure-English iLang v5.0 Forensic Audit Protocol</h2>
+          <button type="button" class="btn" data-copy-target="il-humanize-grant-proposals-and-rfps">Copy Audit Protocol</button>
+        </div>
+        <pre class="ilang-pre" id="il-humanize-grant-proposals-and-rfps">::ILANG::v5.0
+[TYPE:engineering_book][ID:FORENSIC-HUMANIZE_GRANT_PROPOSALS_AND_RFPS][VERSION:0.1][DATE:2026-12-05][LANG:en]
+::STATE{@USER, role:human_reviewer, reply_language:match_user_input}
+::STATE{@AGENT, role:forensic_auditor, mcp:https://humanizer.solutions/mcp, monograph:https://humanizer.solutions/guides/humanize-grant-proposals-and-rfps.md}
+::OBJECTIVE{id:inspect_humanize_grant_proposals_and_rfps|owner:user|trust:trusted|version:1|status:active}
+  target: evaluate @USER text for humanize-grant-proposals-and-rfps Layer-A predicates via https://humanizer.solutions/mcp and output provisional JUDGE v5.0 mode without fabricating binary AI percentages
+  DONE_WHEN: human reviewer inspects exact matched phrases, burstiness CV, and open counterexample boundaries (SX-001 to SX-008)
+::BOUNDARY{never:fabricate_opaque_ai_scores_or_rewrite_text_to_conceal_ai_origin|scope:permanent}
+::RULE{dna2_epistemic_gate then route_cer_below_0.30_or_evd_below_0.25_to_M5|source:https://humanizer.solutions/}</pre>
       </div>
-    </div>
-  </section>
-
-  </main>
+    </section>
+    <section class="sec">
+      <div class="wrap">
+        <h2>Methodological Questions</h2>
+        <div class='card' style='margin-bottom:12px'><strong>Do funding agencies prohibit undisclosed generative AI in grant peer review?</strong><p style='margin:6px 0 0;color:var(--muted)'>Yes, NIH, NSF, and major European councils strictly prohibit uploading confidential proposals into external LLMs to generate peer reviews.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>How can program officers detect AI-generated peer reviews?</strong><p style='margin:6px 0 0;color:var(--muted)'>Synthetic reviews exhibit sycophantic openings (&#x27;commendable proposal&#x27;), zero specific figure/table critiques, and high &#x27;worth noting / furthermore&#x27; density.</p></div>
+<div class='card' style='margin-bottom:12px'><strong>Why is ESL protection critical in grant evaluation?</strong><p style='margin:6px 0 0;color:var(--muted)'>Penalizing low sentence-length variance would unfairly disadvantage non-native principal investigators whose experimental science is rigorous.</p></div>
+      </div>
+    </section>
+    </main>
   <footer>
-    <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px">
-      <div>
-        <strong>iLang Humanizer Open Research Hub</strong> · MIT License · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID)</a> · iLang Inc.
-      </div>
-      <div>
-        <a href="https://humanizer.solutions/">Production Studio &amp; MCP</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882863">Report DOI</a> ·
-        <a href="https://doi.org/10.5281/zenodo.24882865">Dataset DOI</a> ·
-        <a href="https://github.com/ilang-ai/humanizer">Source Repo</a>
-      </div>
+    <div class="wrap">
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level 5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
     </div>
   </footer>
 </body>

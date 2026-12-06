@@ -1,0 +1,78 @@
+{
+  "register": "Open Synthetic Attribution & Provisional Judgment Counterexample Register",
+  "version": "1.0.0",
+  "released": "2026-12-05",
+  "license": "CC-BY-4.0",
+  "ilang_judgment_maturity": {
+    "spec_version": "5.1.3",
+    "status": "trainable_provisional",
+    "t1_round1_exact_agreement": 0.0828,
+    "t1_round2_exact_agreement": 0.1029,
+    "t1_round2_five_class_agreement": 0.4156,
+    "t2_weighted_vs_plain_mae": "0.1027 vs 0.1043 (not yet superior to plain mean)",
+    "upstream_open_counterexamples": [
+      "CX-006",
+      "CX-007",
+      "CX-008",
+      "CX-009"
+    ]
+  },
+  "entries": [
+    {
+      "id": "SX-001",
+      "title": "Pre-2022 Non-Native STEM Abstracts With Uniform 19-Word Cadence",
+      "observed_failure_in_blackbox": "Commercial neural detectors flagged 61.4% of authentic pre-2022 ESL STEM abstracts due to low sentence-length variance (CV = 0.24) and textbook 'Furthermore/Moreover' connectors.",
+      "provisional_ilang_routing": "cer=0.28, evd=0.24 -> f_v5 STEP-2 M5 (INDETERMINATE). Refuses binary AI accusation when high-weight RLHF metaphor/sycophancy markers are absent.",
+      "state": "open_calibration"
+    },
+    {
+      "id": "SX-002",
+      "title": "RFC 2119 & Statutory Legal Clauses With Mandatory Parallelism",
+      "observed_failure_in_blackbox": "Normative specifications repeating 'MUST / SHALL' across parallel clauses trigger structural isomorphism flags despite 100% human authorship.",
+      "provisional_ilang_routing": "cer=0.27 -> M5 (INDETERMINATE). Normative genre constraint masks natural burstiness.",
+      "state": "open_calibration"
+    },
+    {
+      "id": "SX-003",
+      "title": "Human-Authored Prose Lightly Copy-Edited by Grammar Tools",
+      "observed_failure_in_blackbox": "Single-pass grammar smoothing flattens clause entropy enough to push black-box probability scores from 8% to 79% AI without adding synthetic ideas.",
+      "provisional_ilang_routing": "Mixed vector (low lexical inflation, depressed CV) -> M5 / M4 advisory only; aligns with upstream CX-008 ('I do not know' boundary).",
+      "state": "open_calibration"
+    },
+    {
+      "id": "SX-004",
+      "title": "Classical Typography & Pre-2020 Literary Essays Using Em-Dashes",
+      "observed_failure_in_blackbox": "Human essayists trained in New Yorker or Victorian punctuation use parenthetical em-dashes at 6-9 per 1,000 words.",
+      "provisional_ilang_routing": "Punctuation predicate alone cannot cross cer >= 0.30 without co-occurring RLHF lexical or Valence-Assent markers -> M5.",
+      "state": "open_calibration"
+    },
+    {
+      "id": "SX-005",
+      "title": "Short Passages Under 50 Words (Insufficient Statistical Support)",
+      "observed_failure_in_blackbox": "Commercial widgets output confident percentages on two-sentence snippets where CV has high sampling variance.",
+      "provisional_ilang_routing": "sentence_count < 3 forces evd=0.22 -> f_v5 STEP-2 M5 (INDETERMINATE).",
+      "state": "open_calibration"
+    },
+    {
+      "id": "SX-006",
+      "title": "Adversarially Spun AI Text With 24.8% Term Corruption",
+      "observed_failure_in_blackbox": "Synonym spinners evade surface perplexity classifiers while introducing nonsensical domain noun substitutions ('directional data stores' for 'vector databases').",
+      "provisional_ilang_routing": "Lexical multiplier drops, revealing why lexical counts alone are insufficient without semantic collocation anomaly checks (uncalibrated in v0.1).",
+      "state": "unresolved_and_public"
+    },
+    {
+      "id": "SX-007",
+      "title": "Prompt-Constrained Frontier LLM Output Mimicking High Burstiness",
+      "observed_failure_in_blackbox": "Explicitly prompting a frontier model to ban filler words and alternate 4-word and 30-word sentences lowers surface risk scores.",
+      "provisional_ilang_routing": "Demonstrates fundamental limit of surface stylometry; requires Layer-C provenance or Valence-Assent activation inspection.",
+      "state": "unresolved_and_public"
+    },
+    {
+      "id": "SX-008",
+      "title": "Bilingual CJK Translationese by Human Translators",
+      "observed_failure_in_blackbox": "Literal human translations from English into Chinese, Japanese, or Korean reproduce contrastive 'not X but Y' frames and long dashes.",
+      "provisional_ilang_routing": "cer=0.29 -> M5 when translationese syntax appears without chatbot sign-offs or corporate buzzword clusters.",
+      "state": "open_calibration"
+    }
+  ]
+}
