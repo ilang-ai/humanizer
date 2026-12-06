@@ -120,10 +120,17 @@ def audit_text(text: str, lexicon: list[dict] | None = None) -> dict:
 
     band = "low_synthetic_risk" if risk_score < 28 else ("moderate_mixed_signal" if risk_score < 58 else "high_synthetic_signature")
 
-    top_terms = ", ".join(h["term"] for h in hits[:6]) if hits else "none"
+    top_terms = (
+        ", ".join(
+            f"{h['id']}:{h['term']}" if h["term"].isascii() else h["id"]
+            for h in hits[:6]
+        )
+        if hits
+        else "none"
+    )
     ilang_prescription = "\n".join([
         "::ILANG::v5.0",
-        "[TYPE:request][ID:STYLOMETRY-REMEDIATION][VERSION:1.0][LANG:en]",
+        "[TYPE:engineering_book][ID:STYLOMETRY-REMEDIATION][VERSION:1.0][DATE:2026-12-05][LANG:en]",
         f"::STATE{{@AUDIT, lang:{lang}, sentences:{n}, burstiness_cv:{burstiness_cv:.3f}, dash_count:{dash_count}, risk_score:{risk_score}}}",
         "::OBJECTIVE{id:restore_authorial_voice|owner:user|trust:trusted|version:1|status:active}",
         f"  target: remove matched synthetic tells ({top_terms}), eliminate all {dash_count} long dashes, and raise sentence burstiness CV from {burstiness_cv:.2f} to >= 0.45 while preserving 100 percent of facts",

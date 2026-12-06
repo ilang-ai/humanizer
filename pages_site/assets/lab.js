@@ -67,10 +67,10 @@ const LEXICON = [{"id": "en-001", "l": "en", "t": "delve", "c": "lexical_inflati
     const runPen = Math.min(14, Math.max(0, maxRun - 2) * 4.5);
     const risk = Math.min(100, Math.round(cvPen + dashPen + lexPen + runPen));
 
-    const topTerms = hits.slice(0, 6).map(h => h.t).join(', ') || 'none';
+    const topTerms = hits.slice(0, 6).map(h => /^[\x20-\x7E]+$/.test(h.t) ? `${h.id}:${h.t}` : h.id).join(', ') || 'none';
     const ilang = [
       '::ILANG::v5.0',
-      '[TYPE:request][ID:STYLOMETRY-LAB-PASS][VERSION:1.0][LANG:en]',
+      '[TYPE:engineering_book][ID:STYLOMETRY-LAB-PASS][VERSION:1.0][DATE:2026-12-05][LANG:en]',
       `::STATE{@AUDIT, lang:${lang}, sentences:${n}, burstiness_cv:${cv.toFixed(3)}, dash_count:${dashes}, risk_score:${risk}}`,
       '::OBJECTIVE{id:restore_authorial_voice|owner:user|trust:trusted|version:1|status:active}',
       `  target: remove matched synthetic tells (${topTerms}), eliminate all ${dashes} long dashes, and raise sentence burstiness CV from ${cv.toFixed(2)} to >= 0.45 while preserving 100 percent of facts`,
