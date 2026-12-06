@@ -6,8 +6,10 @@
 
 Kommerzielle KI-Detektoren erzeugen bis zu 61,4 % Fehlalarme bei nicht-muttersprachlichen Fachartikeln. SAS-v0.1 trennt exakte Layer-A-Prädikate (168 mehrsprachige RLHF-Marker, Satzlängen-CV, U+2014-Dichte) vom vorläufigen 11D-Fuzzy-Urteilsvektor (iLang v5.0 Layer B, M5 unbestimmt bei Grauzonen).
 
-- **Canonical Institute**: https://humanizer.solutions
-- **Empirical Hub**: https://ilang-ai.github.io/humanizer/
+- **Canonical Institute (de)**: https://humanizer.solutions/de/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
+- **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html
+- **38 Full Monographs & Level-5 MCP**: https://humanizer.solutions/guides/ · `https://humanizer.solutions/mcp`
+- **Empirical CLI & Dataset Hub (`44` Pages)**: https://ilang-ai.github.io/humanizer/
 - **CERN Zenodo DOIs**: Report `https://doi.org/10.5281/zenodo.24882863` · Dataset `https://doi.org/10.5281/zenodo.24882865` · Software `https://doi.org/10.5281/zenodo.24882867`
 - **Author**: Long Quan Zhu (`ORCID: 0009-0004-4540-8082`), iLang Inc. (Canada)
 

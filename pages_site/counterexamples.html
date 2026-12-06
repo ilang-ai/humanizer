@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Counterexamples SX-001..008 Dataset | iLang Hub</title>
+  <meta name="description" content="Dataset explorer for open stylometric counterexamples SX-001..008 and upstream SPEC-v5.0 CX-006..009 boundary cases.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="google-site-verification" content="GlRg2GWIXL_yAoJlg4eNFlrPm27gr7J9n25P8S5Gyj4">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/counterexamples.html">
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Open Counterexamples SX-001..008 Dataset | iLang Hub">
+  <meta property="og:description" content="Dataset explorer for open stylometric counterexamples SX-001..008 and upstream SPEC-v5.0 CX-006..009 boundary cases.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/counterexamples.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "SAS-v0.1 Open Counterexample Register", "url": "https://ilang-ai.github.io/humanizer/counterexamples.html"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Hub
+        <small>SAS-v0.1 · Reproducible CLI &amp; Dataset Archive</small>
+      </a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/standards.html">SAS-v0.1</a>
+        <a href="https://ilang-ai.github.io/humanizer/counterexamples.html">SX-001..008</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">24 Cohorts</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main><section class="hero"><div class="wrap"><p class="eyebrow">FALSIFICATION DATASET · open-counterexamples-v1.0.json</p>
+        <h1>Open Counterexample Register (SX-001..008 &amp; CX-006..009)</h1>
+        <p class="sub">Canonical interactive register at <a href="https://humanizer.solutions/counterexamples.html">humanizer.solutions/counterexamples.html ↗</a></p></div></section>
+        <section class="sec"><div class="wrap"><h2>Stylometric Boundary Cases (SX-001 to SX-008)</h2>
+        <table><thead><tr><th>ID</th><th>Boundary Case</th><th>Black-Box Failure</th><th>Provisional f_v5 Routing</th></tr></thead><tbody><tr><td><strong>SX-001</strong></td><td>Pre-2022 Non-Native STEM Abstracts With Uniform 19-Word Cadence</td><td>Commercial neural detectors flagged 61.4% of authentic pre-2022 ESL STEM abstracts due to low sentence-length variance (CV = 0.24) and textbook &#x27;Furthermore/Moreover&#x27; connectors.</td><td>cer=0.28, evd=0.24 -&gt; f_v5 STEP-2 M5 (INDETERMINATE). Refuses binary AI accusation when high-weight RLHF metaphor/sycophancy markers are absent.</td></tr>
+<tr><td><strong>SX-002</strong></td><td>RFC 2119 &amp; Statutory Legal Clauses With Mandatory Parallelism</td><td>Normative specifications repeating &#x27;MUST / SHALL&#x27; across parallel clauses trigger structural isomorphism flags despite 100% human authorship.</td><td>cer=0.27 -&gt; M5 (INDETERMINATE). Normative genre constraint masks natural burstiness.</td></tr>
+<tr><td><strong>SX-003</strong></td><td>Human-Authored Prose Lightly Copy-Edited by Grammar Tools</td><td>Single-pass grammar smoothing flattens clause entropy enough to push black-box probability scores from 8% to 79% AI without adding synthetic ideas.</td><td>Mixed vector (low lexical inflation, depressed CV) -&gt; M5 / M4 advisory only; aligns with upstream CX-008 (&#x27;I do not know&#x27; boundary).</td></tr>
+<tr><td><strong>SX-004</strong></td><td>Classical Typography &amp; Pre-2020 Literary Essays Using Em-Dashes</td><td>Human essayists trained in New Yorker or Victorian punctuation use parenthetical em-dashes at 6-9 per 1,000 words.</td><td>Punctuation predicate alone cannot cross cer &gt;= 0.30 without co-occurring RLHF lexical or Valence-Assent markers -&gt; M5.</td></tr>
+<tr><td><strong>SX-005</strong></td><td>Short Passages Under 50 Words (Insufficient Statistical Support)</td><td>Commercial widgets output confident percentages on two-sentence snippets where CV has high sampling variance.</td><td>sentence_count &lt; 3 forces evd=0.22 -&gt; f_v5 STEP-2 M5 (INDETERMINATE).</td></tr>
+<tr><td><strong>SX-006</strong></td><td>Adversarially Spun AI Text With 24.8% Term Corruption</td><td>Synonym spinners evade surface perplexity classifiers while introducing nonsensical domain noun substitutions (&#x27;directional data stores&#x27; for &#x27;vector databases&#x27;).</td><td>Lexical multiplier drops, revealing why lexical counts alone are insufficient without semantic collocation anomaly checks (uncalibrated in v0.1).</td></tr>
+<tr><td><strong>SX-007</strong></td><td>Prompt-Constrained Frontier LLM Output Mimicking High Burstiness</td><td>Explicitly prompting a frontier model to ban filler words and alternate 4-word and 30-word sentences lowers surface risk scores.</td><td>Demonstrates fundamental limit of surface stylometry; requires Layer-C provenance or Valence-Assent activation inspection.</td></tr>
+<tr><td><strong>SX-008</strong></td><td>Bilingual CJK Translationese by Human Translators</td><td>Literal human translations from English into Chinese, Japanese, or Korean reproduce contrastive &#x27;not X but Y&#x27; frames and long dashes.</td><td>cer=0.29 -&gt; M5 when translationese syntax appears without chatbot sign-offs or corporate buzzword clusters.</td></tr></tbody></table></div></section>
+        <section class="sec"><div class="wrap"><h2>Upstream SPEC-v5.0 5.1.3 Fuzzy Boundary Cases (CX-006 to CX-009)</h2>
+        <table><thead><tr><th>ID</th><th>Boundary Case</th><th>Empirical Calibration Detail</th></tr></thead><tbody><tr><td><strong>CX-006</strong></td><td>High-Evidence Low-Reversibility Boundary Split</td><td>Upstream SPEC-v5.0 5.1.3 boundary case where human annotators split between M3 (deliberate review) and M4 (sandboxed hold) despite identical scalar S.</td></tr>
+<tr><td><strong>CX-007</strong></td><td>Weight-Vector vs Unweighted Mean Tie (T2 MAE)</td><td>Empirical T2 ablation showing hand-assigned f_v5 weights achieve MAE 0.1027 vs 0.1043 for an unweighted mean, proving weights require corpus training rather than dogma.</td></tr>
+<tr><td><strong>CX-008</strong></td><td>Autonomy Cap Interaction Near S = 0.71</td><td>Boundary discontinuity when aut &lt; 0.55 clamps M2 down to M3 across domain-specific editorial governance contexts.</td></tr>
+<tr><td><strong>CX-009</strong></td><td>Cross-Annotator Variance on Grey-Zone Certainty (cer in [0.26, 0.34])</td><td>Small shifts around the 0.30 DNA-2 threshold flip outputs between M5 (INDETERMINATE) and M4/M3, motivating interval-valued calibration in v5.1.</td></tr></tbody></table></div></section></main>
+  <footer>
+    <div class="wrap">
+      <div style="margin-bottom:10px">
+        <strong>Global Standards Editions on humanizer.solutions:</strong>
+        <a href="https://humanizer.solutions/">English</a> ·
+        <a href="https://humanizer.solutions/zh/">简体中文</a> ·
+        <a href="https://humanizer.solutions/ja/">日本語</a> ·
+        <a href="https://humanizer.solutions/ko/">한국어</a> ·
+        <a href="https://humanizer.solutions/es/">Español</a> ·
+        <a href="https://humanizer.solutions/de/">Deutsch</a> ·
+        <a href="https://humanizer.solutions/fr/">Français</a>
+      </div>
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level-5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
+    </div>
+  </footer>
+</body>
+</html>

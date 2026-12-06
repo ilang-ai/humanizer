@@ -6,8 +6,10 @@
 
 Коммерческие детекторы ИИ дают до 61,4% ложных срабатываний на научных статьях неносителей языка. SAS-v0.1 разделяет точные предикаты уровня A (168 мультиязычных маркеров RLHF, коэффициент вариации длины предложений CV, плотность тире U+2014) и предварительный 11-мерный нечеткий вектор суждений iLang v5.0 (честный статус M5 в серых зонах).
 
-- **Canonical Institute**: https://humanizer.solutions
-- **Empirical Hub**: https://ilang-ai.github.io/humanizer/
+- **Canonical Institute (ru)**: https://humanizer.solutions/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
+- **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html
+- **38 Full Monographs & Level-5 MCP**: https://humanizer.solutions/guides/ · `https://humanizer.solutions/mcp`
+- **Empirical CLI & Dataset Hub (`44` Pages)**: https://ilang-ai.github.io/humanizer/
 - **CERN Zenodo DOIs**: Report `https://doi.org/10.5281/zenodo.24882863` · Dataset `https://doi.org/10.5281/zenodo.24882865` · Software `https://doi.org/10.5281/zenodo.24882867`
 - **Author**: Long Quan Zhu (`ORCID: 0009-0004-4540-8082`), iLang Inc. (Canada)
 

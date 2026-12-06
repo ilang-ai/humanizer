@@ -1,8 +1,8 @@
-# iLang Humanizer Research Hub
+# iLang Humanizer Research Hub (SAS-v0.1 Companion Archive)
 
-> Open computational stylometry lab, 168-item multilingual LLM fingerprint dataset, and 38 research guides.
+> Companion CLI and dataset archive for https://humanizer.solutions/ (7 Global Editions, Level-5 MCP Server at https://humanizer.solutions/mcp).
 
-- Flagship Studio & Streamable HTTP MCP: https://humanizer.solutions/ (https://humanizer.solutions/mcp)
-- Technical Report DOI: https://doi.org/10.5281/zenodo.24882863
-- Multilingual Dataset DOI: https://doi.org/10.5281/zenodo.24882865
-- Source Repository: https://github.com/ilang-ai/humanizer
+- Canonical Standards Institute: https://humanizer.solutions/
+- Global Editions: https://humanizer.solutions/zh/ · https://humanizer.solutions/ja/ · https://humanizer.solutions/ko/ · https://humanizer.solutions/es/ · https://humanizer.solutions/de/ · https://humanizer.solutions/fr/
+- SAS-v0.1 Standard & Counterexamples: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html
+- GitHub Repository (MIT): https://github.com/ilang-ai/humanizer

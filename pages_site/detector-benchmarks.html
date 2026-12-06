@@ -3,39 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>24-Cohort Black-Box Detector Audit &amp; Open Counterexamples (SX-001..SX-008) | iLang Stylometry Standard</title>
-  <meta name="description" content="Empirical evaluation across 2,880 passages plus the public Open Counterexample Register for provisional iLang v5.0 stylometric judgment.">
+  <title>24-Cohort AI Detector Benchmarks | iLang Research Hub</title>
+  <meta name="description" content="Empirical evaluation across 2,880 passages documenting 61.4% ESL false positives and provisional iLang v5.0 T1/T2 metrics (DOI 24882863).">
   <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="google-site-verification" content="GlRg2GWIXL_yAoJlg4eNFlrPm27gr7J9n25P8S5Gyj4">
   <link rel="canonical" href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">
   <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
   <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
   <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
   <meta property="og:type" content="article">
-  <meta property="og:title" content="24-Cohort Black-Box Detector Audit &amp; Open Counterexamples (SX-001..SX-008) | iLang Stylometry Standard">
-  <meta property="og:description" content="Empirical evaluation across 2,880 passages plus the public Open Counterexample Register for provisional iLang v5.0 stylometric judgment.">
+  <meta property="og:title" content="24-Cohort AI Detector Benchmarks | iLang Research Hub">
+  <meta property="og:description" content="Empirical evaluation across 2,880 passages documenting 61.4% ESL false positives and provisional iLang v5.0 T1/T2 metrics (DOI 24882863).">
   <meta property="og:url" content="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "24-Cohort Stylometry Detector Benchmarks", "identifier": "https://doi.org/10.5281/zenodo.24882863"}</script>
 </head>
 <body>
   <header class="top">
     <div class="wrap top-inner">
       <a class="brand" href="https://ilang-ai.github.io/humanizer/">
-        iLang Stylometry Standard
-        <small>SAS-v0.1 · Open Attribution &amp; Provisional Judgment Lab</small>
+        iLang Stylometry Hub
+        <small>SAS-v0.1 · Reproducible CLI &amp; Dataset Archive</small>
       </a>
       <nav class="links" aria-label="Main">
-        <a href="https://ilang-ai.github.io/humanizer/#lab">Forensic Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/standards.html">SAS-v0.1</a>
+        <a href="https://ilang-ai.github.io/humanizer/counterexamples.html">SX-001..008</a>
         <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
-        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">Benchmarks &amp; SX</a>
-        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">6 DOIs</a>
-        <a href="https://humanizer.solutions/">Canonical Institute (humanizer.solutions) ↗</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">24 Cohorts</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute ↗</a>
       </nav>
     </div>
   </header>
   <main><section class="hero"><div class="wrap"><p class="eyebrow">BENCHMARK SUITE · DOI 10.5281/zenodo.24882863</p>
-        <h1>24-Cohort Detector Audit &amp; Open Counterexample Register</h1>
-        <p class="sub">Full canonical table and API at <a href="https://humanizer.solutions/benchmarks.html">humanizer.solutions/benchmarks.html ↗</a></p></div></section>
-        <section class="sec"><div class="wrap"><h2>Open Counterexample Register (SX-001 to SX-008 · Provisional Calibration)</h2>
+        <h1>24-Cohort Detector Audit &amp; Open Counterexample Summary</h1>
+        <p class="sub">Canonical benchmarks &amp; API at <a href="https://humanizer.solutions/benchmarks.html">humanizer.solutions/benchmarks.html ↗</a></p></div></section>
+        <section class="sec"><div class="wrap"><h2>Open Counterexample Register (SX-001 to SX-008)</h2>
         <table><thead><tr><th>ID</th><th>Boundary Case</th><th>Black-Box Detector Failure</th><th>Provisional iLang v5.0 Routing</th></tr></thead><tbody><tr><td><strong>SX-001</strong></td><td>Pre-2022 Non-Native STEM Abstracts With Uniform 19-Word Cadence</td><td>Commercial neural detectors flagged 61.4% of authentic pre-2022 ESL STEM abstracts due to low sentence-length variance (CV = 0.24) and textbook &#x27;Furthermore/Moreover&#x27; connectors.</td><td>cer=0.28, evd=0.24 -&gt; f_v5 STEP-2 M5 (INDETERMINATE). Refuses binary AI accusation when high-weight RLHF metaphor/sycophancy markers are absent.</td></tr>
 <tr><td><strong>SX-002</strong></td><td>RFC 2119 &amp; Statutory Legal Clauses With Mandatory Parallelism</td><td>Normative specifications repeating &#x27;MUST / SHALL&#x27; across parallel clauses trigger structural isomorphism flags despite 100% human authorship.</td><td>cer=0.27 -&gt; M5 (INDETERMINATE). Normative genre constraint masks natural burstiness.</td></tr>
 <tr><td><strong>SX-003</strong></td><td>Human-Authored Prose Lightly Copy-Edited by Grammar Tools</td><td>Single-pass grammar smoothing flattens clause entropy enough to push black-box probability scores from 8% to 79% AI without adding synthetic ideas.</td><td>Mixed vector (low lexical inflation, depressed CV) -&gt; M5 / M4 advisory only; aligns with upstream CX-008 (&#x27;I do not know&#x27; boundary).</td></tr>
@@ -71,8 +77,18 @@
 <tr><td>Short-Form X / Social Threads</td><td>deterministic_ilang_mark_profile</td><td>120</td><td>0.668</td><td>0.0</td><td>3.9%</td><td>0.0%</td></tr></tbody></table></div></section></main>
   <footer>
     <div class="wrap">
+      <div style="margin-bottom:10px">
+        <strong>Global Standards Editions on humanizer.solutions:</strong>
+        <a href="https://humanizer.solutions/">English</a> ·
+        <a href="https://humanizer.solutions/zh/">简体中文</a> ·
+        <a href="https://humanizer.solutions/ja/">日本語</a> ·
+        <a href="https://humanizer.solutions/ko/">한국어</a> ·
+        <a href="https://humanizer.solutions/es/">Español</a> ·
+        <a href="https://humanizer.solutions/de/">Deutsch</a> ·
+        <a href="https://humanizer.solutions/fr/">Français</a>
+      </div>
       <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
-      Canonical Standard &amp; Level 5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Canonical Standard &amp; Level-5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
       Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
     </div>
   </footer>

@@ -8,8 +8,10 @@
 
 تتسبب كاشفات الصندوق الأسود التجارية في اتهامات خاطئة تصل إلى 61.4% للباحثين غير الناطقين بالإنجليزية. يفصل معيار SAS-v0.1 بين المؤشرات الإحصائية الدقيقة من الطبقة A (168 مؤشراً متعدد اللغات ومعامل التباين CV وكثافة الشرطات) وبين متجه الحكم الضبابي التجريبي iLang v5.0 من الطبقة B الذي يحيل الحالات الرمادية بصدق إلى M5 (غير محسوم).
 
-- **Canonical Institute**: https://humanizer.solutions
-- **Empirical Hub**: https://ilang-ai.github.io/humanizer/
+- **Canonical Institute (ar)**: https://humanizer.solutions/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
+- **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html
+- **38 Full Monographs & Level-5 MCP**: https://humanizer.solutions/guides/ · `https://humanizer.solutions/mcp`
+- **Empirical CLI & Dataset Hub (`44` Pages)**: https://ilang-ai.github.io/humanizer/
 - **CERN Zenodo DOIs**: Report `https://doi.org/10.5281/zenodo.24882863` · Dataset `https://doi.org/10.5281/zenodo.24882865` · Software `https://doi.org/10.5281/zenodo.24882867`
 - **Author**: Long Quan Zhu (`ORCID: 0009-0004-4540-8082`), iLang Inc. (Canada)
 

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAS-v0.1 CLI &amp; Protocol Specification | iLang Hub</title>
+  <meta name="description" content="Reproducible CLI implementation guide for SAS-v0.1 Layer-A stylometric predicates and Layer-B provisional iLang v5.0 fuzzy judgment.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="google-site-verification" content="GlRg2GWIXL_yAoJlg4eNFlrPm27gr7J9n25P8S5Gyj4">
+  <link rel="canonical" href="https://ilang-ai.github.io/humanizer/standards.html">
+  <link rel="icon" type="image/svg+xml" href="https://ilang-ai.github.io/humanizer/assets/favicon.svg">
+  <link rel="stylesheet" href="https://ilang-ai.github.io/humanizer/assets/style.css">
+  <script defer src="https://ilang-ai.github.io/humanizer/assets/lab.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="SAS-v0.1 CLI &amp; Protocol Specification | iLang Hub">
+  <meta property="og:description" content="Reproducible CLI implementation guide for SAS-v0.1 Layer-A stylometric predicates and Layer-B provisional iLang v5.0 fuzzy judgment.">
+  <meta property="og:url" content="https://ilang-ai.github.io/humanizer/standards.html">
+  <meta property="og:image" content="https://ilang-ai.github.io/humanizer/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ilanginc">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "SAS-v0.1 CLI Specification", "url": "https://ilang-ai.github.io/humanizer/standards.html"}</script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="https://ilang-ai.github.io/humanizer/">
+        iLang Stylometry Hub
+        <small>SAS-v0.1 · Reproducible CLI &amp; Dataset Archive</small>
+      </a>
+      <nav class="links" aria-label="Main">
+        <a href="https://ilang-ai.github.io/humanizer/#lab">Lab</a>
+        <a href="https://ilang-ai.github.io/humanizer/standards.html">SAS-v0.1</a>
+        <a href="https://ilang-ai.github.io/humanizer/counterexamples.html">SX-001..008</a>
+        <a href="https://ilang-ai.github.io/humanizer/lexicon-explorer.html">168 Markers</a>
+        <a href="https://ilang-ai.github.io/humanizer/detector-benchmarks.html">24 Cohorts</a>
+        <a href="https://ilang-ai.github.io/humanizer/publications-dois.html">DOIs</a>
+        <a href="https://humanizer.solutions/">Canonical Institute ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main><section class="hero"><div class="wrap"><p class="eyebrow">PROTOCOL &amp; CLI SPECIFICATION · DOI 10.5281/zenodo.24882867</p>
+        <h1>SAS-v0.1 Reference Implementation &amp; Protocol Modules</h1>
+        <p class="sub">Canonical specification at <a href="https://humanizer.solutions/standards.html">humanizer.solutions/standards.html ↗</a>. Inspect MIT source modules in <code>protocol/synthetic-attribution-standard-v0.1.ilang</code> and <code>src/stylometry_audit.py</code>.</p></div></section>
+        <section class="sec"><div class="wrap"><table><thead><tr><th>Spec ID</th><th>Layer</th><th>Title</th><th>Implementation Scope</th></tr></thead><tbody><tr><td><strong>SAS-01</strong></td><td>Layer A · Normative</td><td>Observable Stylometric Predicates</td><td>Deterministic counts of post-2023 RLHF lexical inflation (8.2x to 31.2x over pre-2022 human baselines), sentence-length burstiness (CV = sigma / mu), uniform cadence runs, and U+2014 dash density.</td></tr>
+<tr><td><strong>SAS-02</strong></td><td>Layer B · Provisional</td><td>iLang v5.0 Fuzzy Judgment Vector</td><td>Maps Layer-A observations onto the trainable 11-dimensional iLang v5.0 manifold (Zadeh 1965) and evaluates f_v5. Whenever cer &lt; 0.30 or evd &lt; 0.25, STEP-2 outputs M5 (INDETERMINATE).</td></tr>
+<tr><td><strong>SAS-03</strong></td><td>Epistemic Audit</td><td>Detector Fairness &amp; ESL Safeguards</td><td>Quantifies why black-box neural classifiers falsely flag 61.4% of authentic non-native English STEM abstracts and establishes institutional prohibitions on single-score sanctions.</td></tr>
+<tr><td><strong>SAS-04</strong></td><td>Level 5 Agent-Native</td><td>Open Verification &amp; MCP Protocol</td><td>Zero-retention public verification via /mcp, /api/v1/audit, WebMCP, Markdown content negotiation, and permanent CERN Zenodo archival DOIs.</td></tr></tbody></table></div></section></main>
+  <footer>
+    <div class="wrap">
+      <div style="margin-bottom:10px">
+        <strong>Global Standards Editions on humanizer.solutions:</strong>
+        <a href="https://humanizer.solutions/">English</a> ·
+        <a href="https://humanizer.solutions/zh/">简体中文</a> ·
+        <a href="https://humanizer.solutions/ja/">日本語</a> ·
+        <a href="https://humanizer.solutions/ko/">한국어</a> ·
+        <a href="https://humanizer.solutions/es/">Español</a> ·
+        <a href="https://humanizer.solutions/de/">Deutsch</a> ·
+        <a href="https://humanizer.solutions/fr/">Français</a>
+      </div>
+      <strong>iLang Humanizer (SAS-v0.1)</strong> · Author: <a href="https://orcid.org/0009-0004-4540-8082">Long Quan Zhu (ORCID 0009-0004-4540-8082)</a> · iLang Inc. (Canada) ·
+      Canonical Standard &amp; Level-5 MCP: <a href="https://humanizer.solutions/">https://humanizer.solutions/</a> ·
+      Source: <a href="https://github.com/ilang-ai/humanizer">ilang-ai/humanizer (MIT)</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -6,8 +6,10 @@
 
 상용 블랙박스 AI 탐지기는 불투명한 확률 점수로 비원어민 학술 초록의 최대 61.4%를 오탐합니다. 본 프로젝트는 텍스트 위장 도구를 제공하지 않으며, 재현 가능한 Layer-A 계량 지표(영·중·일·한 168개 RLHF 어휘 배율, 문장 길이 변동계수 CV, U+2014 대시 밀도)와 회색지대를 정직하게 M5(판단 보류)로 분류하는 잠정 iLang v5.0 11차원 퍼지 판단 벡터(Layer B)를 분리하여 공개합니다.
 
-- **Canonical Institute**: https://humanizer.solutions
-- **Empirical Hub**: https://ilang-ai.github.io/humanizer/
+- **Canonical Institute (ko)**: https://humanizer.solutions/ko/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
+- **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html
+- **38 Full Monographs & Level-5 MCP**: https://humanizer.solutions/guides/ · `https://humanizer.solutions/mcp`
+- **Empirical CLI & Dataset Hub (`44` Pages)**: https://ilang-ai.github.io/humanizer/
 - **CERN Zenodo DOIs**: Report `https://doi.org/10.5281/zenodo.24882863` · Dataset `https://doi.org/10.5281/zenodo.24882865` · Software `https://doi.org/10.5281/zenodo.24882867`
 - **Author**: Long Quan Zhu (`ORCID: 0009-0004-4540-8082`), iLang Inc. (Canada)
 

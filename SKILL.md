@@ -8,10 +8,25 @@ license: MIT
 
 ## Pure White-Hat Scope
 
-This skill helps humans, editors, peer reviewers, and educators transparently inspect whether a passage exhibits synthetic LLM generation markers. It **never** rewrites, disguises, or spins AI text to evade detection.
+This skill helps human editors, peer reviewers, educators, and readers transparently inspect whether a passage exhibits synthetic RLHF generation markers. It **never** rewrites, disguises, or spins AI text to evade detection.
 
-## Endpoints (Zero Authentication Required)
+## Canonical Standards Institute & 7 Global Editions
 
-- **Streamable HTTP MCP**: `POST https://humanizer.solutions/mcp` (`audit_stylometry`, `lookup_fingerprints`, `get_open_counterexamples`, `get_playbook`)
-- **REST Forensic Audit**: `POST https://humanizer.solutions/api/v1/audit`
-- **Open Counterexamples (`SX-001..SX-008`)**: `GET https://humanizer.solutions/api/v1/counterexamples`
+- **English (Canonical)**: `https://humanizer.solutions/`
+- **Simplified Chinese (`zh-Hans`)**: `https://humanizer.solutions/zh/`
+- **Japanese (`ja`)**: `https://humanizer.solutions/ja/`
+- **Korean (`ko`)**: `https://humanizer.solutions/ko/`
+- **Spanish (`es`)**: `https://humanizer.solutions/es/`
+- **German (`de`)**: `https://humanizer.solutions/de/`
+- **French (`fr`)**: `https://humanizer.solutions/fr/`
+- **SAS-v0.1 Normative Standard**: `https://humanizer.solutions/standards.html`
+- **Open Counterexamples (`SX-001..008` & `CX-006..009`)**: `https://humanizer.solutions/counterexamples.html`
+
+## Zero-Auth Endpoints
+
+- **Streamable HTTP MCP (`2025-11-25`)**: `POST https://humanizer.solutions/mcp`
+  - `audit_stylometry`: Compute Layer-A observable predicates and Layer-B provisional `::JUDGE{v5.0}` mode (`M5` indeterminate when `cer < 0.30` or `evd < 0.25`).
+  - `lookup_fingerprints`: Search all 168 multilingual RLHF markers (`EN 64`, `ZH 48`, `JA 28`, `KO 28`).
+  - `get_open_counterexamples`: Retrieve `SX-001..SX-008` and `SPEC-v5.0` `5.1.3` calibration maturity metrics.
+  - `get_monograph`: List or fetch any of the 38 forensic attribution monographs in Markdown.
+- **Public REST API**: `POST https://humanizer.solutions/api/v1/audit`, `GET https://humanizer.solutions/api/v1/lexicon`, `GET https://humanizer.solutions/api/v1/benchmarks`, `GET https://humanizer.solutions/api/v1/counterexamples`

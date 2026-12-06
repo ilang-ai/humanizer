@@ -6,8 +6,10 @@
 
 Detectores comerciais de caixa-preta geram até 61,4% de falsos positivos em textos acadêmicos de não nativos. O SAS-v0.1 separa predicados exatos da Camada A (168 marcadores RLHF, burstiness CV e travessões U+2014) do vetor difuso provisório iLang v5.0 da Camada B (M5 indeterminado em zonas cinzentas).
 
-- **Canonical Institute**: https://humanizer.solutions
-- **Empirical Hub**: https://ilang-ai.github.io/humanizer/
+- **Canonical Institute (pt)**: https://humanizer.solutions/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
+- **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html
+- **38 Full Monographs & Level-5 MCP**: https://humanizer.solutions/guides/ · `https://humanizer.solutions/mcp`
+- **Empirical CLI & Dataset Hub (`44` Pages)**: https://ilang-ai.github.io/humanizer/
 - **CERN Zenodo DOIs**: Report `https://doi.org/10.5281/zenodo.24882863` · Dataset `https://doi.org/10.5281/zenodo.24882865` · Software `https://doi.org/10.5281/zenodo.24882867`
 - **Author**: Long Quan Zhu (`ORCID: 0009-0004-4540-8082`), iLang Inc. (Canada)
 
