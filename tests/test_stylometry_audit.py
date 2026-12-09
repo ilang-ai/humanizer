@@ -35,7 +35,7 @@ class TestCountsAndTheModeOfTheAct(unittest.TestCase):
         for phrase in ("verdict", "ai-written", "% ai", "probab", "signal_index"):
             self.assertNotIn(phrase, flat)
         self.assertEqual(res["lexicon"]["version"], "1.0.0")
-        self.assertEqual(res["canon"]["release"], "5.2.0")
+        self.assertEqual(res["canon"]["release"], "5.2.1")
         vec, mode, _, _ = jv.parse_judge_block(res["provisional_judge"]["judge_block"].splitlines())
         self.assertEqual(mode, jv.f_v5(vec))
         self.assertTrue(res["provisional_judge"]["judge_block"].splitlines()[3].startswith("R:verifier_"))
@@ -196,7 +196,7 @@ class TestTheSubtraction(unittest.TestCase):
         sb = subtraction(rep, ch)
         self.assertEqual(sb["declaration"]["nonzero"], [])
         marks = {i["stated"]: i["mark"] for i in sb["verifier"]["items"]}
-        self.assertEqual(marks["declaration matches the @DECLARATION form of PAPER-CHAIN 1.0: yes"], "verified")
+        self.assertEqual(marks["declaration matches the @DECLARATION form of PAPER-CHAIN 1.1: yes"], "verified")
         self.assertEqual(marks["declaration passes ilang_grammar_validator.py --lint --strict"], "unknown")
         self.assertEqual(marks["judge block matches the JUDGE v5.0 schema: yes"], "verified")
         self.assertEqual(marks["mode consistency: M=M2, f_v5(V)=M2"], "verified")
@@ -241,7 +241,7 @@ class TestTheSubtraction(unittest.TestCase):
         self.assertTrue(sb["declaration"]["note"].startswith("chain broken:"))
         self.assertIn("declaration:broken", rep["ilang_audit_record"])
         marks = {i["stated"]: i["mark"] for i in sb["verifier"]["items"]}
-        self.assertEqual(marks["declaration matches the @DECLARATION form of PAPER-CHAIN 1.0: no"], "verified")
+        self.assertEqual(marks["declaration matches the @DECLARATION form of PAPER-CHAIN 1.1: no"], "verified")
         three = verify_chain(CHAIN.rsplit(chr(10), 2)[0] + chr(10), MANIFEST)  # JUDGE block short one line
         rep = audit_text(self.ESL, chain=three)
         sb = subtraction(rep, three)

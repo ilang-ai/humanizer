@@ -114,7 +114,7 @@ const LEXICON = [{"id": "en-001", "l": "en", "t": "delve", "c": "lexical_inflati
         </div>
         <div style="margin-top:16px"><strong>Layer-A Observable Lexical &amp; Syntactic Predicates:</strong><div style="margin-top:8px">${pills}</div></div>
         <div style="margin-top:16px">
-          <strong>Layer-B Provisional iLang v5.0 Fuzzy Vector (SPEC-v5.0 5.2.0 · Trainable · T1=10.29% measured at 5.1.3 · Open SX-001..008):</strong>
+          <strong>Layer-B Provisional iLang v5.0 Fuzzy Vector (SPEC-v5.0 5.2.1 · Trainable · T1=10.29% measured at 5.1.3 · Open SX-001..008):</strong>
           <pre class="ilang-pre">${r.judgeBlock}</pre>
         </div>`;
     };

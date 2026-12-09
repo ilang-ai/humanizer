@@ -41,7 +41,7 @@ Commercial AI detectors (`"87.4% AI"`) hide their weights, fail basic reproducib
 | Layer | Epistemic Status | What Code Computes & Shows to Humans |
 | :--- | :--- | :--- |
 | **Layer A: Exact Stylometric Predicates** | **Deterministic & Reproducible** | Exact counts against **168 multilingual RLHF markers** (`EN 64`, `ZH 48`, `JA 28`, `KO 28`) with pre-2022 vs. post-2023 multipliers (`8.2x` to `31.2x`), sentence-length burstiness (`CV = sigma / mu`), uniform sentence runs, and `U+2014` em-dash density. |
-| **Layer B: Provisional `iLang v5.0` Judgment** | **Unfinalized & Trainable (`SPEC-v5.0` `5.2.0`, f_v5 frozen; maturity measured at `5.1.3`)** | Maps evidence onto Zadeh's continuous fuzzy manifold (`11` dimensions: `int, cap, csq, rel, cer, aut, rev, evd, sov, ine, ext`) and runs `f_v5` (`M1..M8`). Whenever `cer < 0.30` or `evd < 0.25` (such as concise ESL STEM prose `SX-001` or short samples `SX-005`), `DNA-2` forces **`M5 (INDETERMINATE)`**. |
+| **Layer B: Provisional `iLang v5.0` Judgment** | **Unfinalized & Trainable (`SPEC-v5.0` `5.2.1`, f_v5 frozen; maturity measured at `5.1.3`)** | Maps evidence onto Zadeh's continuous fuzzy manifold (`11` dimensions: `int, cap, csq, rel, cer, aut, rev, evd, sov, ine, ext`) and runs `f_v5` (`M1..M8`). Whenever `cer < 0.30` or `evd < 0.25` (such as concise ESL STEM prose `SX-001` or short samples `SX-005`), `DNA-2` forces **`M5 (INDETERMINATE)`**. |
 | **Open Counterexample Register** | **Publicly Falsifiable** | Publishes `SPEC-v5.0`'s current empirical agreement (`T1 round-2 exact mode agreement = 10.29%`, `five-class = 0.4156`, `CX-006..CX-009`) plus 8 stylometric boundary cases (`SX-001..SX-008` in `datasets/open-counterexamples-v1.0.json`). |
 
 ## Quickstart (Zero-Dependency Python 3.10+ Stdlib)

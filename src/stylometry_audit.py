@@ -6,12 +6,12 @@ Implements the two-layer white-hat forensic standard:
     RLHF lexical/syntactic fingerprints (EN/ZH/JA/KO), sentence-length burstiness
     (CV = sigma/mu), uniform sentence runs, and U+2014/U+2013 dash inflation.
   Layer B (Provisional iLang v5.0 Fuzzy Judgment): Maps observable evidence onto
-    the 11-dimensional iLang v5.0 judgment manifold (Zadeh 1965; SPEC-v5.0 5.2.0,
+    the 11-dimensional iLang v5.0 judgment manifold (Zadeh 1965; SPEC-v5.0 5.2.1,
     f_v5 frozen since 5.0.0) and computes the deterministic f_v5 decision mode
     (M1..M8) of the verifier's own act. Grey-zone passages (concise ESL prose, under
     3 sentences) set cer < 0.30 or evd < 0.25 and route to M5 (INDETERMINATE) per
     DNA-2: the report then asks the author for the record.
-  Paper Chain (ilang-spec products/paper-chain 1.0, acceptance item C8): given a
+  Paper Chain (ilang-spec products/paper-chain 1.1, acceptance items C8 and C12): given a
     chain (ai.ilang.chain read from a PDF's XMP, a docx custom XML part, a tex comment
     block or a text file) the verifier reports chain present or absent, intact or
     broken, the declaration verbatim, and whether a shown process record matches.
@@ -33,7 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LEXICON_PATH = ROOT / "datasets" / "multilingual-llm-lexical-fingerprints-v1.0.json"
-CANON = {"spec": "SPEC-v5.0", "release": "5.2.0", "doi": "10.5281/zenodo.25007067", "f_v5": "frozen since 5.0.0", "product": "products/paper-chain 1.0"}
+CANON = {"spec": "SPEC-v5.0", "release": "5.2.1", "doi": "10.5281/zenodo.25009582", "f_v5": "frozen since 5.0.0", "product": "products/paper-chain 1.1"}
 COUNTS_ARE = "evidence only: reproducible counts against the named lexicon; they set no dimension and support no verdict on a person"
 DECL_RE = re.compile(r'^::FACT\{key:authorship\|by:@([A-Za-z0-9_][A-Za-z0-9_.-]*)\|words:"((?:[^"\\]|\\.)*)"\|ai:([^|{}]+)\|record:([0-9a-f]{64}|absent)\|conf:confirmed\}$')
 
@@ -244,7 +244,7 @@ def audit_text(text: str, lexicon: list[dict] | None = None, chain: dict | None 
         "canon": CANON,
         "provisional_judge": {
             "judges": "the act of verifying this text, not its author",
-            "maturity": "trainable_provisional (dataset maturity measured against SPEC-v5.0 5.1.3: T1 exact=0.1029; open CX-006..009, SX-001..008); runs against SPEC-v5.0 5.2.0, f_v5 frozen",
+            "maturity": "trainable_provisional (dataset maturity measured against SPEC-v5.0 5.1.3: T1 exact=0.1029; open CX-006..009, SX-001..008); runs against SPEC-v5.0 5.2.1, f_v5 frozen",
             "vector": vec,
             "mode": mode,
             "action_score_S": action_s,
@@ -292,7 +292,7 @@ def read_chain(path: Path) -> str:
 
 def verify_chain(chain_text: str, manifest: bytes | None = None) -> dict:
     """Chain present or absent, intact or broken, the declaration verbatim, the record checked when shown.
-    Checks the form of PAPER-CHAIN 1.0 @DECLARATION and the JUDGE v5.0 schema with f_v5; the canon's two validators
+    Checks the form of PAPER-CHAIN 1.1 @DECLARATION and the JUDGE v5.0 schema with f_v5; the canon's two validators
     (ilang_grammar_validator.py --lint --strict, ilang_judge_validator.py --check) are the authority."""
     raw = (chain_text or "").lstrip("\ufeff").replace("\r\n", "\n")
     if not raw.strip():
@@ -304,7 +304,7 @@ def verify_chain(chain_text: str, manifest: bytes | None = None) -> dict:
     decl = lines[0] if lines else ""
     m = DECL_RE.match(decl)
     if not m:
-        problems.append("declaration: not the FACT line of PAPER-CHAIN 1.0 @DECLARATION")
+        problems.append("declaration: not the FACT line of PAPER-CHAIN 1.1 @DECLARATION")
     block = lines[1:]
     judge: dict = {"lines": len(block), "schema_ok": False, "mode": None, "computed_mode": None, "mode_consistent": None}
     if len(block) != 4 or block[0] != "::JUDGE{v5.0}":
@@ -363,7 +363,7 @@ def verify_chain(chain_text: str, manifest: bytes | None = None) -> dict:
         "judge": judge,
         "record": record,
         "problems": problems,
-        "checked_by": "the form of PAPER-CHAIN 1.0 @DECLARATION and the JUDGE v5.0 schema with f_v5 (SPEC-v5.0 5.2.0); the canon's two validators are the authority",
+        "checked_by": "the form of PAPER-CHAIN 1.1 @DECLARATION and the JUDGE v5.0 schema with f_v5 (SPEC-v5.0 5.2.1); the canon's two validators are the authority",
         "if_absent_or_broken": "ask the author; an absent or broken chain is no verdict on anyone",
     }
 
@@ -387,7 +387,7 @@ def subtraction(report: dict, chain: dict) -> dict:
     d: list[dict] = []
     present = bool(chain and chain.get("present"))
     if present:
-        v.append({"stated": f"declaration matches the @DECLARATION form of PAPER-CHAIN 1.0: {'yes' if chain.get('declaration') else 'no'}", "mark": "verified", "by": "the regex, for what it checked (code)"})
+        v.append({"stated": f"declaration matches the @DECLARATION form of PAPER-CHAIN 1.1: {'yes' if chain.get('declaration') else 'no'}", "mark": "verified", "by": "the regex, for what it checked (code)"})
         v.append({"stated": "declaration passes ilang_grammar_validator.py --lint --strict", "mark": "unknown", "by": "not run here; that validator is the checker"})
         jj = chain.get("judge") or {}
         v.append({"stated": f"judge block matches the JUDGE v5.0 schema: {'yes' if jj.get('schema_ok') else 'no'}", "mark": "verified", "by": "the schema (code)"})

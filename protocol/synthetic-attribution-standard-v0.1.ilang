@@ -2,7 +2,7 @@
 [TYPE:engineering_book][ID:SAS-ATTRIBUTION-STANDARD-V01][VERSION:0.1][DATE:2026-12-05][LANG:en]
 ::STATE{@STANDARD, name:Open_Synthetic_Text_Attribution_Standard, status:draft_public_standard, license:MIT}
 ::STATE{@LAYER_A, predicates:lexical_inflation_multipliers_168+dash_density_per_1k+burstiness_cv_sigma_over_mu+uniform_sentence_runs}
-::STATE{@LAYER_B, judgment:provisional_ilang_v5_11d_vector, spec_version:5.2.0, maturity:trainable_unfinalized, counterexamples:SX_001_to_SX_008}
+::STATE{@LAYER_B, judgment:provisional_ilang_v5_11d_vector, spec_version:5.2.1, maturity:trainable_unfinalized, counterexamples:SX_001_to_SX_008}
 ::OBJECTIVE{id:transparent_synthetic_text_identification|owner:user|trust:trusted|version:1|status:active}
   target: enable human editors, peer reviewers, educators, and readers to inspect reproducible Layer-A stylometric evidence and Layer-B provisional fuzzy vectors without black-box score fabrication
   DONE_WHEN: every audited passage outputs line-level lexical and syntactic counts plus a schema-valid JUDGE v5.0 block that routes grey-zone inputs to M5 indeterminate
