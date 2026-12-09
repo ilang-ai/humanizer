@@ -4,7 +4,7 @@
 
 **인간 편집자와 심사자가 AI 생성 여부를 투명하게 검증하기 위한 학술 표준**
 
-상용 블랙박스 AI 탐지기는 불투명한 확률 점수로 비원어민 학술 초록의 최대 61.4%를 오탐합니다. 본 프로젝트는 텍스트 위장 도구를 제공하지 않으며, 재현 가능한 Layer-A 계량 지표(영·중·일·한 168개 RLHF 어휘 배율, 문장 길이 변동계수 CV, U+2014 대시 밀도)와 회색지대를 정직하게 M5(판단 보류)로 분류하는 잠정 iLang v5.0 11차원 퍼지 판단 벡터(Layer B)를 분리하여 공개합니다.
+상용 블랙박스 AI 탐지기는 불투명한 확률 점수로 비원어민 연구비 신청서의 26.4%를 오탐합니다. 본 프로젝트는 텍스트 위장 도구를 제공하지 않으며, 재현 가능한 Layer-A 계량 지표(영·중·일·한 168개 RLHF 어휘 배율, 문장 길이 변동계수 CV, U+2014 대시 밀도)와 회색지대를 정직하게 M5(판단 보류)로 분류하는 잠정 iLang v5.0 11차원 퍼지 판단 벡터(Layer B)를 분리하여 공개합니다.
 
 - **Canonical Institute (ko)**: https://humanizer.solutions/ko/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
 - **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html

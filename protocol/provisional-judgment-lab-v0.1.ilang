@@ -1,6 +1,6 @@
 ::ILANG::v5.0
 [TYPE:engineering_book][ID:SAS-PROVISIONAL-JUDGE-LAB-V01][VERSION:0.1][DATE:2026-12-05][LANG:en]
-::STATE{@JUDGE_ENGINE, foundation:Zadeh_1965_fuzzy_sets, spec:SPEC_v5.0_5.1.3, upstream_doi:10.5281/zenodo.21821452}
+::STATE{@JUDGE_ENGINE, foundation:Zadeh_1965_fuzzy_sets, spec:SPEC_v5.0_5.1.8, upstream_doi:10.5281/zenodo.21821452}
 ::STATE{@EMPIRICAL_TRUTH, t1_round2_exact_agreement:0.1029, t1_round2_five_class:0.4156, open_cx:CX_006_CX_007_CX_008_CX_009}
 ::OBJECTIVE{id:calibrate_unfinalized_judgment_on_stylometry|owner:user|trust:trusted|version:1|status:active}
   target: evaluate text attribution through the 11-dimensional vector (int, cap, csq, rel, cer, aut, rev, evd, sov, ine, ext), enforce DNA-2 honesty on ESL and short-sample grey zones (M5), and log failure cases publicly

@@ -6,7 +6,7 @@
 
 **كيف يتحقق المحررون والمراجعون والقراء علمياً مما إذا كان النص مكتوباً بالذكاء الاصطناعي**
 
-تتسبب كاشفات الصندوق الأسود التجارية في اتهامات خاطئة تصل إلى 61.4% للباحثين غير الناطقين بالإنجليزية. يفصل معيار SAS-v0.1 بين المؤشرات الإحصائية الدقيقة من الطبقة A (168 مؤشراً متعدد اللغات ومعامل التباين CV وكثافة الشرطات) وبين متجه الحكم الضبابي التجريبي iLang v5.0 من الطبقة B الذي يحيل الحالات الرمادية بصدق إلى M5 (غير محسوم).
+تتسبب كاشفات الصندوق الأسود التجارية في اتهامات خاطئة 26.4% من طلبات التمويل للباحثين غير الناطقين بالإنجليزية. يفصل معيار SAS-v0.1 بين المؤشرات الإحصائية الدقيقة من الطبقة A (168 مؤشراً متعدد اللغات ومعامل التباين CV وكثافة الشرطات) وبين متجه الحكم الضبابي التجريبي iLang v5.0 من الطبقة B الذي يحيل الحالات الرمادية بصدق إلى M5 (غير محسوم).
 
 - **Canonical Institute (ar)**: https://humanizer.solutions/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
 - **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html

@@ -4,7 +4,7 @@
 
 **人間がテキストのAI生成有無を透明かつ再現可能に検証するための学術標準**
 
-ブラックボックス型AI検出器は根拠不明なパーセンテージを出力し、非英語母語研究者の論文の最大61.4%を誤判定します。本リポジトリは偽装・言い換えツールを一切提供せず、再現可能なLayer-A計量指標（英中日韓168種のRLHF語彙倍率、文長変動係数CV、U+2014ダッシュ率）と、未確定領域を正直にM5（判定保留）へルーティングする暫定iLang v5.0ファジィ判断ベクトル（Layer B）を厳格に分離します。
+ブラックボックス型AI検出器は根拠不明なパーセンテージを出力し、非英語母語研究者の助成金申請書の26.4%を誤判定します。本リポジトリは偽装・言い換えツールを一切提供せず、再現可能なLayer-A計量指標（英中日韓168種のRLHF語彙倍率、文長変動係数CV、U+2014ダッシュ率）と、未確定領域を正直にM5（判定保留）へルーティングする暫定iLang v5.0ファジィ判断ベクトル（Layer B）を厳格に分離します。
 
 - **Canonical Institute (ja)**: https://humanizer.solutions/ja/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
 - **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html

@@ -4,7 +4,7 @@
 
 **人类审稿人、编辑、教师与读者如何科学判断一段文字是不是 AI 写的？**
 
-市面上的黑盒 AI 检测器用不透明的百分比（如 87% AI）糊弄人类，把高达 61.4% 的非母语学者严谨论文误判为机器生成；而所谓去 AI 味洗稿工具又会篡改 24.8% 的专业术语与事实。本项目坚持 100% 纯白帽开放科学立场：绝不提供伪造或洗稿工具，也不伪造二元确信度，而是将「代码可 100% 复现的 Layer-A 硬指标计数（英中日韩 168 条高频指纹、句长变异系数 CV、长破折号畸变率）」与「公开标明尚未定型的 Layer-B iLang v5.0 11 维模糊判断向量（遇灰区按 DNA-2 强制输出 M5 证据不足/未定态，并公开全部未解反例 SX-001..SX-008）」彻底分离。
+市面上的黑盒 AI 检测器用不透明的百分比（如 87% AI）糊弄人类，把 26.4% 的非母语学者基金申请书误判为机器生成；而所谓去 AI 味洗稿工具又会篡改 24.8% 的专业术语与事实。本项目坚持 100% 纯白帽开放科学立场：绝不提供伪造或洗稿工具，也不伪造二元确信度，而是将「代码可 100% 复现的 Layer-A 硬指标计数（英中日韩 168 条高频指纹、句长变异系数 CV、长破折号畸变率）」与「公开标明尚未定型的 Layer-B iLang v5.0 11 维模糊判断向量（遇灰区按 DNA-2 强制输出 M5 证据不足/未定态，并公开全部未解反例 SX-001..SX-008）」彻底分离。
 
 - **Canonical Institute (zh-CN)**: https://humanizer.solutions/zh/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
 - **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html

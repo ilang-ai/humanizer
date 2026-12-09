@@ -4,7 +4,7 @@
 
 **Cómo los editores, revisores y lectores verifican si un texto fue escrito por IA sin cajas negras**
 
-Los detectores comerciales opacos acusan falsamente hasta al 61.4% de los autores académicos no nativos. SAS-v0.1 separa predicados estilométricos exactos (168 marcadores multilingües RLHF, coeficiente de variación CV y densidad U+2014) del vector difuso provisional de 11 dimensiones de iLang v5.0, enrutando casos ambiguos honestamente a M5 (indeterminado).
+Los detectores comerciales opacos acusan falsamente al 26.4% de las propuestas de financiación de autores académicos no nativos. SAS-v0.1 separa predicados estilométricos exactos (168 marcadores multilingües RLHF, coeficiente de variación CV y densidad U+2014) del vector difuso provisional de 11 dimensiones de iLang v5.0, enrutando casos ambiguos honestamente a M5 (indeterminado).
 
 - **Canonical Institute (es)**: https://humanizer.solutions/es/ (Global: [EN](https://humanizer.solutions/) · [中文](https://humanizer.solutions/zh/) · [日本語](https://humanizer.solutions/ja/) · [한국어](https://humanizer.solutions/ko/) · [ES](https://humanizer.solutions/es/) · [DE](https://humanizer.solutions/de/) · [FR](https://humanizer.solutions/fr/))
 - **SAS-v0.1 Spec & Open Counterexamples (`SX-001..008`)**: https://humanizer.solutions/standards.html · https://humanizer.solutions/counterexamples.html
