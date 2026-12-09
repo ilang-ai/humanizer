@@ -79,19 +79,11 @@ const LEXICON = [{"id": "en-001", "l": "en", "t": "delve", "c": "lexical_inflati
     if (isShort) {
       cer = 0.22; evd = 0.20;
       reason = `verifier_read_${n}_sentences_too_few_to_count_cadence_asks_the_author_for_the_record`;
-    } else if (isEslGrey || isMixed) {
-      cer = 0.28; evd = 0.24;
-      reason = `verifier_counted_${highHits}_high_weight_markers_cv_${cv.toFixed(2)}_SX-001_zone_asks_the_author_for_the_record`;
-    } else if (sig >= 58) {
-      cer = Math.min(0.92, +(0.58 + highHits * 0.04 + dashes * 0.03).toFixed(2));
-      evd = Math.min(0.94, +(0.62 + hits.length * 0.04).toFixed(2));
-      reason = `verifier_counted_${highHits}_high_weight_markers_and_${dashes}_dashes_against_lexicon_1.0.0_spans_listed`;
     } else {
-      cer = Math.min(0.86, +(0.56 + Math.min(0.25, cv * 0.35)).toFixed(2));
-      evd = 0.72;
-      reason = `verifier_counted_0_high_weight_markers_cv_${cv.toFixed(2)}_nothing_beyond_the_counts_to_report`;
+      cer = 0.8; evd = 0.24;
+      reason = `verifier_counted_${highHits}_high_weight_markers_against_lexicon_1.0.0_no_chain_asks_the_author_for_the_record`;
     }
-    const ine = Math.max(0.12, Math.min(0.92, +(1 - sig / 115).toFixed(2)));
+    const ine = 0.8;
     const vec = { int: 0.90, cap: 0.78, csq: 0.82, rel: 0.70, cer, aut: 0.68, rev: 0.95, evd, sov: 0.92, ine, ext: 0.88 };
     const [mode, scoreS] = f_v5(vec);
     const vStr = DIMS.map(d => `${d}=${vec[d].toFixed(2)}`).join(",");
@@ -122,7 +114,7 @@ const LEXICON = [{"id": "en-001", "l": "en", "t": "delve", "c": "lexical_inflati
         </div>
         <div style="margin-top:16px"><strong>Layer-A Observable Lexical &amp; Syntactic Predicates:</strong><div style="margin-top:8px">${pills}</div></div>
         <div style="margin-top:16px">
-          <strong>Layer-B Provisional iLang v5.0 Fuzzy Vector (SPEC-v5.0 5.1.8 · Trainable · T1=10.29% measured at 5.1.3 · Open SX-001..008):</strong>
+          <strong>Layer-B Provisional iLang v5.0 Fuzzy Vector (SPEC-v5.0 5.2.0 · Trainable · T1=10.29% measured at 5.1.3 · Open SX-001..008):</strong>
           <pre class="ilang-pre">${r.judgeBlock}</pre>
         </div>`;
     };

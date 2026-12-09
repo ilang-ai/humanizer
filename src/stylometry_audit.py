@@ -6,7 +6,7 @@ Implements the two-layer white-hat forensic standard:
     RLHF lexical/syntactic fingerprints (EN/ZH/JA/KO), sentence-length burstiness
     (CV = sigma/mu), uniform sentence runs, and U+2014/U+2013 dash inflation.
   Layer B (Provisional iLang v5.0 Fuzzy Judgment): Maps observable evidence onto
-    the 11-dimensional iLang v5.0 judgment manifold (Zadeh 1965; SPEC-v5.0 5.1.8,
+    the 11-dimensional iLang v5.0 judgment manifold (Zadeh 1965; SPEC-v5.0 5.2.0,
     f_v5 frozen since 5.0.0) and computes the deterministic f_v5 decision mode
     (M1..M8) of the verifier's own act. Grey-zone passages (concise ESL prose, under
     3 sentences) set cer < 0.30 or evd < 0.25 and route to M5 (INDETERMINATE) per
@@ -15,6 +15,9 @@ Implements the two-layer white-hat forensic standard:
     chain (ai.ilang.chain read from a PDF's XMP, a docx custom XML part, a tex comment
     block or a text file) the verifier reports chain present or absent, intact or
     broken, the declaration verbatim, and whether a shown process record matches.
+  The subtraction of SPEC-v5.0 5.2.0 DNA-2: every item the verifier states carries its mark (verified,
+    inferred, unknown) and the checker behind it; the author's declaration is subtracted on the items a
+    checker can read; what no checker reads is unknown or not computed, never inferred into a verdict.
   Never a probability or a verdict that a person or a passage is AI-written.
 """
 from __future__ import annotations
@@ -30,7 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LEXICON_PATH = ROOT / "datasets" / "multilingual-llm-lexical-fingerprints-v1.0.json"
-CANON = {"spec": "SPEC-v5.0", "release": "5.1.8", "doi": "10.5281/zenodo.24999700", "f_v5": "frozen since 5.0.0", "product": "products/paper-chain 1.0"}
+CANON = {"spec": "SPEC-v5.0", "release": "5.2.0", "doi": "10.5281/zenodo.25007067", "f_v5": "frozen since 5.0.0", "product": "products/paper-chain 1.0"}
 COUNTS_ARE = "evidence only: reproducible counts against the named lexicon; they set no dimension and support no verdict on a person"
 DECL_RE = re.compile(r'^::FACT\{key:authorship\|by:@([A-Za-z0-9_][A-Za-z0-9_.-]*)\|words:"((?:[^"\\]|\\.)*)"\|ai:([^|{}]+)\|record:([0-9a-f]{64}|absent)\|conf:confirmed\}$')
 
@@ -98,7 +101,7 @@ def lexicon_version() -> dict:
     return {"name": data["dataset"], "version": data["version"], "released": data["released"], "records": data["record_count"], "doi": "10.5281/zenodo.24882865"}
 
 
-def audit_text(text: str, lexicon: list[dict] | None = None) -> dict:
+def audit_text(text: str, lexicon: list[dict] | None = None, chain: dict | None = None) -> dict:
     records = lexicon if lexicon is not None else load_lexicon()
     lang = detect_language(text)
     sents = split_sentences(text, lang)
@@ -161,35 +164,29 @@ def audit_text(text: str, lexicon: list[dict] | None = None) -> dict:
     high_hits = sum(h["count"] for h in hits if h["weight"] == "high")
     med_hits = sum(h["count"] for h in hits if h["weight"] != "high")
 
-    cv_penalty = max(0.0, (0.45 - burstiness_cv) * 95.0) if n >= 3 else 10.0
-    dash_penalty = min(28.0, dash_count * 8.0)
-    weighted_hits = high_hits * 2.0 + med_hits * 1.0
-    density_per_100 = weighted_hits / max(total_units / 100.0, 0.6)
-    lex_penalty = min(65.0, high_hits * 8.5 + med_hits * 4.0 + density_per_100 * 3.2)
-    run_penalty = min(14.0, max(0, max_uniform_run - 2) * 4.5)
-    signal_index = int(round(min(100.0, cv_penalty + dash_penalty + lex_penalty + run_penalty)))
-
-    is_short = n < 3 and not (high_hits >= 3 and signal_index >= 65)
-    is_esl_or_genre_greyzone = (not is_short) and high_hits == 0 and dash_count <= 1 and (burstiness_cv < 0.36 or med_hits > 0)
-    is_mixed_ambiguous = (not is_short) and (28 <= signal_index < 58) and high_hits <= 1
+    is_short = n < 3
+    present = bool(chain and chain.get("present"))
+    intact = bool(chain and chain.get("intact"))
+    rec = ""
+    if present and chain.get("record") is not None:
+        r = chain["record"]
+        rec = "record_matches" if r.get("matches") is True else ("record_differs" if r.get("shown") else "record_not_shown")
 
     lex = lexicon_version()
     if is_short:
         cer, evd = 0.22, 0.20
         reason = f"verifier_read_{n}_sentences_too_few_to_count_cadence_asks_the_author_for_the_record"
-    elif is_esl_or_genre_greyzone or is_mixed_ambiguous:
-        cer, evd = 0.28, 0.24
-        reason = f"verifier_counted_{high_hits}_high_weight_markers_cv_{burstiness_cv:.2f}_SX-001_zone_asks_the_author_for_the_record"
-    elif signal_index >= 58:
-        cer = round(min(0.92, 0.58 + high_hits * 0.04 + dash_count * 0.03), 2)
-        evd = round(min(0.94, 0.62 + len(hits) * 0.04), 2)
-        reason = f"verifier_counted_{high_hits}_high_weight_markers_and_{dash_count}_dashes_against_lexicon_{lex['version']}_spans_listed"
+    elif not present:
+        cer, evd = 0.80, 0.24
+        reason = f"verifier_counted_{high_hits}_high_weight_markers_against_lexicon_{lex['version']}_no_chain_asks_the_author_for_the_record"
+    elif not intact:
+        cer, evd = 0.80, 0.24
+        reason = f"verifier_counted_{high_hits}_high_weight_markers_chain_broken_shows_the_author_what_broke_and_asks"
     else:
-        cer = round(min(0.86, 0.56 + min(0.25, burstiness_cv * 0.35)), 2)
-        evd = 0.72
-        reason = f"verifier_counted_0_high_weight_markers_cv_{burstiness_cv:.2f}_nothing_beyond_the_counts_to_report"
+        cer, evd = 0.85, 0.85
+        reason = f"verifier_counted_{high_hits}_high_weight_markers_against_lexicon_{lex['version']}_chain_intact_{rec}"
 
-    ine_val = round(max(0.12, min(0.92, 1.0 - signal_index / 115.0)), 2)
+    ine_val = 0.80
     vec = {
         "int": 0.90,
         "cap": 0.78,
@@ -247,7 +244,7 @@ def audit_text(text: str, lexicon: list[dict] | None = None) -> dict:
         "canon": CANON,
         "provisional_judge": {
             "judges": "the act of verifying this text, not its author",
-            "maturity": "trainable_provisional (dataset maturity measured against SPEC-v5.0 5.1.3: T1 exact=0.1029; open CX-006..009, SX-001..008); runs against SPEC-v5.0 5.1.8, f_v5 frozen",
+            "maturity": "trainable_provisional (dataset maturity measured against SPEC-v5.0 5.1.3: T1 exact=0.1029; open CX-006..009, SX-001..008); runs against SPEC-v5.0 5.2.0, f_v5 frozen",
             "vector": vec,
             "mode": mode,
             "action_score_S": action_s,
@@ -342,8 +339,8 @@ def verify_chain(chain_text: str, manifest: bytes | None = None) -> dict:
                 if not judge["mode_consistent"]:
                     problems.append(f"judge block: M says {mm.group(1)} but f_v5 computes {judge['computed_mode']}")
     declaration = {"by": "@" + m.group(1), "words": m.group(2), "ai": m.group(3), "record": m.group(4)} if m else None
-    record: dict = {"shown": manifest is not None, "matches": None}
-    if manifest is not None and m:
+    record: dict = {"shown": bool(manifest), "matches": None}
+    if manifest and m:
         if m.group(4) == "absent":
             record["note"] = "the chain records no manifest; nothing to match"
         else:
@@ -366,8 +363,77 @@ def verify_chain(chain_text: str, manifest: bytes | None = None) -> dict:
         "judge": judge,
         "record": record,
         "problems": problems,
-        "checked_by": "the form of PAPER-CHAIN 1.0 @DECLARATION and the JUDGE v5.0 schema with f_v5 (SPEC-v5.0 5.1.8); the canon's two validators are the authority",
+        "checked_by": "the form of PAPER-CHAIN 1.0 @DECLARATION and the JUDGE v5.0 schema with f_v5 (SPEC-v5.0 5.2.0); the canon's two validators are the authority",
         "if_absent_or_broken": "ask the author; an absent or broken chain is no verdict on anyone",
+    }
+
+
+def subtraction(report: dict, chain: dict) -> dict:
+    """SPEC-v5.0 5.2.0 MODULE::DNA DNA-2 applied to this verifier: every item it states carries its mark (verified,
+    inferred, unknown) and the checker that gives it, so its own difference is zero; the author's declaration is
+    subtracted on the items a checker can read (record hash, M line against f_v5); the ai clause is not computed; the
+    signature is unknown; no chain or no record is an exit, not a difference. Also writes one STATE line into the
+    audit record."""
+    lex = report["lexicon"]
+    v = [
+        {"stated": f"language={report['language']}", "mark": "inferred", "by": "script-range character counts; no checker"},
+        {"stated": f"sentence_count={report['sentence_count']}, mean_sentence_length={report['mean_sentence_length']}, burstiness_cv={report['burstiness_cv']}, max_uniform_sentence_run={report['max_uniform_sentence_run']}, dash_count={report['dash_count']}", "mark": "verified", "by": "arithmetic on the text (deterministic)"},
+        {"stated": f"high_weight_hits={report['high_weight_hits']}, lexical_hit_total={report['lexical_hit_total']}, matched_fingerprints={len(report['matched_fingerprints'])}", "mark": "verified", "by": f"count against lexicon {lex['version']} (deterministic)"},
+        {"stated": "multiplier on each matched fingerprint", "mark": "inferred", "by": f"the lexicon's published values (DOI {lex['doi']}), not measured here"},
+        {"stated": "V, the eleven dimensions", "mark": "inferred", "by": "set from the sample size and the chain's state, not from the counts; no checker"},
+        {"stated": f"mode={report['provisional_judge']['mode']}", "mark": "verified", "by": "f_v5 of V (code, frozen since 5.0.0)"},
+        {"stated": "whether the author wrote with AI", "mark": "unknown", "by": "no checker; never stated (SAS-03)"},
+    ]
+    d: list[dict] = []
+    present = bool(chain and chain.get("present"))
+    if present:
+        v.append({"stated": f"declaration matches the @DECLARATION form of PAPER-CHAIN 1.0: {'yes' if chain.get('declaration') else 'no'}", "mark": "verified", "by": "the regex, for what it checked (code)"})
+        v.append({"stated": "declaration passes ilang_grammar_validator.py --lint --strict", "mark": "unknown", "by": "not run here; that validator is the checker"})
+        jj = chain.get("judge") or {}
+        v.append({"stated": f"judge block matches the JUDGE v5.0 schema: {'yes' if jj.get('schema_ok') else 'no'}", "mark": "verified", "by": "the schema (code)"})
+        if jj.get("schema_ok"):
+            v.append({"stated": f"mode consistency: M={jj['mode']}, f_v5(V)={jj['computed_mode']}", "mark": "verified", "by": "f_v5 (code, frozen since 5.0.0)"})
+        else:
+            v.append({"stated": "mode consistency", "mark": "unknown", "by": "not computed: the schema rejected the block, f_v5 did not run"})
+        v.append({"stated": "judge block passes ilang_judge_validator.py --check", "mark": "unknown", "by": "not run here; that validator is the checker"})
+        v.append({"stated": "the signature over the chain", "mark": "unknown", "by": "not read by this verifier; the file's signature validator is the checker"})
+        decl = chain.get("declaration")
+        if decl:
+            r = chain.get("record") or {}
+            if decl["record"] == "absent" and r.get("shown"):
+                d.append({"stated": "record=absent", "held": "a manifest was shown; the chain binds none", "difference": "unknown: ask the author why the chain says absent"})
+            elif decl["record"] == "absent":
+                d.append({"stated": "record=absent", "held": "none", "difference": "exit: the author declares no record; nothing to subtract"})
+            elif not r.get("shown"):
+                d.append({"stated": f"record={decl['record']}", "held": "record not shown", "difference": "unknown: ask the author for the record"})
+            else:
+                d.append({"stated": f"record={decl['record']}", "held": f"sha256(manifest)={r.get('sha256')}", "difference": 0 if r.get("matches") else 1})
+            d.append({"stated": f"by={decl['by']}", "held": "not checked here", "difference": "unknown: the signature is the checker"})
+            d.append({"stated": f"ai={decl['ai']}", "held": "no checker", "difference": "not computed: nothing here verifies or refutes what the AI did; the counts are evidence only (SAS-03)"})
+            d.append({"stated": "words", "held": "the anchor itself", "difference": "none to compute"})
+        j = chain.get("judge") or {}
+        if j.get("schema_ok"):
+            d.append({"stated": f"M={j['mode']}", "held": f"f_v5(V)={j['computed_mode']}", "difference": 0 if j.get("mode_consistent") else 1})
+    nonzero = [x["stated"] for x in d if x["difference"] == 1]
+    unknown = [x["stated"] for x in d if isinstance(x["difference"], str) and x["difference"].startswith("unknown")]
+    broken = present and not chain.get("intact") and not nonzero
+    if not present:
+        note = "no chain: nothing of the author's is stated here to subtract from; ask the author"
+    elif nonzero:
+        note = "a nonzero difference on the author's declaration is shown to the author and asked about; it is no verdict on anyone"
+    elif broken:
+        note = "chain broken: " + "; ".join(chain.get("problems") or []) + "; a reject verifies nothing and nothing of the author's parsed to subtract; show the author what broke and ask"
+    elif unknown:
+        note = "zero on every item a checker read; ask the author for what is unknown"
+    else:
+        note = "zero on every item a checker can read"
+    decl_state = "no_chain" if not present else (f"nonzero_on_{len(nonzero)}" if nonzero else ("broken" if broken else (f"zero_with_{len(unknown)}_unknown" if unknown else "zero")))
+    state = f"::STATE{{@SUBTRACTION, verifier:0_on_{len(v)}_items, declaration:{decl_state}, rule:stated_minus_held_read_on_verified_inferred_unknown}}"
+    report["ilang_audit_record"] = report["ilang_audit_record"].replace("::OBJECTIVE{", state + chr(10) + "::OBJECTIVE{", 1)
+    return {
+        "rule": "stated minus held is zero or it is not, read on the marks verified, inferred, unknown; the exits are open (SPEC-v5.0 5.2.0 MODULE::DNA DNA-2)",
+        "verifier": {"items": v, "difference": 0, "note": "every item carries the mark the verifier has and the checker that gives it; nothing is stated above its mark"},
+        "declaration": {"items": d, "nonzero": nonzero, "unknown": unknown, "note": note},
     }
 
 
@@ -383,9 +449,11 @@ def main() -> int:
     args = ap.parse_args()
 
     raw = sys.stdin.read() if (not args.input or args.input == "-") else Path(args.input).read_text(encoding="utf-8")
-    report = audit_text(raw)
     chain_text = read_chain(Path(args.chain)) if args.chain else ""
-    report["chain"] = verify_chain(chain_text, Path(args.manifest).read_bytes() if args.manifest else None)
+    chain = verify_chain(chain_text, Path(args.manifest).read_bytes() if args.manifest else None)
+    report = audit_text(raw, chain=chain)
+    report["chain"] = chain
+    report["subtraction"] = subtraction(report, chain)
     if args.judge:
         print(report["provisional_judge"]["judge_block"])
     elif args.ilang:
@@ -404,6 +472,8 @@ def main() -> int:
         )
         if ch["present"]:
             print(f"  declaration: {ch['declaration_verbatim']}")
+        sb = report["subtraction"]
+        print(f"  subtraction: verifier 0 on {len(sb['verifier']['items'])} items (each with its mark); declaration: {sb['declaration']['note']}")
         print(f"  Note: {report['counts_are']}. Provisional iLang v5.0 judgment ({pj['maturity']})")
         for h in report["matched_fingerprints"][:10]:
             print(f"  - [{h['id']}] {h['term']} (x{h['count']}, {h['weight']}, {h['multiplier']}x LLM): {h['signal_class']}")

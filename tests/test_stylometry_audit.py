@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 import ilang_judge_validator as jv
-from stylometry_audit import audit_text, load_lexicon, lexicon_version, read_chain, verify_chain
+from stylometry_audit import audit_text, load_lexicon, lexicon_version, read_chain, subtraction, verify_chain
 
 FIX = ROOT / "tests" / "fixtures"
 CHAIN = (FIX / "paper-chain-example.chain.txt").read_text(encoding="utf-8")
@@ -35,7 +35,7 @@ class TestCountsAndTheModeOfTheAct(unittest.TestCase):
         for phrase in ("verdict", "ai-written", "% ai", "probab", "signal_index"):
             self.assertNotIn(phrase, flat)
         self.assertEqual(res["lexicon"]["version"], "1.0.0")
-        self.assertEqual(res["canon"]["release"], "5.1.8")
+        self.assertEqual(res["canon"]["release"], "5.2.0")
         vec, mode, _, _ = jv.parse_judge_block(res["provisional_judge"]["judge_block"].splitlines())
         self.assertEqual(mode, jv.f_v5(vec))
         self.assertTrue(res["provisional_judge"]["judge_block"].splitlines()[3].startswith("R:verifier_"))
@@ -49,7 +49,14 @@ class TestCountsAndTheModeOfTheAct(unittest.TestCase):
         res = audit_text(slop)
         self.assert_no_verdict(res)
         self.assertGreaterEqual(res["high_weight_hits"], 3)
-        self.assertIn(res["provisional_judge"]["mode"], ("M1", "M2", "M3"))
+        self.assertEqual(res["provisional_judge"]["mode"], "M5")
+        self.assertIn("no_chain_asks_the_author_for_the_record", res["provisional_judge"]["judge_block"])
+        with_chain = audit_text(slop, chain=verify_chain(CHAIN, MANIFEST))
+        self.assertIn(with_chain["provisional_judge"]["mode"], ("M1", "M2"))
+        self.assertIn("chain_intact_record_matches", with_chain["provisional_judge"]["judge_block"])
+        broken = audit_text(slop, chain=verify_chain(CHAIN.replace("M:M2", "M:M1"), MANIFEST))
+        self.assertEqual(broken["provisional_judge"]["mode"], "M5")
+        self.assertIn("chain_broken", broken["provisional_judge"]["judge_block"])
 
     def test_esl_grey_zone_routes_to_m5_and_asks_for_the_record(self):
         esl = (
@@ -160,6 +167,93 @@ class TestThePaperChain(unittest.TestCase):
         finally:
             p.unlink()
         self.assertTrue(verify_chain(t, MANIFEST)["intact"], verify_chain(t, MANIFEST)["problems"])
+
+
+class TestTheSubtraction(unittest.TestCase):
+    ESL = (
+        "Distributed storage systems process large volumes of telemetry data across regional clusters. "
+        "Furthermore, replication protocols maintain state consistency during network partitions. "
+        "Moreover, consensus algorithms bound recovery latency under node failures."
+    )
+
+    def test_verifier_items_carry_marks_and_difference_is_zero(self):
+        rep = audit_text(self.ESL)
+        sb = subtraction(rep, verify_chain(""))
+        self.assertEqual(sb["verifier"]["difference"], 0)
+        marks = {i["mark"] for i in sb["verifier"]["items"]}
+        self.assertEqual(marks, {"verified", "inferred", "unknown"})
+        for i in sb["verifier"]["items"]:
+            self.assertTrue(i["by"])
+        ai = [i for i in sb["verifier"]["items"] if i["stated"] == "whether the author wrote with AI"][0]
+        self.assertEqual(ai["mark"], "unknown")
+        self.assertIn("::STATE{@SUBTRACTION, verifier:0_on_7_items, declaration:no_chain,", rep["ilang_audit_record"])
+        self.assertEqual(rep["provisional_judge"]["mode"], "M5")
+        self.assertTrue(rep["ilang_audit_record"].isascii())
+
+    def test_declaration_zero_when_record_matches_and_mode_consistent(self):
+        ch = verify_chain(CHAIN, MANIFEST)
+        rep = audit_text(self.ESL, chain=ch)
+        sb = subtraction(rep, ch)
+        self.assertEqual(sb["declaration"]["nonzero"], [])
+        marks = {i["stated"]: i["mark"] for i in sb["verifier"]["items"]}
+        self.assertEqual(marks["declaration matches the @DECLARATION form of PAPER-CHAIN 1.0: yes"], "verified")
+        self.assertEqual(marks["declaration passes ilang_grammar_validator.py --lint --strict"], "unknown")
+        self.assertEqual(marks["judge block matches the JUDGE v5.0 schema: yes"], "verified")
+        self.assertEqual(marks["mode consistency: M=M2, f_v5(V)=M2"], "verified")
+        self.assertEqual(marks["judge block passes ilang_judge_validator.py --check"], "unknown")
+        items = {i["stated"].split("=")[0]: i for i in sb["declaration"]["items"]}
+        self.assertEqual(items["record"]["difference"], 0)
+        self.assertEqual(items["M"]["difference"], 0)
+        self.assertTrue(items["ai"]["difference"].startswith("not computed"))
+        self.assertTrue(items["by"]["difference"].startswith("unknown"))
+        self.assertIn("declaration:zero_with_1_unknown", rep["ilang_audit_record"])
+
+    def test_declaration_nonzero_when_record_or_mode_differs(self):
+        rep = audit_text(self.ESL)
+        sb = subtraction(rep, verify_chain(CHAIN, MANIFEST + b"x"))
+        self.assertEqual(len(sb["declaration"]["nonzero"]), 1)
+        self.assertTrue(sb["declaration"]["nonzero"][0].startswith("record="))
+        self.assertIn("no verdict on anyone", sb["declaration"]["note"])
+        rep = audit_text(self.ESL)
+        sb = subtraction(rep, verify_chain(CHAIN.replace("M:M2", "M:M1"), MANIFEST))
+        self.assertIn("M=M1", sb["declaration"]["nonzero"])
+
+    def test_exits_record_not_shown_or_absent(self):
+        rep = audit_text(self.ESL)
+        sb = subtraction(rep, verify_chain(CHAIN))
+        self.assertEqual(sb["declaration"]["nonzero"], [])
+        self.assertTrue(any(u.startswith("record=") for u in sb["declaration"]["unknown"]))
+        absent = CHAIN.replace(CHAIN[CHAIN.index("record:") + 7:CHAIN.index("|conf:confirmed")], "absent")
+        rep = audit_text(self.ESL)
+        sb = subtraction(rep, verify_chain(absent, MANIFEST))
+        rec = [i for i in sb["declaration"]["items"] if i["stated"] == "record=absent"][0]
+        self.assertTrue(rec["difference"].startswith("unknown: ask the author why the chain says absent"))
+        rep = audit_text(self.ESL)
+        sb = subtraction(rep, verify_chain(absent))
+        rec = [i for i in sb["declaration"]["items"] if i["stated"] == "record=absent"][0]
+        self.assertTrue(rec["difference"].startswith("exit"))
+
+    def test_broken_chain_is_broken_not_zero(self):
+        prose = verify_chain(CHAIN.replace("::FACT{key:authorship", "This is not a FACT line {key:authorship"), MANIFEST)
+        rep = audit_text(self.ESL, chain=prose)
+        sb = subtraction(rep, prose)
+        self.assertFalse(prose["intact"])
+        self.assertTrue(sb["declaration"]["note"].startswith("chain broken:"))
+        self.assertIn("declaration:broken", rep["ilang_audit_record"])
+        marks = {i["stated"]: i["mark"] for i in sb["verifier"]["items"]}
+        self.assertEqual(marks["declaration matches the @DECLARATION form of PAPER-CHAIN 1.0: no"], "verified")
+        three = verify_chain(CHAIN.rsplit(chr(10), 2)[0] + chr(10), MANIFEST)  # JUDGE block short one line
+        rep = audit_text(self.ESL, chain=three)
+        sb = subtraction(rep, three)
+        marks = {i["stated"]: i["mark"] for i in sb["verifier"]["items"]}
+        self.assertEqual(marks["judge block matches the JUDGE v5.0 schema: no"], "verified")
+        self.assertEqual(marks["mode consistency"], "unknown")
+        self.assertIn("declaration:broken", rep["ilang_audit_record"])
+
+    def test_empty_manifest_is_not_shown(self):
+        r = verify_chain(CHAIN, b"")
+        self.assertTrue(r["intact"])
+        self.assertFalse(r["record"]["shown"])
 
 
 if __name__ == "__main__":
