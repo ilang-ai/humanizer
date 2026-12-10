@@ -169,6 +169,38 @@ class TestThePaperChain(unittest.TestCase):
         self.assertTrue(verify_chain(t, MANIFEST)["intact"], verify_chain(t, MANIFEST)["problems"])
 
 
+    def test_read_chain_from_real_sealed_files(self):
+        """Four files sealed by real writers, copied from ilang-spec products/paper-chain/records/run-2026-12-09:
+        pikepdf 10.18 (the element carries its own xmlns attribute), pyHanko 0.38 signing the same file (the current
+        packet is the second one and holds the chain as an attribute with &#10; and &quot;), LibreOffice 26.8 saving
+        the docx (&quot; and &apos; in the part), Word 16.0 saving the docx (CRLF inside the part). Each reads back as
+        the chain of the fixture, byte for byte once the label line is dropped, and verifies intact against the manifest."""
+        want = "\n".join(l for l in CHAIN.strip().split("\n") if l.strip() != "ai.ilang.chain")
+        for name in ("paper-chain-example.sealed.pdf", "paper-chain-example.sealed-signed.pdf",
+                     "paper-chain-example.after-libreoffice.docx", "paper-chain-example.after-word.docx"):
+            t = read_chain(FIX / name)
+            self.assertEqual(t.strip(), want, name)
+            r = verify_chain(t, MANIFEST)
+            self.assertTrue(r["intact"], (name, r["problems"]))
+
+    def test_read_chain_pdf_takes_the_current_packet_and_inflates(self):
+        import zlib
+        from xml.sax.saxutils import escape
+        packet = lambda chain, tk: (b"<?xpacket begin='\xef\xbb\xbf' id='W5M0MpCehiHzreSzNTczkc9d'?><x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='" + tk + b"'><rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#'><rdf:Description rdf:about='' xmlns:ai.ilang='https://ilang.ai/ns/chain/'><ai.ilang:chain>" + escape(chain).encode("utf-8") + b"</ai.ilang:chain></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end='w'?>")
+        old = packet(CHAIN.replace("conf:confirmed", "conf:tentative"), b"first")
+        cur = zlib.compress(packet(CHAIN, b"second"))
+        p = FIX / "example-two-packets.pdf"
+        p.write_bytes(b"%PDF-1.7\n2 0 obj\n<< /Type /Metadata /Subtype /XML /Length " + str(len(old)).encode() + b" >>\nstream\n" + old + b"\nendstream\nendobj\n%%EOF\n"
+                      b"2 0 obj\n<< /Type /Metadata /Subtype /XML /Filter /FlateDecode /Length " + str(len(cur)).encode() + b" >>\nstream\n" + cur + b"\nendstream\nendobj\n%%EOF\n")
+        try:
+            t = read_chain(p)
+        finally:
+            p.unlink()
+        self.assertIn("conf:confirmed", t)
+        self.assertNotIn("conf:tentative", t)
+        self.assertTrue(verify_chain(t, MANIFEST)["intact"], verify_chain(t, MANIFEST)["problems"])
+
+
 class TestTheSubtraction(unittest.TestCase):
     ESL = (
         "Distributed storage systems process large volumes of telemetry data across regional clusters. "

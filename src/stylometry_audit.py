@@ -24,11 +24,14 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import html
 import json
 import math
 import re
 import sys
+import xml.etree.ElementTree as ET
 import zipfile
+import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -254,26 +257,80 @@ def audit_text(text: str, lexicon: list[dict] | None = None, chain: dict | None 
     }
 
 
+CHAIN_NS = "https://ilang.ai/ns/chain/"
+
+
+def _pdf_xmp_packets(raw: bytes) -> list[bytes]:
+    """Every XMP packet of a PDF in file order; the last one is the current one, because a signature or any other
+    update in place is appended and rewrites the metadata after the original. Standard library only: the Metadata
+    stream dictionaries are read as they stand, a FlateDecode stream is inflated, and when no dictionary is found the
+    packets are taken bare."""
+    out: list[bytes] = []
+    for m in re.finditer(rb"<<((?:[^<>]|<<[^<>]*>>)*)>>\s*stream\r?\n", raw):
+        d = m.group(1)
+        if not re.search(rb"/Type\s*/Metadata", d):
+            continue
+        start = m.end()
+        ln = re.search(rb"/Length\s+(\d+)(?!\s+\d+\s+R)", d)
+        end = start + int(ln.group(1)) if ln else raw.find(b"endstream", start)
+        if end < start:
+            continue
+        body = raw[start:end]
+        if b"/FlateDecode" in d:
+            try:
+                body = zlib.decompress(body.strip())
+            except zlib.error:
+                continue
+        out.append(body)
+    if not out:
+        out = [m.group(0) for m in re.finditer(rb"<x:xmpmeta\b.*?</x:xmpmeta>", raw, re.S)]
+    return out
+
+
+def _xml_chain(xml: bytes) -> str:
+    """The chain out of one XML document, the XMP packet of a PDF or the custom XML part of a docx: the text of the
+    element chain or ai.ilang.chain in the namespace https://ilang.ai/ns/chain/, or the value of the attribute chain in
+    that namespace (pyHanko rewrites XMP into the attribute form), whichever the writer used. The parser resolves every
+    entity and character reference (&quot; &apos; &#10;) and normalizes CRLF (XML 1.0 §2.11), so the text comes back
+    as the writer meant it; a packet that is not well-formed XML is read by the prefix ai.ilang with every reference
+    unescaped. Last resort, for a writer that named the element otherwise: the innermost element whose text holds the
+    declaration line."""
+    try:
+        root = ET.fromstring(xml)
+    except ET.ParseError:
+        m = re.search(rb"<ai\.ilang:chain\b[^>]*>(.*?)</ai\.ilang:chain>", xml, re.S) or re.search(rb'ai\.ilang:chain="(.*?)"', xml, re.S)
+        return html.unescape(m.group(1).decode("utf-8", "replace")) if m else ""
+    names = ("{%s}chain" % CHAIN_NS, "{%s}ai.ilang.chain" % CHAIN_NS)
+    for el in root.iter():
+        if el.tag in names:
+            return "".join(el.itertext())
+        v = el.attrib.get(names[0])
+        if v is not None:
+            return v
+    best = ""
+    for el in root.iter():
+        t = "".join(el.itertext())
+        if "::FACT{key:authorship" in t:
+            best = t
+    return best
+
+
 def read_chain(path: Path) -> str:
-    """The ai.ilang.chain text out of a PDF (the XMP property), a docx (the custom XML part), a tex (the comment
-    block at the end of the file) or a text file holding the chain itself. Empty string when none is found."""
+    """The ai.ilang.chain text out of a PDF (the XMP property of the current metadata packet), a docx (the custom XML
+    part), a tex (the comment block at the end of the file) or a text file holding the chain itself. Empty string when
+    none is found."""
     raw = path.read_bytes()
     low = path.suffix.lower()
     if low == ".pdf":
-        m = re.search(rb"<ai\.ilang:chain>(.*?)</ai\.ilang:chain>", raw, re.S) or re.search(rb'ai\.ilang:chain="(.*?)"', raw, re.S)
-        if not m:
-            return ""
-        t = m.group(1).decode("utf-8", "replace")
-        return t.replace("&quot;", '"').replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+        packets = _pdf_xmp_packets(raw)
+        return _xml_chain(packets[-1]) if packets else ""
     if low == ".docx":
         with zipfile.ZipFile(path) as z:
-            for name in z.namelist():
-                if name.startswith("customXml/item") and name.endswith(".xml"):
-                    t = z.read(name).decode("utf-8", "replace")
-                    if "ai.ilang.chain" in t or "::FACT{key:authorship" in t:
-                        m = re.search(r">([^<]*::FACT\{key:authorship[^<]*)<", t, re.S)
-                        if m:
-                            return m.group(1).replace("&quot;", '"').replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+            for name in sorted(z.namelist()):
+                if name.startswith("customXml/item") and name.endswith(".xml") and "Props" not in name:
+                    t = _xml_chain(z.read(name))
+                    if t:
+                        return t
         return ""
     text = raw.decode("utf-8", "replace")
     if low == ".tex":
