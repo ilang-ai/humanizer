@@ -1,0 +1,3 @@
+# Sealed files are fixtures of the verifier; their bytes are the evidence. No line-end conversion on any checkout.
+*.pdf binary
+*.docx binary
