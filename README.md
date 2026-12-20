@@ -15,6 +15,7 @@
     <a href="https://doi.org/10.5281/zenodo.24882865"><img src="https://img.shields.io/badge/Dataset-168_RLHF_Tells-1e293b?style=flat-square" alt="Dataset DOI"></a>
     <a href="https://orcid.org/0009-0004-4540-8082"><img src="https://img.shields.io/badge/ORCID-0009--0004--4540--8082-334155?style=flat-square" alt="ORCID"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-475569?style=flat-square" alt="MIT License"></a>
+  <a href="https://ilang.ai/pulse/"><img src="https://ilang.ai/api/pulse-badge" alt="iLang in use: the live count of calls to the protocol server"/></a>
   </p>
 </div>
 
